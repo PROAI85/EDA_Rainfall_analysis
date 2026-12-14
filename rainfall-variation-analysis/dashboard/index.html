@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rainfall Variation Analysis Dashboard</title>
+  <link rel="stylesheet" href="styles.css?v=2" />
+</head>
+<body>
+  <header class="pbi-header">
+    <div class="pbi-header-left">
+      <span class="pbi-badge">Power BI</span>
+      <span>Rainfall_Variation_Analysis.pbix</span>
+      <span id="statusCount" style="font-weight:400; color:#64748b;">(1,720 rows)</span>
+    </div>
+    <div class="pbi-slicers-inline">
+      <select id="fState" aria-label="Filter by State"><option value="ALL">State: All (32)</option></select>
+      <select id="fMonth" aria-label="Filter by Month">
+        <option value="ALL">Month: All (Jan–Feb 2009)</option>
+        <option value="January">January 2009</option>
+        <option value="February">February 2009</option>
+      </select>
+      <select id="fCategory" aria-label="Filter by Category">
+        <option value="ALL">Category: All</option>
+        <option value="Deficit">Deficit (&lt; -19%)</option>
+        <option value="Near Normal">Near Normal (-19% to +19%)</option>
+        <option value="Excess">Excess (&gt; +19%)</option>
+      </select>
+      <button id="resetAllBtn" class="pbi-reset-btn">Reset Filters</button>
+    </div>
+  </header>
+
+  <main class="canvas">
+    <!-- ==================== PAGE 1: OVERVIEW ==================== -->
+    <section id="page1" class="page-section active">
+      <div class="title-banner">Rainfall Variation Analysis Dashboard</div>
+
+      <div class="row-top-p1">
+        <div class="pbi-card">
+          <div class="pbi-table-wrap">
+            <table class="pbi-table" id="p1StateTable">
+              <thead>
+                <tr>
+                  <th>State</th>
+                  <th style="text-align:right;">Sum of Actual (mm)</th>
+                  <th style="text-align:right;">Avg Normal (mm)</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+              <tfoot>
+                <tr>
+                  <td>Total</td>
+                  <td style="text-align:right;" id="p1TableTotal">496.09</td>
+                  <td style="text-align:right;" id="p1TableNormal">0.91</td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+        </div>
+
+        <div class="pbi-card">
+          <h3 class="pbi-card-title">Sum of Actual Rainfall</h3>
+          <p class="pbi-card-sub">by Top States</p>
+          <div id="p1PieChart"></div>
+        </div>
+
+        <div class="pbi-card">
+          <div class="narrative-box" id="p1Narrative"></div>
+        </div>
+      </div>
+
+      <div class="row-bottom-p1">
+        <div class="pbi-card">
+          <h3 class="pbi-card-title">Sum of Actual vs Normal Rainfall</h3>
+          <p class="pbi-card-sub">by Top 12 States and Month (Jan–Feb 2009)</p>
+          <div id="p1ClusteredChart"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 2: STATE TREEMAP & DISTRIBUTION ==================== -->
+    <section id="page2" class="page-section">
+      <div class="row-p2">
+        <div class="col-p2-left">
+          <div class="pbi-card">
+            <h3 class="pbi-card-title">Sum of Actual Rainfall</h3>
+            <p class="pbi-card-sub">by Month</p>
+            <div id="p2DonutChart"></div>
+          </div>
+
+          <div class="pbi-card">
+            <h3 class="pbi-card-title">Observations by Rainfall Type</h3>
+            <p class="pbi-card-sub">Zero vs Positive Rainfall Share</p>
+            <div id="p2BarChart"></div>
+          </div>
+        </div>
+
+        <div class="pbi-card">
+          <h3 class="pbi-card-title">Sum of Actual Rainfall</h3>
+          <p class="pbi-card-sub">by State (Treemap — click a state to filter)</p>
+          <div id="p2Treemap"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 3: KPI GOALS, TREND & WHAT-IF ==================== -->
+    <section id="page3" class="page-section">
+      <div class="row-p3-top">
+        <div class="pbi-card kpi-spark-card">
+          <div>
+            <h3 class="pbi-card-title">Sum of Actual and Normal Rainfall</h3>
+            <p class="pbi-card-sub">by State</p>
+          </div>
+          <div id="kpiSpark1" class="kpi-center-overlay"></div>
+        </div>
+
+        <div class="pbi-card kpi-spark-card">
+          <div>
+            <h3 class="pbi-card-title">Average Actual and Normal Rainfall</h3>
+            <p class="pbi-card-sub">by Observation Date</p>
+          </div>
+          <div id="kpiSpark2" class="kpi-center-overlay"></div>
+        </div>
+
+        <div class="pbi-card kpi-spark-card">
+          <div>
+            <h3 class="pbi-card-title">February vs January Rainfall</h3>
+            <p class="pbi-card-sub">Monthly Comparison</p>
+          </div>
+          <div id="kpiSpark3" class="kpi-center-overlay"></div>
+        </div>
+      </div>
+
+      <div class="row-p3-bottom">
+        <div class="pbi-card">
+          <h3 class="pbi-card-title">Daily Average Rainfall: Linear Regression &amp; 14-Day Estimate</h3>
+          <p class="pbi-card-sub" id="regSub">MAE: 0.2922 mm | RMSE: 0.4324 mm | R²: 0.0544 (Forecast = Estimate Only)</p>
+          <div id="p3RegressionChart"></div>
+        </div>
+
+        <div class="pbi-card">
+          <h3 class="pbi-card-title">What-If Rainfall Adjustment Parameter</h3>
+          <p class="pbi-card-sub">Simulate percentage change without altering source data</p>
+          <div class="whatif-box">
+            <label for="whatIfSlider" style="font-weight:600; display:block; margin-bottom:4px;">
+              Adjustment %: <span id="whatIfLabel" style="color:#1d4ed8;">0%</span>
+            </label>
+            <input type="range" id="whatIfSlider" min="-50" max="100" step="5" value="0" />
+            <div class="whatif-kpis">
+              <div class="whatif-mini"><span>Original Total</span><strong id="wiOrig">496.09 mm</strong></div>
+              <div class="whatif-mini"><span>Adjusted Total</span><strong id="wiAdj">496.09 mm</strong></div>
+              <div class="whatif-mini"><span>Difference</span><strong id="wiDiff">+0.00 mm</strong></div>
+            </div>
+          </div>
+          <div id="p3WhatIfChart"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pbi-footer-tabs">
+    <div class="pbi-tabs">
+      <button class="pbi-tab active" data-page="page1">Page 1: Overview</button>
+      <button class="pbi-tab" data-page="page2">Page 2: State Treemap</button>
+      <button class="pbi-tab" data-page="page3">Page 3: KPI &amp; Trend</button>
+    </div>
+    <div style="font-size:11.5px; color:#64748b;">
+      Dataset: rs.csv (1 Jan – 27 Feb 2009)
+    </div>
+  </footer>
+
+  <div id="tooltip" class="tooltip"></div>
+
+  <script src="data.js?v=2"></script>
+  <script src="app.js?v=2"></script>
+</body>
+</html>

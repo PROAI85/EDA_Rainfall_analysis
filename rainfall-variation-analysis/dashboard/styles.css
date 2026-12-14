@@ -1,0 +1,366 @@
+:root {
+  --pbi-bg: #f0f2f5;
+  --pbi-banner: #2563eb;
+  --pbi-banner-text: #ffffff;
+  --pbi-card: #ffffff;
+  --pbi-border: #8c96a4;
+  --pbi-title: #1e293b;
+  --pbi-sub: #64748b;
+  --pbi-blue: #118dff;
+  --pbi-navy: #12239e;
+  --pbi-teal: #00b8aa;
+  --pbi-amber: #e66c37;
+  --pbi-purple: #6b007b;
+  --pbi-red: #d64550;
+  --pbi-green: #1aab40;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: var(--pbi-bg);
+  color: var(--pbi-title);
+  font-size: 13px;
+}
+
+.pbi-header {
+  background: #e2e8f0;
+  border-bottom: 1px solid #cbd5e1;
+  padding: 6px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.pbi-header-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.pbi-badge {
+  background: #f59e0b;
+  color: #111827;
+  padding: 2px 7px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.pbi-slicers-inline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.pbi-slicers-inline select {
+  padding: 4px 8px;
+  border: 1px solid #94a3b8;
+  border-radius: 4px;
+  background: #ffffff;
+  font-size: 12px;
+  color: #1e293b;
+}
+
+.pbi-reset-btn {
+  padding: 4px 10px;
+  border: 1px solid #64748b;
+  border-radius: 4px;
+  background: #ffffff;
+  color: #1e293b;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.pbi-reset-btn:hover {
+  background: #f1f5f9;
+}
+
+.canvas {
+  max-width: 1380px;
+  margin: 12px auto 0;
+  padding: 0 14px 18px;
+}
+
+.title-banner {
+  background: linear-gradient(90deg, #1d4ed8 0%, #3b82f6 100%);
+  color: #ffffff;
+  text-align: center;
+  padding: 12px 16px;
+  border-radius: 4px;
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  margin-bottom: 12px;
+}
+
+.page-section {
+  display: none;
+}
+
+.page-section.active {
+  display: block;
+}
+
+.pbi-card {
+  background: var(--pbi-card);
+  border: 1.5px solid var(--pbi-border);
+  border-radius: 8px;
+  padding: 10px 12px;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+}
+
+.pbi-card-title {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #334155;
+  margin: 0;
+}
+
+.pbi-card-sub {
+  font-size: 11px;
+  color: var(--pbi-sub);
+  margin: 1px 0 8px;
+}
+
+.row-top-p1 {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr 1.15fr;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.row-bottom-p1 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.row-p2 {
+  display: grid;
+  grid-template-columns: 0.85fr 1.65fr;
+  gap: 12px;
+}
+
+.col-p2-left {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.row-p3-top {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.row-p3-bottom {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 12px;
+}
+
+.pbi-table-wrap {
+  max-height: 235px;
+  overflow-y: auto;
+  border: 1px solid #cbd5e1;
+}
+
+table.pbi-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+table.pbi-table th {
+  position: sticky;
+  top: 0;
+  background: #38bdf8;
+  color: #0f172a;
+  font-weight: 700;
+  padding: 5px 8px;
+  border: 1px solid #94a3b8;
+  text-align: left;
+}
+
+table.pbi-table td {
+  padding: 4px 8px;
+  border: 1px solid #cbd5e1;
+}
+
+table.pbi-table tr {
+  cursor: pointer;
+}
+
+table.pbi-table tr.selected td {
+  outline: 2px solid #1d4ed8;
+  font-weight: 700;
+}
+
+table.pbi-table tfoot td {
+  background: #ffffff;
+  font-weight: 700;
+  border-top: 2px solid #334155;
+}
+
+.narrative-box {
+  font-size: 13px;
+  line-height: 1.65;
+  color: #1e293b;
+  padding: 6px 4px;
+}
+
+.narrative-box p {
+  margin: 0 0 12px;
+}
+
+.narrative-box u {
+  text-decoration-thickness: 1.5px;
+  font-weight: 700;
+}
+
+.kpi-spark-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 210px;
+}
+
+.kpi-center-overlay {
+  position: relative;
+}
+
+.kpi-metric-float {
+  position: absolute;
+  left: 50%;
+  top: 48%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  pointer-events: none;
+  background: rgba(255, 255, 255, 0.78);
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+
+.kpi-big {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.kpi-goal {
+  font-size: 11px;
+  color: #334155;
+  margin-top: 2px;
+}
+
+.whatif-box {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+}
+
+.whatif-box input[type="range"] {
+  width: 100%;
+  accent-color: #118dff;
+  cursor: pointer;
+}
+
+.whatif-kpis {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.whatif-mini {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 6px 8px;
+}
+
+.whatif-mini span {
+  display: block;
+  font-size: 10.5px;
+  color: #64748b;
+}
+
+.whatif-mini strong {
+  font-size: 14px;
+  color: #0f172a;
+}
+
+/* Bottom Power BI Page Tabs */
+.pbi-footer-tabs {
+  position: sticky;
+  bottom: 0;
+  background: #e2e8f0;
+  border-top: 1px solid #cbd5e1;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 40;
+}
+
+.pbi-tabs {
+  display: flex;
+  gap: 2px;
+}
+
+.pbi-tab {
+  background: #e2e8f0;
+  border: none;
+  border-top: 3px solid transparent;
+  padding: 9px 16px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #475569;
+  cursor: pointer;
+}
+
+.pbi-tab:hover {
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+.pbi-tab.active {
+  background: #ffffff;
+  color: #0f172a;
+  border-top-color: #118dff;
+}
+
+.tooltip {
+  position: fixed;
+  pointer-events: none;
+  background: rgba(15, 23, 42, 0.94);
+  color: #ffffff;
+  padding: 7px 10px;
+  border-radius: 6px;
+  font-size: 11.5px;
+  line-height: 1.4;
+  z-index: 999;
+  display: none;
+}
+
+@media (max-width: 1020px) {
+  .row-top-p1,
+  .row-p2,
+  .row-p3-top,
+  .row-p3-bottom {
+    grid-template-columns: 1fr;
+  }
+}

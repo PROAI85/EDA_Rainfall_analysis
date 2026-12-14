@@ -1,0 +1,1205 @@
+{
+  "compatibilityLevel": 1606,
+  "model": {
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"FactRainfall\",\"DailyRegressionForecast\",\"Rainfall Adjustment %\"]"
+      },
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "1"
+      },
+      {
+        "name": "PBI_ProTooling",
+        "value": "[\"DevMode\"]"
+      }
+    ],
+    "culture": "en-US",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "relationships": [
+      {
+        "name": "774c6674-6c45-43ec-99bc-0321fa8ad0dc",
+        "fromColumn": "date",
+        "fromTable": "FactRainfall",
+        "joinOnDateBehavior": "datePartOnly",
+        "toColumn": "Date",
+        "toTable": "LocalDateTable_a1cf4212-2329-42c1-8769-ef218375919b"
+      },
+      {
+        "name": "7d05b836-05b3-40d4-bb84-4dc90e8d23ca",
+        "fromColumn": "date",
+        "fromTable": "DailyRegressionForecast",
+        "joinOnDateBehavior": "datePartOnly",
+        "toColumn": "Date",
+        "toTable": "LocalDateTable_fe59eb26-2bef-43da-aac4-0a824658925e"
+      }
+    ],
+    "sourceQueryCulture": "en-IN",
+    "tables": [
+      {
+        "name": "FactRainfall",
+        "columns": [
+          {
+            "name": "date",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              },
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "Short Date",
+            "lineageTag": "0e6d57b2-7af0-47a1-8ff7-8558bc25faaf",
+            "sourceColumn": "date",
+            "summarizeBy": "none",
+            "variations": [
+              {
+                "name": "Variation",
+                "defaultHierarchy": {
+                  "hierarchy": "Date Hierarchy",
+                  "table": "LocalDateTable_a1cf4212-2329-42c1-8769-ef218375919b"
+                },
+                "isDefault": true,
+                "relationship": "774c6674-6c45-43ec-99bc-0321fa8ad0dc"
+              }
+            ]
+          },
+          {
+            "name": "state_code",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "4a696ec4-1af6-4ecb-a2e6-7e61a86d9ff7",
+            "sourceColumn": "state_code",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "state_name",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataCategory": "StateOrProvince",
+            "dataType": "string",
+            "lineageTag": "cc5aecf6-2582-41e7-a304-6ced21eed39b",
+            "sourceColumn": "state_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "actual",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "80ac243f-44de-43cc-ba2c-7a2f970f6674",
+            "sourceColumn": "actual",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "rfs",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "7741668d-e7d1-4267-8251-f0fb98cc6269",
+            "sourceColumn": "rfs",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "normal",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "2349f98c-d451-4aeb-86db-ab549a62e223",
+            "sourceColumn": "normal",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "deviation",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "1831303b-ead2-4e1d-a1b1-2d833666dddf",
+            "sourceColumn": "deviation",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "year",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "ab0c9270-2a74-454a-af07-4f68c2604b53",
+            "sourceColumn": "year",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "month",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "6a2609c1-7409-4b73-8c27-97a419ded489",
+            "sourceColumn": "month",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "month_name",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "27cfdb26-e3d3-4e7e-a6b2-06ce5aa45bf6",
+            "sourceColumn": "month_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "day",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "5ff80829-f10d-451c-8a76-5b3370f1cff3",
+            "sourceColumn": "day",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "day_index",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "053cd2ea-a3dc-4ff3-bda4-ebb81ad48a59",
+            "sourceColumn": "day_index",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "observation_type",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "a92913d6-ebf0-4a44-bd7b-059d6bd52df4",
+            "sourceColumn": "observation_type",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "rainfall_category",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "3abea12b-665e-4510-8b86-354820f5c2b0",
+            "sourceColumn": "rainfall_category",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "9fb76418-7adb-42e1-a0a7-53a16f7293f6",
+        "measures": [
+          {
+            "name": "Total Actual Rainfall",
+            "expression": "SUM('FactRainfall'[actual])",
+            "formatString": "0.00",
+            "lineageTag": "70b1d150-8096-401a-8561-e9a9cca702eb"
+          },
+          {
+            "name": "Total Normal Rainfall",
+            "expression": "SUM('FactRainfall'[normal])",
+            "formatString": "0.00",
+            "lineageTag": "e6d09b76-c27a-49c0-8db1-9824a55b65da"
+          },
+          {
+            "name": "Average Actual Rainfall",
+            "expression": "AVERAGE('FactRainfall'[actual])",
+            "formatString": "0.000",
+            "lineageTag": "af1d5a74-6444-4f24-9232-01a7fd16c3a7"
+          },
+          {
+            "name": "Average Normal Rainfall",
+            "expression": "AVERAGE('FactRainfall'[normal])",
+            "formatString": "0.000",
+            "lineageTag": "eb3cf00b-05cf-43dd-a88d-0138b308b63f"
+          },
+          {
+            "name": "Average Deviation",
+            "expression": "AVERAGE('FactRainfall'[deviation])",
+            "formatString": "0.00",
+            "lineageTag": "983b40f5-8b9d-4f51-9c07-394af31206ab"
+          },
+          {
+            "name": "Total States",
+            "expression": "DISTINCTCOUNT('FactRainfall'[state_name])",
+            "formatString": "0",
+            "lineageTag": "f5d67fa2-d655-4a91-b866-b980b62a672b"
+          },
+          {
+            "name": "Total Observation Days",
+            "expression": "DISTINCTCOUNT('FactRainfall'[date])",
+            "formatString": "0",
+            "lineageTag": "b488ac9e-397b-4d08-a595-cbe609d4056e"
+          },
+          {
+            "name": "Total Observations",
+            "expression": "COUNTROWS('FactRainfall')",
+            "formatString": "#,0",
+            "lineageTag": "dd998bdb-75d3-43d0-9d61-1ec9007d145e"
+          },
+          {
+            "name": "Positive Rainfall Observations",
+            "expression": "CALCULATE(COUNTROWS('FactRainfall'), 'FactRainfall'[actual] > 0)",
+            "formatString": "#,0",
+            "lineageTag": "6b31fae3-b918-4416-86be-0e09beec9889"
+          },
+          {
+            "name": "Zero Rainfall Observations",
+            "expression": "CALCULATE(COUNTROWS('FactRainfall'), 'FactRainfall'[actual] = 0)",
+            "formatString": "#,0",
+            "lineageTag": "991db535-c364-471e-9a08-126bd5a15559"
+          },
+          {
+            "name": "Rainfall Deficit Count",
+            "expression": "CALCULATE(COUNTROWS('FactRainfall'), 'FactRainfall'[rainfall_category] = \"Deficit\")",
+            "formatString": "#,0",
+            "lineageTag": "6bdc6483-95de-453c-af81-cca40e06424f"
+          },
+          {
+            "name": "Rainfall Excess Count",
+            "expression": "CALCULATE(COUNTROWS('FactRainfall'), 'FactRainfall'[rainfall_category] = \"Excess\")",
+            "formatString": "#,0",
+            "lineageTag": "7911de6b-e47f-4156-bb9d-550f3dac0a56"
+          },
+          {
+            "name": "Rainfall Adjustment Value",
+            "expression": "SELECTEDVALUE('Rainfall Adjustment %'[Rainfall Adjustment %], 0)",
+            "formatString": "0",
+            "lineageTag": "ae7fbd95-ee48-44de-82c5-3837899d6686"
+          },
+          {
+            "name": "Adjusted Rainfall",
+            "expression": "[Total Actual Rainfall] * (1 + DIVIDE([Rainfall Adjustment Value], 100, 0))",
+            "formatString": "0.00",
+            "lineageTag": "995b6474-edf1-48fe-a8fc-30cce26eb67c"
+          },
+          {
+            "name": "Rainfall Difference",
+            "expression": "[Adjusted Rainfall] - [Total Actual Rainfall]",
+            "formatString": "+0.00;-0.00;0.00",
+            "lineageTag": "1860fc1e-4817-4e98-8d69-37dbfcdde526"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FactRainfall",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"C:\\Users\\Prajwal\\.gemini\\antigravity\\scratch\\rainfall-variation-analysis\\data\\rs_cleaned.csv\"),[Delimiter=\",\", Columns=14, Encoding=65001, QuoteStyle=QuoteStyle.None]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(#\"Promoted Headers\",{{\"date\", type date}, {\"state_code\", Int64.Type}, {\"state_name\", type text}, {\"actual\", type number}, {\"rfs\", type number}, {\"normal\", type number}, {\"deviation\", type number}, {\"year\", Int64.Type}, {\"month\", Int64.Type}, {\"month_name\", type text}, {\"day\", Int64.Type}, {\"day_index\", Int64.Type}, {\"observation_type\", type text}, {\"rainfall_category\", type text}})",
+                "in",
+                "    #\"Changed Type\""
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DailyRegressionForecast",
+        "columns": [
+          {
+            "name": "date",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              },
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "Short Date",
+            "lineageTag": "043b9f37-424a-4b34-ae46-406bb9bdc5a0",
+            "sourceColumn": "date",
+            "summarizeBy": "none",
+            "variations": [
+              {
+                "name": "Variation",
+                "defaultHierarchy": {
+                  "hierarchy": "Date Hierarchy",
+                  "table": "LocalDateTable_fe59eb26-2bef-43da-aac4-0a824658925e"
+                },
+                "isDefault": true,
+                "relationship": "7d05b836-05b3-40d4-bb84-4dc90e8d23ca"
+              }
+            ]
+          },
+          {
+            "name": "states_reported",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "aa59b9db-5e40-4928-9e06-19d91f10b4a3",
+            "sourceColumn": "states_reported",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "total_actual",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "da0688f7-255b-4428-af6f-b3b725b46c5a",
+            "sourceColumn": "total_actual",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "avg_actual",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "1bbfb6fd-435d-4b2c-b0a2-4445c90f659a",
+            "sourceColumn": "avg_actual",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "avg_normal",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "12425987-980d-46ab-9412-accc822e1bcf",
+            "sourceColumn": "avg_normal",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "avg_deviation",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "daf892a2-9c5a-4151-982b-1379a946fb6d",
+            "sourceColumn": "avg_deviation",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "positive_states",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "f783a22a-6124-430a-ba49-91bfe38f4833",
+            "sourceColumn": "positive_states",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "day_index",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "74b28ec3-c6ff-4b07-8cd3-b9fc5fc7e92d",
+            "sourceColumn": "day_index",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "predicted_avg_actual",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "9d538500-f1ba-42a3-b735-3233fda457ec",
+            "sourceColumn": "predicted_avg_actual",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "record_type",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "ed0af573-dd38-445c-94da-8f2e3d4f273b",
+            "sourceColumn": "record_type",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "is_forecast",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "boolean",
+            "lineageTag": "ae93b29b-4dae-4276-b583-aebe4ab20983",
+            "sourceColumn": "is_forecast",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "d1f93eea-458a-4d8a-824f-329d2626f46c",
+        "measures": [
+          {
+            "name": "Observed Daily Avg Rainfall",
+            "expression": "CALCULATE(AVERAGE('DailyRegressionForecast'[avg_actual]), 'DailyRegressionForecast'[is_forecast] = FALSE())",
+            "formatString": "0.000",
+            "lineageTag": "0d6a5555-9340-42ee-8979-ea123cd1773d"
+          },
+          {
+            "name": "Predicted Rainfall Estimate",
+            "expression": "AVERAGE('DailyRegressionForecast'[predicted_avg_actual])",
+            "formatString": "0.000",
+            "lineageTag": "3e3a110f-18c6-4c16-88ee-ab495f7bffda"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DailyRegressionForecast",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"C:\\Users\\Prajwal\\.gemini\\antigravity\\scratch\\rainfall-variation-analysis\\data\\daily_regression_and_forecast.csv\"),[Delimiter=\",\", Columns=11, Encoding=65001, QuoteStyle=QuoteStyle.None]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(#\"Promoted Headers\",{{\"date\", type date}, {\"states_reported\", Int64.Type}, {\"total_actual\", type number}, {\"avg_actual\", type number}, {\"avg_normal\", type number}, {\"avg_deviation\", type number}, {\"positive_states\", Int64.Type}, {\"day_index\", Int64.Type}, {\"predicted_avg_actual\", type number}, {\"record_type\", type text}, {\"is_forecast\", type logical}})",
+                "in",
+                "    #\"Changed Type\""
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Rainfall Adjustment %",
+        "columns": [
+          {
+            "name": "Rainfall Adjustment %",
+            "dataType": "int64",
+            "lineageTag": "e9ec7955-a629-4ad5-a27c-51ff3efdbecd",
+            "sourceColumn": "Rainfall Adjustment %"
+          }
+        ],
+        "lineageTag": "064de227-e15b-41c1-91a6-a50ac3da69a5",
+        "partitions": [
+          {
+            "name": "Rainfall Adjustment %",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = #table(type table [#\"Rainfall Adjustment %\"=Int64.Type], List.Transform({-10..20}, each {_ * 5}))",
+                "in",
+                "    Source"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DateTableTemplate_e7157716-ec2a-4787-85d5-1b6f62115835",
+        "annotations": [
+          {
+            "name": "__PBI_TemplateDateTable",
+            "value": "true"
+          },
+          {
+            "name": "DefaultItem",
+            "value": "DateHierarchy"
+          }
+        ],
+        "columns": [
+          {
+            "name": "Date",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataCategory": "PaddedDateTableDates",
+            "dataType": "dateTime",
+            "formatString": "General Date",
+            "isHidden": true,
+            "isNameInferred": true,
+            "lineageTag": "86202e3d-09ab-4196-8abd-c0ad1cf2df4d",
+            "sourceColumn": "[Date]",
+            "summarizeBy": "none",
+            "type": "calculatedTableColumn"
+          },
+          {
+            "name": "Year",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Year"
+              }
+            ],
+            "dataCategory": "Years",
+            "dataType": "int64",
+            "expression": "YEAR([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "ef416bae-aa33-4268-9d0a-86e7f6b27949",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "MonthNo",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "MonthNumber"
+              }
+            ],
+            "dataCategory": "MonthOfYear",
+            "dataType": "int64",
+            "expression": "MONTH([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "e345c911-839d-46b9-862c-4053f9bac5fc",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Month",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Month"
+              }
+            ],
+            "dataCategory": "Months",
+            "dataType": "string",
+            "expression": "FORMAT([Date], \"MMMM\")",
+            "isHidden": true,
+            "lineageTag": "e15cc1cf-614d-45b6-ac9f-a772a5550010",
+            "sortByColumn": "MonthNo",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "QuarterNo",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "QuarterNumber"
+              }
+            ],
+            "dataCategory": "QuarterOfYear",
+            "dataType": "int64",
+            "expression": "INT(([MonthNo] + 2) / 3)",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "4c550fb1-941a-4f9d-847d-92760968c4ef",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Quarter",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Quarter"
+              }
+            ],
+            "dataCategory": "Quarters",
+            "dataType": "string",
+            "expression": "\"Qtr \" & [QuarterNo]",
+            "isHidden": true,
+            "lineageTag": "0f1c739a-b4d5-4079-97a6-492ecc9b6c5d",
+            "sortByColumn": "QuarterNo",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Day",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Day"
+              }
+            ],
+            "dataCategory": "DayOfMonth",
+            "dataType": "int64",
+            "expression": "DAY([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "07379f03-2f7d-41b8-8986-bbaa6e27743f",
+            "summarizeBy": "none",
+            "type": "calculated"
+          }
+        ],
+        "hierarchies": [
+          {
+            "name": "Date Hierarchy",
+            "annotations": [
+              {
+                "name": "TemplateId",
+                "value": "DateHierarchy"
+              }
+            ],
+            "levels": [
+              {
+                "name": "Year",
+                "column": "Year",
+                "lineageTag": "62253173-7988-4525-9a1d-50cdb77796b6",
+                "ordinal": 0
+              },
+              {
+                "name": "Quarter",
+                "column": "Quarter",
+                "lineageTag": "e051a0f0-1dc1-4a96-b153-4802867cad0b",
+                "ordinal": 1
+              },
+              {
+                "name": "Month",
+                "column": "Month",
+                "lineageTag": "7f13f50d-4b1c-4850-8133-7f84a1aa74f2",
+                "ordinal": 2
+              },
+              {
+                "name": "Day",
+                "column": "Day",
+                "lineageTag": "5593e46d-bec4-47b3-82fa-c8a31a457144",
+                "ordinal": 3
+              }
+            ],
+            "lineageTag": "a6a6c223-f39c-41e4-abf6-86e66d9050cf"
+          }
+        ],
+        "isHidden": true,
+        "isPrivate": true,
+        "lineageTag": "5254b5a4-0c64-4ad3-a880-d9d6bb6fb0e1",
+        "partitions": [
+          {
+            "name": "DateTableTemplate_e7157716-ec2a-4787-85d5-1b6f62115835",
+            "mode": "import",
+            "source": {
+              "expression": "Calendar(Date(2015,1,1), Date(2015,1,1))",
+              "type": "calculated"
+            }
+          }
+        ]
+      },
+      {
+        "name": "LocalDateTable_a1cf4212-2329-42c1-8769-ef218375919b",
+        "annotations": [
+          {
+            "name": "__PBI_LocalDateTable",
+            "value": "true"
+          }
+        ],
+        "columns": [
+          {
+            "name": "Date",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataCategory": "PaddedDateTableDates",
+            "dataType": "dateTime",
+            "formatString": "General Date",
+            "isHidden": true,
+            "isNameInferred": true,
+            "lineageTag": "7db79050-018c-4626-b74f-1aa2da976c35",
+            "sourceColumn": "[Date]",
+            "summarizeBy": "none",
+            "type": "calculatedTableColumn"
+          },
+          {
+            "name": "Year",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Year"
+              }
+            ],
+            "dataCategory": "Years",
+            "dataType": "int64",
+            "expression": "YEAR([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "2c17f477-16ab-40cb-8cae-4189833ae71c",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "MonthNo",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "MonthNumber"
+              }
+            ],
+            "dataCategory": "MonthOfYear",
+            "dataType": "int64",
+            "expression": "MONTH([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "06eaa1ab-3313-4f23-b5f6-e47a2c6fa65a",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Month",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Month"
+              }
+            ],
+            "dataCategory": "Months",
+            "dataType": "string",
+            "expression": "FORMAT([Date], \"MMMM\")",
+            "isHidden": true,
+            "lineageTag": "fdb79ba6-6938-4652-b580-4a06961fa5c7",
+            "sortByColumn": "MonthNo",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "QuarterNo",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "QuarterNumber"
+              }
+            ],
+            "dataCategory": "QuarterOfYear",
+            "dataType": "int64",
+            "expression": "INT(([MonthNo] + 2) / 3)",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "b3c5dd77-c1cd-4610-bee4-5b549df5e2f4",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Quarter",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Quarter"
+              }
+            ],
+            "dataCategory": "Quarters",
+            "dataType": "string",
+            "expression": "\"Qtr \" & [QuarterNo]",
+            "isHidden": true,
+            "lineageTag": "f0fea7be-d08d-4d9c-a6ac-dd1d550ba98d",
+            "sortByColumn": "QuarterNo",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Day",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Day"
+              }
+            ],
+            "dataCategory": "DayOfMonth",
+            "dataType": "int64",
+            "expression": "DAY([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "2e33de01-6cc9-4744-9878-6eb856ca69d3",
+            "summarizeBy": "none",
+            "type": "calculated"
+          }
+        ],
+        "hierarchies": [
+          {
+            "name": "Date Hierarchy",
+            "annotations": [
+              {
+                "name": "TemplateId",
+                "value": "DateHierarchy"
+              }
+            ],
+            "levels": [
+              {
+                "name": "Year",
+                "column": "Year",
+                "lineageTag": "cb48e823-6a17-49fd-a42b-85535ebb9d5b",
+                "ordinal": 0
+              },
+              {
+                "name": "Quarter",
+                "column": "Quarter",
+                "lineageTag": "aba887db-3482-4e6c-a3bf-a8f118b9b01a",
+                "ordinal": 1
+              },
+              {
+                "name": "Month",
+                "column": "Month",
+                "lineageTag": "55fb7843-a3f9-49c3-97f9-438d17ce5d98",
+                "ordinal": 2
+              },
+              {
+                "name": "Day",
+                "column": "Day",
+                "lineageTag": "cb52b7e2-be21-418b-8925-23265d799e3c",
+                "ordinal": 3
+              }
+            ],
+            "lineageTag": "88db3734-bebf-412a-907d-f69bba9886b9"
+          }
+        ],
+        "isHidden": true,
+        "lineageTag": "28b9a7d9-2096-4d5a-a937-3198b29ca100",
+        "partitions": [
+          {
+            "name": "LocalDateTable_a1cf4212-2329-42c1-8769-ef218375919b",
+            "mode": "import",
+            "source": {
+              "expression": "Calendar(Date(Year(MIN('FactRainfall'[date])), 1, 1), Date(Year(MAX('FactRainfall'[date])), 12, 31))",
+              "type": "calculated"
+            }
+          }
+        ],
+        "showAsVariationsOnly": true
+      },
+      {
+        "name": "LocalDateTable_fe59eb26-2bef-43da-aac4-0a824658925e",
+        "annotations": [
+          {
+            "name": "__PBI_LocalDateTable",
+            "value": "true"
+          }
+        ],
+        "columns": [
+          {
+            "name": "Date",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataCategory": "PaddedDateTableDates",
+            "dataType": "dateTime",
+            "formatString": "General Date",
+            "isHidden": true,
+            "isNameInferred": true,
+            "lineageTag": "bebd3b1d-ae2c-4480-aaef-c80ca38e95e9",
+            "sourceColumn": "[Date]",
+            "summarizeBy": "none",
+            "type": "calculatedTableColumn"
+          },
+          {
+            "name": "Year",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Year"
+              }
+            ],
+            "dataCategory": "Years",
+            "dataType": "int64",
+            "expression": "YEAR([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "94adf6fd-8221-4a7f-9cac-fb68e95296b8",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "MonthNo",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "MonthNumber"
+              }
+            ],
+            "dataCategory": "MonthOfYear",
+            "dataType": "int64",
+            "expression": "MONTH([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "fdb56ecf-a6fe-4219-baec-dbed733798dc",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Month",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Month"
+              }
+            ],
+            "dataCategory": "Months",
+            "dataType": "string",
+            "expression": "FORMAT([Date], \"MMMM\")",
+            "isHidden": true,
+            "lineageTag": "597b2f75-d363-4ebe-9f1f-caffb0f8f77e",
+            "sortByColumn": "MonthNo",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "QuarterNo",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "QuarterNumber"
+              }
+            ],
+            "dataCategory": "QuarterOfYear",
+            "dataType": "int64",
+            "expression": "INT(([MonthNo] + 2) / 3)",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "da1b4a04-e665-40f7-813e-31a19dc4ab0a",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Quarter",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Quarter"
+              }
+            ],
+            "dataCategory": "Quarters",
+            "dataType": "string",
+            "expression": "\"Qtr \" & [QuarterNo]",
+            "isHidden": true,
+            "lineageTag": "cc237c55-bcfb-4b80-97ca-2015245e639f",
+            "sortByColumn": "QuarterNo",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Day",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Day"
+              }
+            ],
+            "dataCategory": "DayOfMonth",
+            "dataType": "int64",
+            "expression": "DAY([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "5ba4ff24-4d23-41da-a777-aa74edacdf58",
+            "summarizeBy": "none",
+            "type": "calculated"
+          }
+        ],
+        "hierarchies": [
+          {
+            "name": "Date Hierarchy",
+            "annotations": [
+              {
+                "name": "TemplateId",
+                "value": "DateHierarchy"
+              }
+            ],
+            "levels": [
+              {
+                "name": "Year",
+                "column": "Year",
+                "lineageTag": "5cb4f3db-d2f7-4f91-9ca1-bf71d6ccd9d6",
+                "ordinal": 0
+              },
+              {
+                "name": "Quarter",
+                "column": "Quarter",
+                "lineageTag": "47a47e71-35e2-401d-a88d-5285479562d6",
+                "ordinal": 1
+              },
+              {
+                "name": "Month",
+                "column": "Month",
+                "lineageTag": "26771970-93ea-4678-abd8-7bdcbae76c8a",
+                "ordinal": 2
+              },
+              {
+                "name": "Day",
+                "column": "Day",
+                "lineageTag": "a2b38e5e-064d-4ac1-bec6-c4c84234bbe9",
+                "ordinal": 3
+              }
+            ],
+            "lineageTag": "fe4b4f09-bc8f-4839-bfca-ac2c327ea408"
+          }
+        ],
+        "isHidden": true,
+        "lineageTag": "744876e8-4439-4f6e-b88c-ac9ac77ec8ea",
+        "partitions": [
+          {
+            "name": "LocalDateTable_fe59eb26-2bef-43da-aac4-0a824658925e",
+            "mode": "import",
+            "source": {
+              "expression": "Calendar(Date(Year(MIN('DailyRegressionForecast'[date])), 1, 1), Date(Year(MAX('DailyRegressionForecast'[date])), 12, 31))",
+              "type": "calculated"
+            }
+          }
+        ],
+        "showAsVariationsOnly": true
+      }
+    ]
+  }
+}

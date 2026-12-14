@@ -1,0 +1,1721 @@
+date,state_code,state_name,actual,rfs,normal,deviation,year,month,month_name,day,day_index,observation_type,rainfall_category
+2009-01-01,28,Andhra Pradesh,0.0,0.0,0.45,-100.0,2009,1,January,1,1,Zero Rainfall,Deficit
+2009-01-01,12,Arunachal Pradesh,0.0,0.0,0.79,-100.0,2009,1,January,1,1,Zero Rainfall,Deficit
+2009-01-01,18,Assam,0.0,0.0,0.52,-100.0,2009,1,January,1,1,Zero Rainfall,Deficit
+2009-01-01,10,Bihar,0.0,0.0,0.14,-100.0,2009,1,January,1,1,Zero Rainfall,Deficit
+2009-01-01,4,Chandigarh,0.0,0.0,1.2,-100.0,2009,1,January,1,1,Zero Rainfall,Deficit
+2009-01-01,22,Chhattisgarh,0.0,0.0,0.24,-100.0,2009,1,January,1,1,Zero Rainfall,Deficit
+2009-01-01,7,Delhi,0.0,0.0,0.9,-100.0,2009,1,January,1,1,Zero Rainfall,Deficit
+2009-01-01,24,Gujarat,0.0,0.0,0.01,-100.0,2009,1,January,1,1,Zero Rainfall,Deficit
+2009-01-01,6,Haryana,0.0,0.006446,0.94,-100.0,2009,1,January,1,1,Zero Rainfall,Deficit
+2009-01-01,2,Himachal Pradesh,0.0,0.008566,3.31,-100.0,2009,1,January,1,1,Zero Rainfall,Deficit
+2009-01-01,1,Jammu And Kashmir,0.0,0.0,2.42,-100.0,2009,1,January,1,1,Zero Rainfall,Deficit
+2009-01-01,29,Karnataka,0.01,0.088478,0.11,-90.91,2009,1,January,1,1,Positive Rainfall,Deficit
+2009-01-01,32,Kerala,0.38,0.525378,0.21,80.95,2009,1,January,1,1,Positive Rainfall,Excess
+2009-01-01,23,Madhya Pradesh,0.0,0.013596,0.31,-100.0,2009,1,January,1,1,Zero Rainfall,Deficit
+2009-01-01,27,Maharashtra,0.0,0.0,0.31,-100.0,2009,1,January,1,1,Zero Rainfall,Deficit
+2009-01-01,14,Manipur,0.0,0.0,0.06,-100.0,2009,1,January,1,1,Zero Rainfall,Deficit
+2009-01-01,15,Mizoram,0.0,0.0,0.7,-100.0,2009,1,January,1,1,Zero Rainfall,Deficit
+2009-01-01,13,Nagaland,0.0,0.0,0.14,-100.0,2009,1,January,1,1,Zero Rainfall,Deficit
+2009-01-01,21,Odisha,0.0,0.0,0.17,-100.0,2009,1,January,1,1,Zero Rainfall,Deficit
+2009-01-01,34,Puducherry,0.0,0.0,8.4,-100.0,2009,1,January,1,1,Zero Rainfall,Deficit
+2009-01-01,3,Punjab,0.0,0.0,0.4,-100.0,2009,1,January,1,1,Zero Rainfall,Deficit
+2009-01-01,8,Rajasthan,0.0,0.010813,0.15,-100.0,2009,1,January,1,1,Zero Rainfall,Deficit
+2009-01-01,11,Sikkim,0.09,0.021218,1.1,-91.82,2009,1,January,1,1,Positive Rainfall,Deficit
+2009-01-01,33,Tamil Nadu,0.0,0.0,1.21,-100.0,2009,1,January,1,1,Zero Rainfall,Deficit
+2009-01-01,36,Telangana,0.0,0.0,0.17,-100.0,2009,1,January,1,1,Zero Rainfall,Deficit
+2009-01-01,16,Tripura,0.0,0.0,0.09,-100.0,2009,1,January,1,1,Zero Rainfall,Deficit
+2009-01-01,9,Uttar Pradesh,0.07,0.564125,0.72,-90.28,2009,1,January,1,1,Positive Rainfall,Deficit
+2009-01-01,5,Uttarakhand,0.0,0.003906,2.19,-100.0,2009,1,January,1,1,Zero Rainfall,Deficit
+2009-01-01,19,West Bengal,0.04,0.103831,0.02,100.0,2009,1,January,1,1,Positive Rainfall,Excess
+2009-01-02,28,Andhra Pradesh,0.0,0.0,0.53,-100.0,2009,1,January,2,2,Zero Rainfall,Deficit
+2009-01-02,12,Arunachal Pradesh,0.0,0.0,0.59,-100.0,2009,1,January,2,2,Zero Rainfall,Deficit
+2009-01-02,18,Assam,0.0,0.001168,0.14,-100.0,2009,1,January,2,2,Zero Rainfall,Deficit
+2009-01-02,10,Bihar,0.0,0.0,0.32,-100.0,2009,1,January,2,2,Zero Rainfall,Deficit
+2009-01-02,4,Chandigarh,0.0,0.0,0.6,-100.0,2009,1,January,2,2,Zero Rainfall,Deficit
+2009-01-02,22,Chhattisgarh,0.0,0.0,0.32,-100.0,2009,1,January,2,2,Zero Rainfall,Deficit
+2009-01-02,7,Delhi,0.0,0.0,0.3,-100.0,2009,1,January,2,2,Zero Rainfall,Deficit
+2009-01-02,24,Gujarat,0.0,0.0,0.09,-100.0,2009,1,January,2,2,Zero Rainfall,Deficit
+2009-01-02,6,Haryana,0.0,0.0,0.73,-100.0,2009,1,January,2,2,Zero Rainfall,Deficit
+2009-01-02,2,Himachal Pradesh,0.0,0.0,2.33,-100.0,2009,1,January,2,2,Zero Rainfall,Deficit
+2009-01-02,1,Jammu And Kashmir,0.0,0.0,2.15,-100.0,2009,1,January,2,2,Zero Rainfall,Deficit
+2009-01-02,20,Jharkhand,0.0,0.0,0.22,-100.0,2009,1,January,2,2,Zero Rainfall,Deficit
+2009-01-02,29,Karnataka,0.0,0.0,0.09,-100.0,2009,1,January,2,2,Zero Rainfall,Deficit
+2009-01-02,32,Kerala,0.0,0.0,0.34,-100.0,2009,1,January,2,2,Zero Rainfall,Deficit
+2009-01-02,23,Madhya Pradesh,0.0,0.0,0.45,-100.0,2009,1,January,2,2,Zero Rainfall,Deficit
+2009-01-02,27,Maharashtra,0.0,0.0,0.12,-100.0,2009,1,January,2,2,Zero Rainfall,Deficit
+2009-01-02,14,Manipur,0.0,0.0,0.12,-100.0,2009,1,January,2,2,Zero Rainfall,Deficit
+2009-01-02,13,Nagaland,0.0,0.0,0.27,-100.0,2009,1,January,2,2,Zero Rainfall,Deficit
+2009-01-02,21,Odisha,0.0,0.0,0.43,-100.0,2009,1,January,2,2,Zero Rainfall,Deficit
+2009-01-02,34,Puducherry,0.0,0.0,1.0,-100.0,2009,1,January,2,2,Zero Rainfall,Deficit
+2009-01-02,3,Punjab,0.0,0.0,0.51,-100.0,2009,1,January,2,2,Zero Rainfall,Deficit
+2009-01-02,8,Rajasthan,0.0,0.0,0.15,-100.0,2009,1,January,2,2,Zero Rainfall,Deficit
+2009-01-02,11,Sikkim,9.4,2.285281,1.3,623.08,2009,1,January,2,2,Positive Rainfall,Excess
+2009-01-02,33,Tamil Nadu,0.04,0.205652,0.74,-94.59,2009,1,January,2,2,Positive Rainfall,Deficit
+2009-01-02,36,Telangana,0.0,0.0,0.17,-100.0,2009,1,January,2,2,Zero Rainfall,Deficit
+2009-01-02,16,Tripura,0.0,0.0,0.06,-100.0,2009,1,January,2,2,Zero Rainfall,Deficit
+2009-01-02,9,Uttar Pradesh,0.0,0.0,0.59,-100.0,2009,1,January,2,2,Zero Rainfall,Deficit
+2009-01-02,5,Uttarakhand,0.0,0.0,2.78,-100.0,2009,1,January,2,2,Zero Rainfall,Deficit
+2009-01-02,19,West Bengal,0.2,0.573094,0.16,25.0,2009,1,January,2,2,Positive Rainfall,Excess
+2009-01-03,28,Andhra Pradesh,0.02,0.097688,0.25,-92.0,2009,1,January,3,3,Positive Rainfall,Deficit
+2009-01-03,12,Arunachal Pradesh,0.12,0.323024,1.36,-91.18,2009,1,January,3,3,Positive Rainfall,Deficit
+2009-01-03,18,Assam,0.02,0.058081,0.21,-90.48,2009,1,January,3,3,Positive Rainfall,Deficit
+2009-01-03,10,Bihar,0.0,0.0,0.21,-100.0,2009,1,January,3,3,Zero Rainfall,Deficit
+2009-01-03,4,Chandigarh,0.0,0.0,0.2,-100.0,2009,1,January,3,3,Zero Rainfall,Deficit
+2009-01-03,22,Chhattisgarh,0.0,0.000115,0.37,-100.0,2009,1,January,3,3,Zero Rainfall,Deficit
+2009-01-03,7,Delhi,0.0,0.0,0.3,-100.0,2009,1,January,3,3,Zero Rainfall,Deficit
+2009-01-03,24,Gujarat,0.0,0.0,0.07,-100.0,2009,1,January,3,3,Zero Rainfall,Deficit
+2009-01-03,6,Haryana,0.0,0.0,0.28,-100.0,2009,1,January,3,3,Zero Rainfall,Deficit
+2009-01-03,2,Himachal Pradesh,0.0,0.0,1.58,-100.0,2009,1,January,3,3,Zero Rainfall,Deficit
+2009-01-03,1,Jammu And Kashmir,0.0,0.0,1.83,-100.0,2009,1,January,3,3,Zero Rainfall,Deficit
+2009-01-03,20,Jharkhand,0.0,0.0,0.39,-100.0,2009,1,January,3,3,Zero Rainfall,Deficit
+2009-01-03,29,Karnataka,0.0,0.0,0.07,-100.0,2009,1,January,3,3,Zero Rainfall,Deficit
+2009-01-03,32,Kerala,0.0,0.0,0.62,-100.0,2009,1,January,3,3,Zero Rainfall,Deficit
+2009-01-03,23,Madhya Pradesh,0.0,0.0,0.34,-100.0,2009,1,January,3,3,Zero Rainfall,Deficit
+2009-01-03,27,Maharashtra,0.0,0.0,0.07,-100.0,2009,1,January,3,3,Zero Rainfall,Deficit
+2009-01-03,21,Odisha,0.0,0.001041,0.52,-100.0,2009,1,January,3,3,Zero Rainfall,Deficit
+2009-01-03,34,Puducherry,0.02,0.00039,0.5,-96.0,2009,1,January,3,3,Positive Rainfall,Deficit
+2009-01-03,3,Punjab,0.0,0.0,0.55,-100.0,2009,1,January,3,3,Zero Rainfall,Deficit
+2009-01-03,8,Rajasthan,0.01,0.114927,0.16,-93.75,2009,1,January,3,3,Positive Rainfall,Deficit
+2009-01-03,11,Sikkim,0.0,0.0,0.3,-100.0,2009,1,January,3,3,Zero Rainfall,Deficit
+2009-01-03,33,Tamil Nadu,0.0,0.021929,1.38,-100.0,2009,1,January,3,3,Zero Rainfall,Deficit
+2009-01-03,36,Telangana,0.0,0.007889,0.07,-100.0,2009,1,January,3,3,Zero Rainfall,Deficit
+2009-01-03,16,Tripura,0.0,0.0,0.05,-100.0,2009,1,January,3,3,Zero Rainfall,Deficit
+2009-01-03,9,Uttar Pradesh,0.0,0.0,0.37,-100.0,2009,1,January,3,3,Zero Rainfall,Deficit
+2009-01-03,5,Uttarakhand,0.0,0.0,1.34,-100.0,2009,1,January,3,3,Zero Rainfall,Deficit
+2009-01-03,19,West Bengal,0.0,0.0,0.31,-100.0,2009,1,January,3,3,Zero Rainfall,Deficit
+2009-01-04,28,Andhra Pradesh,0.0,0.0,0.13,-100.0,2009,1,January,4,4,Zero Rainfall,Deficit
+2009-01-04,12,Arunachal Pradesh,0.0,0.0,1.47,-100.0,2009,1,January,4,4,Zero Rainfall,Deficit
+2009-01-04,18,Assam,0.0,0.0,0.43,-100.0,2009,1,January,4,4,Zero Rainfall,Deficit
+2009-01-04,10,Bihar,0.0,0.0,0.52,-100.0,2009,1,January,4,4,Zero Rainfall,Deficit
+2009-01-04,4,Chandigarh,0.3,0.001222,0.7,-57.14,2009,1,January,4,4,Positive Rainfall,Deficit
+2009-01-04,22,Chhattisgarh,0.0,0.0,0.3,-100.0,2009,1,January,4,4,Zero Rainfall,Deficit
+2009-01-04,7,Delhi,0.0,0.0,0.5,-100.0,2009,1,January,4,4,Zero Rainfall,Deficit
+2009-01-04,30,Goa,0.0,0.0,0.2,-100.0,2009,1,January,4,4,Zero Rainfall,Deficit
+2009-01-04,24,Gujarat,0.0,0.0,0.05,-100.0,2009,1,January,4,4,Zero Rainfall,Deficit
+2009-01-04,6,Haryana,0.08,0.124641,0.84,-90.48,2009,1,January,4,4,Positive Rainfall,Deficit
+2009-01-04,2,Himachal Pradesh,6.0,11.578054,1.92,212.5,2009,1,January,4,4,Positive Rainfall,Excess
+2009-01-04,1,Jammu And Kashmir,0.0,0.0,2.64,-100.0,2009,1,January,4,4,Zero Rainfall,Deficit
+2009-01-04,20,Jharkhand,0.0,0.0,0.67,-100.0,2009,1,January,4,4,Zero Rainfall,Deficit
+2009-01-04,29,Karnataka,0.0,0.0,0.08,-100.0,2009,1,January,4,4,Zero Rainfall,Deficit
+2009-01-04,32,Kerala,0.0,0.0,0.94,-100.0,2009,1,January,4,4,Zero Rainfall,Deficit
+2009-01-04,23,Madhya Pradesh,0.0,0.0,0.41,-100.0,2009,1,January,4,4,Zero Rainfall,Deficit
+2009-01-04,27,Maharashtra,0.0,0.0,0.14,-100.0,2009,1,January,4,4,Zero Rainfall,Deficit
+2009-01-04,14,Manipur,0.0,0.0,0.4,-100.0,2009,1,January,4,4,Zero Rainfall,Deficit
+2009-01-04,17,Meghalaya,0.0,0.0,0.47,-100.0,2009,1,January,4,4,Zero Rainfall,Deficit
+2009-01-04,13,Nagaland,0.0,0.0,0.54,-100.0,2009,1,January,4,4,Zero Rainfall,Deficit
+2009-01-04,21,Odisha,0.0,0.0,0.51,-100.0,2009,1,January,4,4,Zero Rainfall,Deficit
+2009-01-04,34,Puducherry,0.0,0.0,4.5,-100.0,2009,1,January,4,4,Zero Rainfall,Deficit
+2009-01-04,3,Punjab,1.78,3.087611,1.13,57.52,2009,1,January,4,4,Positive Rainfall,Excess
+2009-01-04,8,Rajasthan,0.0,0.033657,0.15,-100.0,2009,1,January,4,4,Zero Rainfall,Deficit
+2009-01-04,11,Sikkim,0.0,0.0,1.3,-100.0,2009,1,January,4,4,Zero Rainfall,Deficit
+2009-01-04,33,Tamil Nadu,0.0,0.021261,0.92,-100.0,2009,1,January,4,4,Zero Rainfall,Deficit
+2009-01-04,36,Telangana,0.0,0.0,0.02,-100.0,2009,1,January,4,4,Zero Rainfall,Deficit
+2009-01-04,16,Tripura,0.0,0.0,0.21,-100.0,2009,1,January,4,4,Zero Rainfall,Deficit
+2009-01-04,9,Uttar Pradesh,0.01,0.059437,0.38,-97.37,2009,1,January,4,4,Positive Rainfall,Deficit
+2009-01-04,5,Uttarakhand,1.15,2.117419,1.05,9.52,2009,1,January,4,4,Positive Rainfall,Near Normal
+2009-01-04,19,West Bengal,0.0,0.0,0.87,-100.0,2009,1,January,4,4,Zero Rainfall,Deficit
+2009-01-05,28,Andhra Pradesh,0.0,0.0,0.06,-100.0,2009,1,January,5,5,Zero Rainfall,Deficit
+2009-01-05,12,Arunachal Pradesh,0.05,0.153041,0.74,-93.24,2009,1,January,5,5,Positive Rainfall,Deficit
+2009-01-05,18,Assam,0.02,0.045656,0.35,-94.29,2009,1,January,5,5,Positive Rainfall,Deficit
+2009-01-05,10,Bihar,0.0,0.0,0.56,-100.0,2009,1,January,5,5,Zero Rainfall,Deficit
+2009-01-05,4,Chandigarh,0.3,0.001222,0.6,-50.0,2009,1,January,5,5,Positive Rainfall,Deficit
+2009-01-05,22,Chhattisgarh,0.0,0.0,0.46,-100.0,2009,1,January,5,5,Zero Rainfall,Deficit
+2009-01-05,7,Delhi,0.0,0.0,0.5,-100.0,2009,1,January,5,5,Zero Rainfall,Deficit
+2009-01-05,30,Goa,0.0,0.0,0.2,-100.0,2009,1,January,5,5,Zero Rainfall,Deficit
+2009-01-05,24,Gujarat,0.0,0.0,0.09,-100.0,2009,1,January,5,5,Zero Rainfall,Deficit
+2009-01-05,6,Haryana,0.12,0.184413,0.9,-86.67,2009,1,January,5,5,Positive Rainfall,Deficit
+2009-01-05,2,Himachal Pradesh,4.07,7.851934,3.17,28.39,2009,1,January,5,5,Positive Rainfall,Excess
+2009-01-05,1,Jammu And Kashmir,0.0,0.0,2.97,-100.0,2009,1,January,5,5,Zero Rainfall,Deficit
+2009-01-05,20,Jharkhand,0.0,0.0,0.46,-100.0,2009,1,January,5,5,Zero Rainfall,Deficit
+2009-01-05,29,Karnataka,0.0,0.0,0.11,-100.0,2009,1,January,5,5,Zero Rainfall,Deficit
+2009-01-05,32,Kerala,0.0,0.0,0.47,-100.0,2009,1,January,5,5,Zero Rainfall,Deficit
+2009-01-05,23,Madhya Pradesh,0.0,0.0,0.52,-100.0,2009,1,January,5,5,Zero Rainfall,Deficit
+2009-01-05,27,Maharashtra,0.0,0.0,0.15,-100.0,2009,1,January,5,5,Zero Rainfall,Deficit
+2009-01-05,14,Manipur,0.0,0.0,0.82,-100.0,2009,1,January,5,5,Zero Rainfall,Deficit
+2009-01-05,17,Meghalaya,0.0,0.0,0.58,-100.0,2009,1,January,5,5,Zero Rainfall,Deficit
+2009-01-05,13,Nagaland,0.0,0.0,0.34,-100.0,2009,1,January,5,5,Zero Rainfall,Deficit
+2009-01-05,21,Odisha,0.0,0.0,0.15,-100.0,2009,1,January,5,5,Zero Rainfall,Deficit
+2009-01-05,34,Puducherry,0.0,0.0,0.5,-100.0,2009,1,January,5,5,Zero Rainfall,Deficit
+2009-01-05,3,Punjab,0.33,0.577762,1.46,-77.4,2009,1,January,5,5,Positive Rainfall,Deficit
+2009-01-05,8,Rajasthan,0.03,0.368454,0.28,-89.29,2009,1,January,5,5,Positive Rainfall,Deficit
+2009-01-05,11,Sikkim,5.75,1.398614,1.0,475.0,2009,1,January,5,5,Positive Rainfall,Excess
+2009-01-05,33,Tamil Nadu,0.0,0.0,0.82,-100.0,2009,1,January,5,5,Zero Rainfall,Deficit
+2009-01-05,36,Telangana,0.0,0.0,0.09,-100.0,2009,1,January,5,5,Zero Rainfall,Deficit
+2009-01-05,16,Tripura,0.0,0.0,0.62,-100.0,2009,1,January,5,5,Zero Rainfall,Deficit
+2009-01-05,9,Uttar Pradesh,0.0,0.014749,0.98,-100.0,2009,1,January,5,5,Zero Rainfall,Deficit
+2009-01-05,5,Uttarakhand,0.11,0.200575,1.71,-93.57,2009,1,January,5,5,Positive Rainfall,Deficit
+2009-01-05,19,West Bengal,0.0,0.010608,0.06,-100.0,2009,1,January,5,5,Zero Rainfall,Deficit
+2009-01-06,28,Andhra Pradesh,0.0,0.0,0.08,-100.0,2009,1,January,6,6,Zero Rainfall,Deficit
+2009-01-06,12,Arunachal Pradesh,1.7,4.756026,0.94,80.85,2009,1,January,6,6,Positive Rainfall,Excess
+2009-01-06,18,Assam,0.25,0.667993,0.37,-32.43,2009,1,January,6,6,Positive Rainfall,Deficit
+2009-01-06,10,Bihar,0.0,0.0,0.92,-100.0,2009,1,January,6,6,Zero Rainfall,Deficit
+2009-01-06,4,Chandigarh,0.0,0.0,1.1,-100.0,2009,1,January,6,6,Zero Rainfall,Deficit
+2009-01-06,22,Chhattisgarh,0.71,3.268327,0.73,-2.74,2009,1,January,6,6,Positive Rainfall,Near Normal
+2009-01-06,7,Delhi,0.0,0.0,0.2,-100.0,2009,1,January,6,6,Zero Rainfall,Deficit
+2009-01-06,24,Gujarat,0.0,0.0,0.08,-100.0,2009,1,January,6,6,Zero Rainfall,Deficit
+2009-01-06,6,Haryana,0.04,0.060126,0.31,-87.1,2009,1,January,6,6,Positive Rainfall,Deficit
+2009-01-06,2,Himachal Pradesh,0.92,1.777025,2.52,-63.49,2009,1,January,6,6,Positive Rainfall,Deficit
+2009-01-06,1,Jammu And Kashmir,0.0,0.0,2.78,-100.0,2009,1,January,6,6,Zero Rainfall,Deficit
+2009-01-06,20,Jharkhand,0.21,0.568034,1.24,-83.06,2009,1,January,6,6,Positive Rainfall,Deficit
+2009-01-06,29,Karnataka,0.0,0.0,0.05,-100.0,2009,1,January,6,6,Zero Rainfall,Deficit
+2009-01-06,32,Kerala,0.0,0.0,0.46,-100.0,2009,1,January,6,6,Zero Rainfall,Deficit
+2009-01-06,23,Madhya Pradesh,0.15,1.611592,0.4,-62.5,2009,1,January,6,6,Positive Rainfall,Deficit
+2009-01-06,27,Maharashtra,0.0,0.0,0.15,-100.0,2009,1,January,6,6,Zero Rainfall,Deficit
+2009-01-06,14,Manipur,0.0,0.0,0.06,-100.0,2009,1,January,6,6,Zero Rainfall,Deficit
+2009-01-06,17,Meghalaya,0.0,0.0,0.04,-100.0,2009,1,January,6,6,Zero Rainfall,Deficit
+2009-01-06,15,Mizoram,0.0,0.0,2.0,-100.0,2009,1,January,6,6,Zero Rainfall,Deficit
+2009-01-06,13,Nagaland,0.11,0.064165,0.14,-21.43,2009,1,January,6,6,Positive Rainfall,Deficit
+2009-01-06,21,Odisha,0.02,0.092122,0.6,-96.67,2009,1,January,6,6,Positive Rainfall,Deficit
+2009-01-06,34,Puducherry,0.0,0.0,1.3,-100.0,2009,1,January,6,6,Zero Rainfall,Deficit
+2009-01-06,3,Punjab,0.02,0.036015,0.67,-97.01,2009,1,January,6,6,Positive Rainfall,Deficit
+2009-01-06,8,Rajasthan,0.0,0.0,0.16,-100.0,2009,1,January,6,6,Zero Rainfall,Deficit
+2009-01-06,11,Sikkim,0.45,0.108481,0.5,-10.0,2009,1,January,6,6,Positive Rainfall,Near Normal
+2009-01-06,33,Tamil Nadu,0.0,0.0,0.92,-100.0,2009,1,January,6,6,Zero Rainfall,Deficit
+2009-01-06,36,Telangana,0.0,0.0,0.02,-100.0,2009,1,January,6,6,Zero Rainfall,Deficit
+2009-01-06,16,Tripura,0.0,0.0,0.44,-100.0,2009,1,January,6,6,Zero Rainfall,Deficit
+2009-01-06,9,Uttar Pradesh,0.0,0.020596,0.64,-100.0,2009,1,January,6,6,Zero Rainfall,Deficit
+2009-01-06,5,Uttarakhand,0.01,0.017777,1.39,-99.28,2009,1,January,6,6,Positive Rainfall,Deficit
+2009-01-06,19,West Bengal,0.04,0.128458,0.31,-87.1,2009,1,January,6,6,Positive Rainfall,Deficit
+2009-01-07,28,Andhra Pradesh,0.0,0.0,0.06,-100.0,2009,1,January,7,7,Zero Rainfall,Deficit
+2009-01-07,12,Arunachal Pradesh,0.25,0.707783,1.38,-81.88,2009,1,January,7,7,Positive Rainfall,Deficit
+2009-01-07,18,Assam,0.12,0.311547,0.84,-85.71,2009,1,January,7,7,Positive Rainfall,Deficit
+2009-01-07,10,Bihar,0.13,0.425268,0.39,-66.67,2009,1,January,7,7,Positive Rainfall,Deficit
+2009-01-07,4,Chandigarh,0.0,0.0,1.5,-100.0,2009,1,January,7,7,Zero Rainfall,Deficit
+2009-01-07,22,Chhattisgarh,1.56,7.163106,0.25,524.0,2009,1,January,7,7,Positive Rainfall,Excess
+2009-01-07,7,Delhi,0.0,0.0,1.0,-100.0,2009,1,January,7,7,Zero Rainfall,Deficit
+2009-01-07,30,Goa,0.0,0.0,0.2,-100.0,2009,1,January,7,7,Zero Rainfall,Deficit
+2009-01-07,24,Gujarat,0.0,0.0,0.08,-100.0,2009,1,January,7,7,Zero Rainfall,Deficit
+2009-01-07,6,Haryana,0.0,7.7e-05,0.52,-100.0,2009,1,January,7,7,Zero Rainfall,Deficit
+2009-01-07,2,Himachal Pradesh,2.28,4.393133,3.46,-34.1,2009,1,January,7,7,Positive Rainfall,Deficit
+2009-01-07,1,Jammu And Kashmir,0.0,0.0,3.21,-100.0,2009,1,January,7,7,Zero Rainfall,Deficit
+2009-01-07,20,Jharkhand,0.18,0.48061,0.32,-43.75,2009,1,January,7,7,Positive Rainfall,Deficit
+2009-01-07,29,Karnataka,0.0,0.0,0.05,-100.0,2009,1,January,7,7,Zero Rainfall,Deficit
+2009-01-07,32,Kerala,0.0,0.0,0.52,-100.0,2009,1,January,7,7,Zero Rainfall,Deficit
+2009-01-07,23,Madhya Pradesh,0.57,5.921473,0.46,23.91,2009,1,January,7,7,Positive Rainfall,Excess
+2009-01-07,27,Maharashtra,0.0,0.012265,0.13,-100.0,2009,1,January,7,7,Zero Rainfall,Deficit
+2009-01-07,14,Manipur,0.0,0.0,0.18,-100.0,2009,1,January,7,7,Zero Rainfall,Deficit
+2009-01-07,17,Meghalaya,0.0,0.0,0.44,-100.0,2009,1,January,7,7,Zero Rainfall,Deficit
+2009-01-07,15,Mizoram,0.0,0.0,2.8,-100.0,2009,1,January,7,7,Zero Rainfall,Deficit
+2009-01-07,21,Odisha,0.0,0.003729,0.48,-100.0,2009,1,January,7,7,Zero Rainfall,Deficit
+2009-01-07,34,Puducherry,4.24,0.075005,1.1,285.45,2009,1,January,7,7,Positive Rainfall,Excess
+2009-01-07,3,Punjab,0.18,0.317333,0.45,-60.0,2009,1,January,7,7,Positive Rainfall,Deficit
+2009-01-07,8,Rajasthan,0.0,0.0,0.19,-100.0,2009,1,January,7,7,Zero Rainfall,Deficit
+2009-01-07,11,Sikkim,0.16,0.039875,0.1,60.0,2009,1,January,7,7,Positive Rainfall,Excess
+2009-01-07,33,Tamil Nadu,0.72,3.32539,1.53,-52.94,2009,1,January,7,7,Positive Rainfall,Deficit
+2009-01-07,36,Telangana,0.0,0.0,0.08,-100.0,2009,1,January,7,7,Zero Rainfall,Deficit
+2009-01-07,16,Tripura,0.0,0.0,0.27,-100.0,2009,1,January,7,7,Zero Rainfall,Deficit
+2009-01-07,9,Uttar Pradesh,0.0,0.006568,0.22,-100.0,2009,1,January,7,7,Zero Rainfall,Deficit
+2009-01-07,5,Uttarakhand,0.0,0.0,1.75,-100.0,2009,1,January,7,7,Zero Rainfall,Deficit
+2009-01-07,19,West Bengal,0.02,0.051136,0.52,-96.15,2009,1,January,7,7,Positive Rainfall,Deficit
+2009-01-08,28,Andhra Pradesh,0.11,0.618721,0.05,120.0,2009,1,January,8,8,Positive Rainfall,Excess
+2009-01-08,12,Arunachal Pradesh,0.0,0.0,1.44,-100.0,2009,1,January,8,8,Zero Rainfall,Deficit
+2009-01-08,18,Assam,0.0,0.0,0.57,-100.0,2009,1,January,8,8,Zero Rainfall,Deficit
+2009-01-08,10,Bihar,0.09,0.27847,0.33,-72.73,2009,1,January,8,8,Positive Rainfall,Deficit
+2009-01-08,4,Chandigarh,0.0,0.0,2.1,-100.0,2009,1,January,8,8,Zero Rainfall,Deficit
+2009-01-08,22,Chhattisgarh,1.28,5.914057,0.23,456.52,2009,1,January,8,8,Positive Rainfall,Excess
+2009-01-08,7,Delhi,0.0,0.0,1.2,-100.0,2009,1,January,8,8,Zero Rainfall,Deficit
+2009-01-08,30,Goa,0.0,0.0,0.3,-100.0,2009,1,January,8,8,Zero Rainfall,Deficit
+2009-01-08,24,Gujarat,0.0,0.0,0.06,-100.0,2009,1,January,8,8,Zero Rainfall,Deficit
+2009-01-08,6,Haryana,0.0,0.0,0.69,-100.0,2009,1,January,8,8,Zero Rainfall,Deficit
+2009-01-08,2,Himachal Pradesh,3.52,6.788324,3.89,-9.51,2009,1,January,8,8,Positive Rainfall,Near Normal
+2009-01-08,1,Jammu And Kashmir,0.0,0.0,3.55,-100.0,2009,1,January,8,8,Zero Rainfall,Deficit
+2009-01-08,20,Jharkhand,1.05,2.840376,0.42,150.0,2009,1,January,8,8,Positive Rainfall,Excess
+2009-01-08,29,Karnataka,0.01,0.03948,0.04,-75.0,2009,1,January,8,8,Positive Rainfall,Deficit
+2009-01-08,32,Kerala,0.0,0.0,0.23,-100.0,2009,1,January,8,8,Zero Rainfall,Deficit
+2009-01-08,23,Madhya Pradesh,1.87,19.607892,0.51,266.67,2009,1,January,8,8,Positive Rainfall,Excess
+2009-01-08,27,Maharashtra,0.03,0.291864,0.23,-86.96,2009,1,January,8,8,Positive Rainfall,Deficit
+2009-01-08,14,Manipur,0.0,0.0,0.8,-100.0,2009,1,January,8,8,Zero Rainfall,Deficit
+2009-01-08,17,Meghalaya,0.0,0.0,0.76,-100.0,2009,1,January,8,8,Zero Rainfall,Deficit
+2009-01-08,13,Nagaland,0.0,0.0,0.13,-100.0,2009,1,January,8,8,Zero Rainfall,Deficit
+2009-01-08,21,Odisha,0.0,0.0,0.34,-100.0,2009,1,January,8,8,Zero Rainfall,Deficit
+2009-01-08,34,Puducherry,12.26,0.216995,0.5,2352.0,2009,1,January,8,8,Positive Rainfall,Excess
+2009-01-08,3,Punjab,0.0,0.0,1.14,-100.0,2009,1,January,8,8,Zero Rainfall,Deficit
+2009-01-08,8,Rajasthan,0.0,0.000347,0.33,-100.0,2009,1,January,8,8,Zero Rainfall,Deficit
+2009-01-08,11,Sikkim,0.0,0.0,1.6,-100.0,2009,1,January,8,8,Zero Rainfall,Deficit
+2009-01-08,33,Tamil Nadu,2.74,12.686062,1.12,144.64,2009,1,January,8,8,Positive Rainfall,Excess
+2009-01-08,36,Telangana,0.0,0.0,0.16,-100.0,2009,1,January,8,8,Zero Rainfall,Deficit
+2009-01-08,16,Tripura,0.0,0.0,0.84,-100.0,2009,1,January,8,8,Zero Rainfall,Deficit
+2009-01-08,9,Uttar Pradesh,0.04,0.319246,0.62,-93.55,2009,1,January,8,8,Positive Rainfall,Deficit
+2009-01-08,5,Uttarakhand,0.0,0.0,2.63,-100.0,2009,1,January,8,8,Zero Rainfall,Deficit
+2009-01-08,19,West Bengal,0.03,0.094055,0.87,-96.55,2009,1,January,8,8,Positive Rainfall,Deficit
+2009-01-09,28,Andhra Pradesh,0.17,0.955861,0.06,183.33,2009,1,January,9,9,Positive Rainfall,Excess
+2009-01-09,12,Arunachal Pradesh,0.0,0.0,0.72,-100.0,2009,1,January,9,9,Zero Rainfall,Deficit
+2009-01-09,18,Assam,0.0,0.0,0.23,-100.0,2009,1,January,9,9,Zero Rainfall,Deficit
+2009-01-09,10,Bihar,0.08,0.260192,1.0,-92.0,2009,1,January,9,9,Positive Rainfall,Deficit
+2009-01-09,4,Chandigarh,0.0,0.0,1.0,-100.0,2009,1,January,9,9,Zero Rainfall,Deficit
+2009-01-09,22,Chhattisgarh,0.91,4.1931,0.21,333.33,2009,1,January,9,9,Positive Rainfall,Excess
+2009-01-09,7,Delhi,0.0,0.0,0.7,-100.0,2009,1,January,9,9,Zero Rainfall,Deficit
+2009-01-09,30,Goa,0.0,0.0,0.1,-100.0,2009,1,January,9,9,Zero Rainfall,Deficit
+2009-01-09,24,Gujarat,0.0,0.0,0.05,-100.0,2009,1,January,9,9,Zero Rainfall,Deficit
+2009-01-09,6,Haryana,0.0,0.0,0.99,-100.0,2009,1,January,9,9,Zero Rainfall,Deficit
+2009-01-09,2,Himachal Pradesh,1.17,2.257394,3.01,-61.13,2009,1,January,9,9,Positive Rainfall,Deficit
+2009-01-09,1,Jammu And Kashmir,0.0,0.0,2.89,-100.0,2009,1,January,9,9,Zero Rainfall,Deficit
+2009-01-09,20,Jharkhand,2.61,7.092324,0.35,645.71,2009,1,January,9,9,Positive Rainfall,Excess
+2009-01-09,29,Karnataka,0.01,0.099316,0.09,-88.89,2009,1,January,9,9,Positive Rainfall,Deficit
+2009-01-09,32,Kerala,0.0,0.0,0.25,-100.0,2009,1,January,9,9,Zero Rainfall,Deficit
+2009-01-09,23,Madhya Pradesh,1.83,19.131675,0.69,165.22,2009,1,January,9,9,Positive Rainfall,Excess
+2009-01-09,27,Maharashtra,0.0,0.0,0.25,-100.0,2009,1,January,9,9,Zero Rainfall,Deficit
+2009-01-09,14,Manipur,0.0,0.0,1.58,-100.0,2009,1,January,9,9,Zero Rainfall,Deficit
+2009-01-09,17,Meghalaya,0.0,0.0,1.23,-100.0,2009,1,January,9,9,Zero Rainfall,Deficit
+2009-01-09,13,Nagaland,0.0,0.0,0.85,-100.0,2009,1,January,9,9,Zero Rainfall,Deficit
+2009-01-09,21,Odisha,0.0,0.01553,0.18,-100.0,2009,1,January,9,9,Zero Rainfall,Deficit
+2009-01-09,34,Puducherry,0.1,0.001773,0.2,-50.0,2009,1,January,9,9,Positive Rainfall,Deficit
+2009-01-09,3,Punjab,0.0,0.0,1.73,-100.0,2009,1,January,9,9,Zero Rainfall,Deficit
+2009-01-09,8,Rajasthan,0.02,0.279692,0.47,-95.74,2009,1,January,9,9,Positive Rainfall,Deficit
+2009-01-09,11,Sikkim,0.0,0.0,3.0,-100.0,2009,1,January,9,9,Zero Rainfall,Deficit
+2009-01-09,33,Tamil Nadu,0.2,0.927029,1.23,-83.74,2009,1,January,9,9,Positive Rainfall,Deficit
+2009-01-09,36,Telangana,0.01,0.048767,0.16,-93.75,2009,1,January,9,9,Positive Rainfall,Deficit
+2009-01-09,16,Tripura,0.0,0.0,0.2,-100.0,2009,1,January,9,9,Zero Rainfall,Deficit
+2009-01-09,9,Uttar Pradesh,0.09,0.749998,0.85,-89.41,2009,1,January,9,9,Positive Rainfall,Deficit
+2009-01-09,5,Uttarakhand,0.0,0.0,1.8,-100.0,2009,1,January,9,9,Zero Rainfall,Deficit
+2009-01-09,19,West Bengal,0.0,0.001888,0.35,-100.0,2009,1,January,9,9,Zero Rainfall,Deficit
+2009-01-10,28,Andhra Pradesh,0.01,0.060186,0.24,-95.83,2009,1,January,10,10,Positive Rainfall,Deficit
+2009-01-10,12,Arunachal Pradesh,0.0,0.0,0.73,-100.0,2009,1,January,10,10,Zero Rainfall,Deficit
+2009-01-10,18,Assam,0.0,0.0,0.87,-100.0,2009,1,January,10,10,Zero Rainfall,Deficit
+2009-01-10,10,Bihar,0.0,0.0,0.7,-100.0,2009,1,January,10,10,Zero Rainfall,Deficit
+2009-01-10,4,Chandigarh,0.0,0.0,1.4,-100.0,2009,1,January,10,10,Zero Rainfall,Deficit
+2009-01-10,22,Chhattisgarh,0.0,0.00075,0.24,-100.0,2009,1,January,10,10,Zero Rainfall,Deficit
+2009-01-10,7,Delhi,0.0,0.0,0.6,-100.0,2009,1,January,10,10,Zero Rainfall,Deficit
+2009-01-10,24,Gujarat,0.0,0.0,0.01,-100.0,2009,1,January,10,10,Zero Rainfall,Deficit
+2009-01-10,6,Haryana,0.0,0.0,0.39,-100.0,2009,1,January,10,10,Zero Rainfall,Deficit
+2009-01-10,2,Himachal Pradesh,2.69,5.1853,2.47,8.91,2009,1,January,10,10,Positive Rainfall,Near Normal
+2009-01-10,1,Jammu And Kashmir,0.0,0.0,1.62,-100.0,2009,1,January,10,10,Zero Rainfall,Deficit
+2009-01-10,20,Jharkhand,0.0,0.0,0.82,-100.0,2009,1,January,10,10,Zero Rainfall,Deficit
+2009-01-10,29,Karnataka,0.0,0.0,0.04,-100.0,2009,1,January,10,10,Zero Rainfall,Deficit
+2009-01-10,32,Kerala,0.09,0.122702,0.32,-71.88,2009,1,January,10,10,Positive Rainfall,Deficit
+2009-01-10,23,Madhya Pradesh,3.19,33.439343,0.6,431.67,2009,1,January,10,10,Positive Rainfall,Excess
+2009-01-10,27,Maharashtra,0.1,1.029198,0.26,-61.54,2009,1,January,10,10,Positive Rainfall,Deficit
+2009-01-10,14,Manipur,0.0,0.0,0.45,-100.0,2009,1,January,10,10,Zero Rainfall,Deficit
+2009-01-10,17,Meghalaya,0.0,0.0,0.69,-100.0,2009,1,January,10,10,Zero Rainfall,Deficit
+2009-01-10,13,Nagaland,0.0,0.0,0.34,-100.0,2009,1,January,10,10,Zero Rainfall,Deficit
+2009-01-10,21,Odisha,0.0,0.0,0.26,-100.0,2009,1,January,10,10,Zero Rainfall,Deficit
+2009-01-10,34,Puducherry,0.06,0.001038,0.7,-91.43,2009,1,January,10,10,Positive Rainfall,Deficit
+2009-01-10,3,Punjab,0.33,0.578807,0.46,-28.26,2009,1,January,10,10,Positive Rainfall,Deficit
+2009-01-10,8,Rajasthan,0.07,0.823592,0.18,-61.11,2009,1,January,10,10,Positive Rainfall,Deficit
+2009-01-10,11,Sikkim,0.0,0.0,0.7,-100.0,2009,1,January,10,10,Zero Rainfall,Deficit
+2009-01-10,33,Tamil Nadu,0.02,0.076545,1.16,-98.28,2009,1,January,10,10,Positive Rainfall,Deficit
+2009-01-10,36,Telangana,0.0,0.0,0.23,-100.0,2009,1,January,10,10,Zero Rainfall,Deficit
+2009-01-10,16,Tripura,0.0,0.0,0.68,-100.0,2009,1,January,10,10,Zero Rainfall,Deficit
+2009-01-10,9,Uttar Pradesh,0.62,5.117024,0.8,-22.5,2009,1,January,10,10,Positive Rainfall,Deficit
+2009-01-10,5,Uttarakhand,0.0,0.0,1.68,-100.0,2009,1,January,10,10,Zero Rainfall,Deficit
+2009-01-10,19,West Bengal,0.0,0.0,0.73,-100.0,2009,1,January,10,10,Zero Rainfall,Deficit
+2009-01-11,28,Andhra Pradesh,0.01,0.036457,0.27,-96.3,2009,1,January,11,11,Positive Rainfall,Deficit
+2009-01-11,12,Arunachal Pradesh,0.0,0.0,0.62,-100.0,2009,1,January,11,11,Zero Rainfall,Deficit
+2009-01-11,18,Assam,0.0,0.0,0.83,-100.0,2009,1,January,11,11,Zero Rainfall,Deficit
+2009-01-11,10,Bihar,0.0,0.0,0.16,-100.0,2009,1,January,11,11,Zero Rainfall,Deficit
+2009-01-11,4,Chandigarh,0.0,0.0,0.2,-100.0,2009,1,January,11,11,Zero Rainfall,Deficit
+2009-01-11,22,Chhattisgarh,0.0,0.0,0.88,-100.0,2009,1,January,11,11,Zero Rainfall,Deficit
+2009-01-11,7,Delhi,0.0,0.0,0.1,-100.0,2009,1,January,11,11,Zero Rainfall,Deficit
+2009-01-11,24,Gujarat,0.0,0.0,0.03,-100.0,2009,1,January,11,11,Zero Rainfall,Deficit
+2009-01-11,6,Haryana,0.0,0.0,0.1,-100.0,2009,1,January,11,11,Zero Rainfall,Deficit
+2009-01-11,2,Himachal Pradesh,2.63,5.066167,2.37,10.97,2009,1,January,11,11,Positive Rainfall,Near Normal
+2009-01-11,1,Jammu And Kashmir,0.0,0.0,1.83,-100.0,2009,1,January,11,11,Zero Rainfall,Deficit
+2009-01-11,20,Jharkhand,0.05,0.12248,0.56,-91.07,2009,1,January,11,11,Positive Rainfall,Deficit
+2009-01-11,29,Karnataka,0.0,0.0,0.1,-100.0,2009,1,January,11,11,Zero Rainfall,Deficit
+2009-01-11,32,Kerala,0.0,0.0,0.56,-100.0,2009,1,January,11,11,Zero Rainfall,Deficit
+2009-01-11,23,Madhya Pradesh,0.99,10.408557,0.81,22.22,2009,1,January,11,11,Positive Rainfall,Excess
+2009-01-11,27,Maharashtra,0.0,0.0,0.26,-100.0,2009,1,January,11,11,Zero Rainfall,Deficit
+2009-01-11,14,Manipur,0.0,0.0,1.12,-100.0,2009,1,January,11,11,Zero Rainfall,Deficit
+2009-01-11,17,Meghalaya,0.0,0.0,0.21,-100.0,2009,1,January,11,11,Zero Rainfall,Deficit
+2009-01-11,13,Nagaland,0.0,0.0,0.44,-100.0,2009,1,January,11,11,Zero Rainfall,Deficit
+2009-01-11,21,Odisha,0.0,0.0,0.32,-100.0,2009,1,January,11,11,Zero Rainfall,Deficit
+2009-01-11,34,Puducherry,0.06,0.001047,0.8,-92.5,2009,1,January,11,11,Positive Rainfall,Deficit
+2009-01-11,3,Punjab,0.12,0.204754,0.21,-42.86,2009,1,January,11,11,Positive Rainfall,Deficit
+2009-01-11,8,Rajasthan,0.0,0.014066,0.05,-100.0,2009,1,January,11,11,Zero Rainfall,Deficit
+2009-01-11,11,Sikkim,0.0,0.0,0.6,-100.0,2009,1,January,11,11,Zero Rainfall,Deficit
+2009-01-11,33,Tamil Nadu,0.01,0.051997,1.75,-99.43,2009,1,January,11,11,Positive Rainfall,Deficit
+2009-01-11,36,Telangana,0.0,0.0,0.31,-100.0,2009,1,January,11,11,Zero Rainfall,Deficit
+2009-01-11,16,Tripura,0.0,0.0,0.69,-100.0,2009,1,January,11,11,Zero Rainfall,Deficit
+2009-01-11,9,Uttar Pradesh,0.0,0.00681,0.23,-100.0,2009,1,January,11,11,Zero Rainfall,Deficit
+2009-01-11,5,Uttarakhand,0.0,0.0064,1.08,-100.0,2009,1,January,11,11,Zero Rainfall,Deficit
+2009-01-11,19,West Bengal,0.0,0.000186,0.51,-100.0,2009,1,January,11,11,Zero Rainfall,Deficit
+2009-01-12,28,Andhra Pradesh,0.0,0.0,0.27,-100.0,2009,1,January,12,12,Zero Rainfall,Deficit
+2009-01-12,12,Arunachal Pradesh,0.0,0.0,0.84,-100.0,2009,1,January,12,12,Zero Rainfall,Deficit
+2009-01-12,18,Assam,0.0,0.0,0.59,-100.0,2009,1,January,12,12,Zero Rainfall,Deficit
+2009-01-12,10,Bihar,0.0,0.0,0.12,-100.0,2009,1,January,12,12,Zero Rainfall,Deficit
+2009-01-12,4,Chandigarh,0.0,0.0,0.4,-100.0,2009,1,January,12,12,Zero Rainfall,Deficit
+2009-01-12,22,Chhattisgarh,0.0,0.0,0.54,-100.0,2009,1,January,12,12,Zero Rainfall,Deficit
+2009-01-12,7,Delhi,0.0,0.0,0.1,-100.0,2009,1,January,12,12,Zero Rainfall,Deficit
+2009-01-12,6,Haryana,0.0,0.0,0.14,-100.0,2009,1,January,12,12,Zero Rainfall,Deficit
+2009-01-12,2,Himachal Pradesh,0.0,0.0,2.83,-100.0,2009,1,January,12,12,Zero Rainfall,Deficit
+2009-01-12,1,Jammu And Kashmir,0.0,0.0,1.85,-100.0,2009,1,January,12,12,Zero Rainfall,Deficit
+2009-01-12,20,Jharkhand,0.0,0.0,0.41,-100.0,2009,1,January,12,12,Zero Rainfall,Deficit
+2009-01-12,29,Karnataka,0.0,0.0,0.04,-100.0,2009,1,January,12,12,Zero Rainfall,Deficit
+2009-01-12,32,Kerala,0.0,0.0,0.34,-100.0,2009,1,January,12,12,Zero Rainfall,Deficit
+2009-01-12,23,Madhya Pradesh,0.0,0.0,0.39,-100.0,2009,1,January,12,12,Zero Rainfall,Deficit
+2009-01-12,27,Maharashtra,0.0,0.0,0.19,-100.0,2009,1,January,12,12,Zero Rainfall,Deficit
+2009-01-12,14,Manipur,0.0,0.0,0.43,-100.0,2009,1,January,12,12,Zero Rainfall,Deficit
+2009-01-12,17,Meghalaya,0.0,0.0,0.34,-100.0,2009,1,January,12,12,Zero Rainfall,Deficit
+2009-01-12,15,Mizoram,0.0,0.0,0.3,-100.0,2009,1,January,12,12,Zero Rainfall,Deficit
+2009-01-12,13,Nagaland,0.0,0.0,0.93,-100.0,2009,1,January,12,12,Zero Rainfall,Deficit
+2009-01-12,21,Odisha,0.0,0.0,0.59,-100.0,2009,1,January,12,12,Zero Rainfall,Deficit
+2009-01-12,34,Puducherry,0.0,0.0,5.2,-100.0,2009,1,January,12,12,Zero Rainfall,Deficit
+2009-01-12,3,Punjab,0.0,0.0,0.31,-100.0,2009,1,January,12,12,Zero Rainfall,Deficit
+2009-01-12,8,Rajasthan,0.0,0.0,0.08,-100.0,2009,1,January,12,12,Zero Rainfall,Deficit
+2009-01-12,11,Sikkim,0.0,0.0,0.4,-100.0,2009,1,January,12,12,Zero Rainfall,Deficit
+2009-01-12,33,Tamil Nadu,0.0,0.0,1.29,-100.0,2009,1,January,12,12,Zero Rainfall,Deficit
+2009-01-12,36,Telangana,0.0,0.0,0.52,-100.0,2009,1,January,12,12,Zero Rainfall,Deficit
+2009-01-12,16,Tripura,0.0,0.0,0.38,-100.0,2009,1,January,12,12,Zero Rainfall,Deficit
+2009-01-12,9,Uttar Pradesh,0.0,0.0,0.35,-100.0,2009,1,January,12,12,Zero Rainfall,Deficit
+2009-01-12,5,Uttarakhand,0.0,0.0,1.83,-100.0,2009,1,January,12,12,Zero Rainfall,Deficit
+2009-01-12,19,West Bengal,0.0,0.0,0.23,-100.0,2009,1,January,12,12,Zero Rainfall,Deficit
+2009-01-13,28,Andhra Pradesh,0.0,0.0,0.29,-100.0,2009,1,January,13,13,Zero Rainfall,Deficit
+2009-01-13,12,Arunachal Pradesh,0.0,0.0,0.91,-100.0,2009,1,January,13,13,Zero Rainfall,Deficit
+2009-01-13,18,Assam,0.0,0.0,0.62,-100.0,2009,1,January,13,13,Zero Rainfall,Deficit
+2009-01-13,10,Bihar,0.0,0.0,0.32,-100.0,2009,1,January,13,13,Zero Rainfall,Deficit
+2009-01-13,4,Chandigarh,0.0,0.0,0.5,-100.0,2009,1,January,13,13,Zero Rainfall,Deficit
+2009-01-13,22,Chhattisgarh,0.0,0.0,0.43,-100.0,2009,1,January,13,13,Zero Rainfall,Deficit
+2009-01-13,7,Delhi,0.0,0.0,0.3,-100.0,2009,1,January,13,13,Zero Rainfall,Deficit
+2009-01-13,30,Goa,0.0,0.0,0.1,-100.0,2009,1,January,13,13,Zero Rainfall,Deficit
+2009-01-13,24,Gujarat,0.0,0.0,0.01,-100.0,2009,1,January,13,13,Zero Rainfall,Deficit
+2009-01-13,6,Haryana,0.0,0.0,0.3,-100.0,2009,1,January,13,13,Zero Rainfall,Deficit
+2009-01-13,2,Himachal Pradesh,0.0,0.0,3.41,-100.0,2009,1,January,13,13,Zero Rainfall,Deficit
+2009-01-13,1,Jammu And Kashmir,0.0,0.0,2.67,-100.0,2009,1,January,13,13,Zero Rainfall,Deficit
+2009-01-13,20,Jharkhand,0.0,0.0,0.54,-100.0,2009,1,January,13,13,Zero Rainfall,Deficit
+2009-01-13,29,Karnataka,0.0,0.0,0.03,-100.0,2009,1,January,13,13,Zero Rainfall,Deficit
+2009-01-13,32,Kerala,0.0,0.0,0.12,-100.0,2009,1,January,13,13,Zero Rainfall,Deficit
+2009-01-13,23,Madhya Pradesh,0.0,0.0,0.62,-100.0,2009,1,January,13,13,Zero Rainfall,Deficit
+2009-01-13,27,Maharashtra,0.0,0.0,0.11,-100.0,2009,1,January,13,13,Zero Rainfall,Deficit
+2009-01-13,14,Manipur,0.0,0.0,1.28,-100.0,2009,1,January,13,13,Zero Rainfall,Deficit
+2009-01-13,17,Meghalaya,0.0,0.0,0.16,-100.0,2009,1,January,13,13,Zero Rainfall,Deficit
+2009-01-13,13,Nagaland,0.0,0.0,0.62,-100.0,2009,1,January,13,13,Zero Rainfall,Deficit
+2009-01-13,21,Odisha,0.0,0.0,0.14,-100.0,2009,1,January,13,13,Zero Rainfall,Deficit
+2009-01-13,34,Puducherry,0.0,0.0,1.0,-100.0,2009,1,January,13,13,Zero Rainfall,Deficit
+2009-01-13,3,Punjab,0.0,0.0,0.65,-100.0,2009,1,January,13,13,Zero Rainfall,Deficit
+2009-01-13,8,Rajasthan,0.0,0.0,0.03,-100.0,2009,1,January,13,13,Zero Rainfall,Deficit
+2009-01-13,11,Sikkim,0.0,0.0,1.4,-100.0,2009,1,January,13,13,Zero Rainfall,Deficit
+2009-01-13,33,Tamil Nadu,0.0,0.0,0.54,-100.0,2009,1,January,13,13,Zero Rainfall,Deficit
+2009-01-13,36,Telangana,0.0,0.0,0.16,-100.0,2009,1,January,13,13,Zero Rainfall,Deficit
+2009-01-13,16,Tripura,0.0,0.0,0.79,-100.0,2009,1,January,13,13,Zero Rainfall,Deficit
+2009-01-13,9,Uttar Pradesh,0.0,0.0,0.24,-100.0,2009,1,January,13,13,Zero Rainfall,Deficit
+2009-01-13,5,Uttarakhand,0.0,0.0,1.38,-100.0,2009,1,January,13,13,Zero Rainfall,Deficit
+2009-01-13,19,West Bengal,0.0,0.0,0.11,-100.0,2009,1,January,13,13,Zero Rainfall,Deficit
+2009-01-14,28,Andhra Pradesh,0.02,0.11161,0.33,-93.94,2009,1,January,14,14,Positive Rainfall,Deficit
+2009-01-14,12,Arunachal Pradesh,0.0,0.0,1.05,-100.0,2009,1,January,14,14,Zero Rainfall,Deficit
+2009-01-14,18,Assam,0.0,0.0,0.37,-100.0,2009,1,January,14,14,Zero Rainfall,Deficit
+2009-01-14,10,Bihar,0.0,0.0,0.26,-100.0,2009,1,January,14,14,Zero Rainfall,Deficit
+2009-01-14,4,Chandigarh,0.0,0.0,1.3,-100.0,2009,1,January,14,14,Zero Rainfall,Deficit
+2009-01-14,22,Chhattisgarh,0.0,0.0,0.4,-100.0,2009,1,January,14,14,Zero Rainfall,Deficit
+2009-01-14,7,Delhi,0.0,0.0,0.2,-100.0,2009,1,January,14,14,Zero Rainfall,Deficit
+2009-01-14,24,Gujarat,0.0,0.0,0.01,-100.0,2009,1,January,14,14,Zero Rainfall,Deficit
+2009-01-14,6,Haryana,0.0,0.0,0.42,-100.0,2009,1,January,14,14,Zero Rainfall,Deficit
+2009-01-14,2,Himachal Pradesh,0.0,0.0,2.91,-100.0,2009,1,January,14,14,Zero Rainfall,Deficit
+2009-01-14,1,Jammu And Kashmir,0.0,0.0,1.75,-100.0,2009,1,January,14,14,Zero Rainfall,Deficit
+2009-01-14,20,Jharkhand,0.0,0.0,0.42,-100.0,2009,1,January,14,14,Zero Rainfall,Deficit
+2009-01-14,29,Karnataka,0.0,0.017992,0.06,-100.0,2009,1,January,14,14,Zero Rainfall,Deficit
+2009-01-14,32,Kerala,0.02,0.02354,0.23,-91.3,2009,1,January,14,14,Positive Rainfall,Deficit
+2009-01-14,23,Madhya Pradesh,0.0,0.0,0.67,-100.0,2009,1,January,14,14,Zero Rainfall,Deficit
+2009-01-14,27,Maharashtra,0.0,0.0,0.17,-100.0,2009,1,January,14,14,Zero Rainfall,Deficit
+2009-01-14,14,Manipur,0.0,0.0,0.35,-100.0,2009,1,January,14,14,Zero Rainfall,Deficit
+2009-01-14,17,Meghalaya,0.0,0.0,0.16,-100.0,2009,1,January,14,14,Zero Rainfall,Deficit
+2009-01-14,15,Mizoram,0.0,0.0,0.7,-100.0,2009,1,January,14,14,Zero Rainfall,Deficit
+2009-01-14,13,Nagaland,0.0,0.0,0.84,-100.0,2009,1,January,14,14,Zero Rainfall,Deficit
+2009-01-14,21,Odisha,0.0,0.0,0.42,-100.0,2009,1,January,14,14,Zero Rainfall,Deficit
+2009-01-14,34,Puducherry,0.64,0.011263,0.6,6.67,2009,1,January,14,14,Positive Rainfall,Near Normal
+2009-01-14,3,Punjab,0.0,0.0,0.45,-100.0,2009,1,January,14,14,Zero Rainfall,Deficit
+2009-01-14,8,Rajasthan,0.0,0.0,0.07,-100.0,2009,1,January,14,14,Zero Rainfall,Deficit
+2009-01-14,11,Sikkim,0.0,0.0,0.4,-100.0,2009,1,January,14,14,Zero Rainfall,Deficit
+2009-01-14,33,Tamil Nadu,0.3,1.369431,0.55,-45.45,2009,1,January,14,14,Positive Rainfall,Deficit
+2009-01-14,36,Telangana,0.0,0.0,0.23,-100.0,2009,1,January,14,14,Zero Rainfall,Deficit
+2009-01-14,16,Tripura,0.0,0.0,0.22,-100.0,2009,1,January,14,14,Zero Rainfall,Deficit
+2009-01-14,9,Uttar Pradesh,0.0,0.0,0.24,-100.0,2009,1,January,14,14,Zero Rainfall,Deficit
+2009-01-14,5,Uttarakhand,0.0,0.0,1.63,-100.0,2009,1,January,14,14,Zero Rainfall,Deficit
+2009-01-14,19,West Bengal,0.0,0.0,0.22,-100.0,2009,1,January,14,14,Zero Rainfall,Deficit
+2009-01-15,28,Andhra Pradesh,0.01,0.029579,0.39,-97.44,2009,1,January,15,15,Positive Rainfall,Deficit
+2009-01-15,12,Arunachal Pradesh,0.0,0.0,1.28,-100.0,2009,1,January,15,15,Zero Rainfall,Deficit
+2009-01-15,18,Assam,0.0,0.0,0.59,-100.0,2009,1,January,15,15,Zero Rainfall,Deficit
+2009-01-15,10,Bihar,0.0,0.0,0.42,-100.0,2009,1,January,15,15,Zero Rainfall,Deficit
+2009-01-15,4,Chandigarh,0.0,0.0,0.5,-100.0,2009,1,January,15,15,Zero Rainfall,Deficit
+2009-01-15,22,Chhattisgarh,0.0,0.0,0.43,-100.0,2009,1,January,15,15,Zero Rainfall,Deficit
+2009-01-15,7,Delhi,0.0,0.0,0.4,-100.0,2009,1,January,15,15,Zero Rainfall,Deficit
+2009-01-15,6,Haryana,0.0,0.0,0.52,-100.0,2009,1,January,15,15,Zero Rainfall,Deficit
+2009-01-15,2,Himachal Pradesh,0.0,0.0,2.81,-100.0,2009,1,January,15,15,Zero Rainfall,Deficit
+2009-01-15,1,Jammu And Kashmir,0.0,0.0,1.69,-100.0,2009,1,January,15,15,Zero Rainfall,Deficit
+2009-01-15,20,Jharkhand,0.0,0.0,0.46,-100.0,2009,1,January,15,15,Zero Rainfall,Deficit
+2009-01-15,29,Karnataka,0.0,0.006056,0.21,-100.0,2009,1,January,15,15,Zero Rainfall,Deficit
+2009-01-15,32,Kerala,0.04,0.05203,0.14,-71.43,2009,1,January,15,15,Positive Rainfall,Deficit
+2009-01-15,23,Madhya Pradesh,0.0,0.0,0.63,-100.0,2009,1,January,15,15,Zero Rainfall,Deficit
+2009-01-15,27,Maharashtra,0.0,0.0,0.17,-100.0,2009,1,January,15,15,Zero Rainfall,Deficit
+2009-01-15,14,Manipur,0.0,0.0,0.73,-100.0,2009,1,January,15,15,Zero Rainfall,Deficit
+2009-01-15,17,Meghalaya,0.0,0.0,0.3,-100.0,2009,1,January,15,15,Zero Rainfall,Deficit
+2009-01-15,15,Mizoram,0.0,0.0,0.3,-100.0,2009,1,January,15,15,Zero Rainfall,Deficit
+2009-01-15,13,Nagaland,0.0,0.0,0.55,-100.0,2009,1,January,15,15,Zero Rainfall,Deficit
+2009-01-15,21,Odisha,0.0,0.0,0.37,-100.0,2009,1,January,15,15,Zero Rainfall,Deficit
+2009-01-15,34,Puducherry,2.91,0.051586,2.0,45.5,2009,1,January,15,15,Positive Rainfall,Excess
+2009-01-15,3,Punjab,0.0,0.0,0.62,-100.0,2009,1,January,15,15,Zero Rainfall,Deficit
+2009-01-15,8,Rajasthan,0.12,1.355846,0.11,9.09,2009,1,January,15,15,Positive Rainfall,Near Normal
+2009-01-15,11,Sikkim,0.0,0.0,1.2,-100.0,2009,1,January,15,15,Zero Rainfall,Deficit
+2009-01-15,33,Tamil Nadu,0.76,3.512704,0.66,15.15,2009,1,January,15,15,Positive Rainfall,Near Normal
+2009-01-15,36,Telangana,0.0,0.0,0.34,-100.0,2009,1,January,15,15,Zero Rainfall,Deficit
+2009-01-15,16,Tripura,0.0,0.0,0.09,-100.0,2009,1,January,15,15,Zero Rainfall,Deficit
+2009-01-15,9,Uttar Pradesh,0.0,0.0,0.54,-100.0,2009,1,January,15,15,Zero Rainfall,Deficit
+2009-01-15,5,Uttarakhand,0.0,0.0,0.95,-100.0,2009,1,January,15,15,Zero Rainfall,Deficit
+2009-01-15,19,West Bengal,0.0,0.0,0.3,-100.0,2009,1,January,15,15,Zero Rainfall,Deficit
+2009-01-16,28,Andhra Pradesh,0.0,0.020946,0.43,-100.0,2009,1,January,16,16,Zero Rainfall,Deficit
+2009-01-16,12,Arunachal Pradesh,0.0,0.0,1.6,-100.0,2009,1,January,16,16,Zero Rainfall,Deficit
+2009-01-16,18,Assam,0.0,0.0,1.16,-100.0,2009,1,January,16,16,Zero Rainfall,Deficit
+2009-01-16,10,Bihar,0.0,0.0,0.82,-100.0,2009,1,January,16,16,Zero Rainfall,Deficit
+2009-01-16,4,Chandigarh,0.0,0.0,0.5,-100.0,2009,1,January,16,16,Zero Rainfall,Deficit
+2009-01-16,22,Chhattisgarh,0.0,0.0,0.42,-100.0,2009,1,January,16,16,Zero Rainfall,Deficit
+2009-01-16,7,Delhi,0.0,0.0,0.6,-100.0,2009,1,January,16,16,Zero Rainfall,Deficit
+2009-01-16,6,Haryana,0.96,1.443826,0.95,1.05,2009,1,January,16,16,Positive Rainfall,Near Normal
+2009-01-16,2,Himachal Pradesh,1.25,2.402973,2.32,-46.12,2009,1,January,16,16,Positive Rainfall,Deficit
+2009-01-16,1,Jammu And Kashmir,0.0,0.0,2.31,-100.0,2009,1,January,16,16,Zero Rainfall,Deficit
+2009-01-16,20,Jharkhand,0.0,0.0,0.77,-100.0,2009,1,January,16,16,Zero Rainfall,Deficit
+2009-01-16,29,Karnataka,0.0,0.0,0.06,-100.0,2009,1,January,16,16,Zero Rainfall,Deficit
+2009-01-16,32,Kerala,0.09,0.123052,0.31,-70.97,2009,1,January,16,16,Positive Rainfall,Deficit
+2009-01-16,23,Madhya Pradesh,0.08,0.78867,0.63,-87.3,2009,1,January,16,16,Positive Rainfall,Deficit
+2009-01-16,27,Maharashtra,0.0,0.0,0.07,-100.0,2009,1,January,16,16,Zero Rainfall,Deficit
+2009-01-16,14,Manipur,0.0,0.0,0.72,-100.0,2009,1,January,16,16,Zero Rainfall,Deficit
+2009-01-16,17,Meghalaya,0.0,0.0,0.56,-100.0,2009,1,January,16,16,Zero Rainfall,Deficit
+2009-01-16,15,Mizoram,0.0,0.0,0.4,-100.0,2009,1,January,16,16,Zero Rainfall,Deficit
+2009-01-16,13,Nagaland,0.0,0.0,1.53,-100.0,2009,1,January,16,16,Zero Rainfall,Deficit
+2009-01-16,21,Odisha,0.0,0.0,1.04,-100.0,2009,1,January,16,16,Zero Rainfall,Deficit
+2009-01-16,34,Puducherry,0.41,0.007331,2.4,-82.92,2009,1,January,16,16,Positive Rainfall,Deficit
+2009-01-16,3,Punjab,1.69,2.939038,0.64,164.06,2009,1,January,16,16,Positive Rainfall,Excess
+2009-01-16,8,Rajasthan,0.06,0.730156,0.13,-53.85,2009,1,January,16,16,Positive Rainfall,Deficit
+2009-01-16,11,Sikkim,0.0,0.0,2.0,-100.0,2009,1,January,16,16,Zero Rainfall,Deficit
+2009-01-16,33,Tamil Nadu,0.67,3.109257,0.84,-20.24,2009,1,January,16,16,Positive Rainfall,Deficit
+2009-01-16,36,Telangana,0.0,0.0,0.22,-100.0,2009,1,January,16,16,Zero Rainfall,Deficit
+2009-01-16,16,Tripura,0.0,0.0,0.36,-100.0,2009,1,January,16,16,Zero Rainfall,Deficit
+2009-01-16,9,Uttar Pradesh,0.01,0.089178,1.01,-99.01,2009,1,January,16,16,Positive Rainfall,Deficit
+2009-01-16,5,Uttarakhand,0.0,0.0,1.45,-100.0,2009,1,January,16,16,Zero Rainfall,Deficit
+2009-01-16,19,West Bengal,0.0,0.0,0.35,-100.0,2009,1,January,16,16,Zero Rainfall,Deficit
+2009-01-17,28,Andhra Pradesh,0.0,0.0,0.03,-100.0,2009,1,January,17,17,Zero Rainfall,Deficit
+2009-01-17,12,Arunachal Pradesh,0.0,0.0,2.23,-100.0,2009,1,January,17,17,Zero Rainfall,Deficit
+2009-01-17,18,Assam,0.0,0.0,0.85,-100.0,2009,1,January,17,17,Zero Rainfall,Deficit
+2009-01-17,10,Bihar,0.0,0.0,0.66,-100.0,2009,1,January,17,17,Zero Rainfall,Deficit
+2009-01-17,4,Chandigarh,2.9,0.011814,0.9,222.22,2009,1,January,17,17,Positive Rainfall,Excess
+2009-01-17,22,Chhattisgarh,0.0,0.0,0.11,-100.0,2009,1,January,17,17,Zero Rainfall,Deficit
+2009-01-17,7,Delhi,0.0,0.0,1.5,-100.0,2009,1,January,17,17,Zero Rainfall,Deficit
+2009-01-17,24,Gujarat,0.0,0.0,0.01,-100.0,2009,1,January,17,17,Zero Rainfall,Deficit
+2009-01-17,6,Haryana,2.01,3.032404,1.05,91.43,2009,1,January,17,17,Positive Rainfall,Excess
+2009-01-17,2,Himachal Pradesh,5.37,10.356434,1.86,188.71,2009,1,January,17,17,Positive Rainfall,Excess
+2009-01-17,1,Jammu And Kashmir,0.0,0.0,1.66,-100.0,2009,1,January,17,17,Zero Rainfall,Deficit
+2009-01-17,20,Jharkhand,0.0,0.0,0.44,-100.0,2009,1,January,17,17,Zero Rainfall,Deficit
+2009-01-17,29,Karnataka,0.01,0.033777,0.04,-75.0,2009,1,January,17,17,Positive Rainfall,Deficit
+2009-01-17,32,Kerala,0.0,0.0,0.31,-100.0,2009,1,January,17,17,Zero Rainfall,Deficit
+2009-01-17,23,Madhya Pradesh,0.0,0.0,0.59,-100.0,2009,1,January,17,17,Zero Rainfall,Deficit
+2009-01-17,27,Maharashtra,0.0,0.030561,0.08,-100.0,2009,1,January,17,17,Zero Rainfall,Deficit
+2009-01-17,14,Manipur,0.0,0.0,0.1,-100.0,2009,1,January,17,17,Zero Rainfall,Deficit
+2009-01-17,17,Meghalaya,0.0,0.0,0.63,-100.0,2009,1,January,17,17,Zero Rainfall,Deficit
+2009-01-17,15,Mizoram,0.0,0.0,0.1,-100.0,2009,1,January,17,17,Zero Rainfall,Deficit
+2009-01-17,13,Nagaland,0.0,0.0,0.51,-100.0,2009,1,January,17,17,Zero Rainfall,Deficit
+2009-01-17,21,Odisha,0.0,0.0,0.19,-100.0,2009,1,January,17,17,Zero Rainfall,Deficit
+2009-01-17,34,Puducherry,0.0,0.0,2.7,-100.0,2009,1,January,17,17,Zero Rainfall,Deficit
+2009-01-17,3,Punjab,5.6,9.724732,0.81,591.36,2009,1,January,17,17,Positive Rainfall,Excess
+2009-01-17,8,Rajasthan,0.66,7.728438,0.19,247.37,2009,1,January,17,17,Positive Rainfall,Excess
+2009-01-17,11,Sikkim,0.0,0.0,1.6,-100.0,2009,1,January,17,17,Zero Rainfall,Deficit
+2009-01-17,33,Tamil Nadu,0.0,0.0,0.64,-100.0,2009,1,January,17,17,Zero Rainfall,Deficit
+2009-01-17,36,Telangana,0.0,0.0,0.04,-100.0,2009,1,January,17,17,Zero Rainfall,Deficit
+2009-01-17,16,Tripura,0.0,0.0,0.16,-100.0,2009,1,January,17,17,Zero Rainfall,Deficit
+2009-01-17,9,Uttar Pradesh,0.0,5e-06,0.82,-100.0,2009,1,January,17,17,Zero Rainfall,Deficit
+2009-01-17,5,Uttarakhand,0.01,0.013551,1.79,-99.44,2009,1,January,17,17,Positive Rainfall,Deficit
+2009-01-17,19,West Bengal,0.0,0.0,0.46,-100.0,2009,1,January,17,17,Zero Rainfall,Deficit
+2009-01-18,28,Andhra Pradesh,0.0,0.0,0.07,-100.0,2009,1,January,18,18,Zero Rainfall,Deficit
+2009-01-18,12,Arunachal Pradesh,0.0,0.0,1.89,-100.0,2009,1,January,18,18,Zero Rainfall,Deficit
+2009-01-18,18,Assam,0.0,0.0,0.68,-100.0,2009,1,January,18,18,Zero Rainfall,Deficit
+2009-01-18,10,Bihar,0.0,0.0,0.48,-100.0,2009,1,January,18,18,Zero Rainfall,Deficit
+2009-01-18,4,Chandigarh,2.2,0.008963,1.4,57.14,2009,1,January,18,18,Positive Rainfall,Excess
+2009-01-18,22,Chhattisgarh,0.0,0.0,0.14,-100.0,2009,1,January,18,18,Zero Rainfall,Deficit
+2009-01-18,7,Delhi,2.35,0.12097,0.5,370.0,2009,1,January,18,18,Positive Rainfall,Excess
+2009-01-18,24,Gujarat,0.0,0.0,0.05,-100.0,2009,1,January,18,18,Zero Rainfall,Deficit
+2009-01-18,6,Haryana,2.13,3.224916,0.67,217.91,2009,1,January,18,18,Positive Rainfall,Excess
+2009-01-18,2,Himachal Pradesh,4.02,7.74532,1.76,128.41,2009,1,January,18,18,Positive Rainfall,Excess
+2009-01-18,1,Jammu And Kashmir,0.0,0.0,2.86,-100.0,2009,1,January,18,18,Zero Rainfall,Deficit
+2009-01-18,20,Jharkhand,0.0,0.0,0.15,-100.0,2009,1,January,18,18,Zero Rainfall,Deficit
+2009-01-18,29,Karnataka,0.0,0.0,0.06,-100.0,2009,1,January,18,18,Zero Rainfall,Deficit
+2009-01-18,32,Kerala,0.0,0.0,0.33,-100.0,2009,1,January,18,18,Zero Rainfall,Deficit
+2009-01-18,23,Madhya Pradesh,0.0,0.0,0.44,-100.0,2009,1,January,18,18,Zero Rainfall,Deficit
+2009-01-18,27,Maharashtra,0.0,0.0,0.23,-100.0,2009,1,January,18,18,Zero Rainfall,Deficit
+2009-01-18,14,Manipur,0.0,0.0,0.27,-100.0,2009,1,January,18,18,Zero Rainfall,Deficit
+2009-01-18,17,Meghalaya,0.0,0.0,0.41,-100.0,2009,1,January,18,18,Zero Rainfall,Deficit
+2009-01-18,15,Mizoram,0.0,0.0,0.2,-100.0,2009,1,January,18,18,Zero Rainfall,Deficit
+2009-01-18,13,Nagaland,0.0,0.0,0.2,-100.0,2009,1,January,18,18,Zero Rainfall,Deficit
+2009-01-18,21,Odisha,0.0,0.0,0.17,-100.0,2009,1,January,18,18,Zero Rainfall,Deficit
+2009-01-18,34,Puducherry,0.06,0.000986,0.5,-88.0,2009,1,January,18,18,Positive Rainfall,Deficit
+2009-01-18,3,Punjab,3.61,6.265032,0.91,296.7,2009,1,January,18,18,Positive Rainfall,Excess
+2009-01-18,8,Rajasthan,1.31,15.220567,0.15,773.33,2009,1,January,18,18,Positive Rainfall,Excess
+2009-01-18,11,Sikkim,0.0,0.0,1.0,-100.0,2009,1,January,18,18,Zero Rainfall,Deficit
+2009-01-18,33,Tamil Nadu,0.01,0.045194,0.7,-98.57,2009,1,January,18,18,Positive Rainfall,Deficit
+2009-01-18,36,Telangana,0.0,0.0,0.05,-100.0,2009,1,January,18,18,Zero Rainfall,Deficit
+2009-01-18,16,Tripura,0.0,0.0,0.09,-100.0,2009,1,January,18,18,Zero Rainfall,Deficit
+2009-01-18,9,Uttar Pradesh,0.01,0.062163,0.73,-98.63,2009,1,January,18,18,Positive Rainfall,Deficit
+2009-01-18,5,Uttarakhand,0.01,0.02032,1.41,-99.29,2009,1,January,18,18,Positive Rainfall,Deficit
+2009-01-18,19,West Bengal,0.0,0.0,0.05,-100.0,2009,1,January,18,18,Zero Rainfall,Deficit
+2009-01-19,28,Andhra Pradesh,0.0,0.0,0.12,-100.0,2009,1,January,19,19,Zero Rainfall,Deficit
+2009-01-19,12,Arunachal Pradesh,0.0,0.0,0.65,-100.0,2009,1,January,19,19,Zero Rainfall,Deficit
+2009-01-19,18,Assam,0.0,0.0,0.5,-100.0,2009,1,January,19,19,Zero Rainfall,Deficit
+2009-01-19,10,Bihar,0.0,0.0,0.71,-100.0,2009,1,January,19,19,Zero Rainfall,Deficit
+2009-01-19,4,Chandigarh,3.3,0.013444,0.1,3200.0,2009,1,January,19,19,Positive Rainfall,Excess
+2009-01-19,22,Chhattisgarh,0.0,0.0,0.15,-100.0,2009,1,January,19,19,Zero Rainfall,Deficit
+2009-01-19,7,Delhi,0.0,0.0,0.1,-100.0,2009,1,January,19,19,Zero Rainfall,Deficit
+2009-01-19,24,Gujarat,0.0,0.0,0.07,-100.0,2009,1,January,19,19,Zero Rainfall,Deficit
+2009-01-19,6,Haryana,0.94,1.425492,0.32,193.75,2009,1,January,19,19,Positive Rainfall,Excess
+2009-01-19,2,Himachal Pradesh,5.8,11.176962,2.59,123.94,2009,1,January,19,19,Positive Rainfall,Excess
+2009-01-19,1,Jammu And Kashmir,0.0,0.0,3.19,-100.0,2009,1,January,19,19,Zero Rainfall,Deficit
+2009-01-19,20,Jharkhand,0.0,0.0,0.32,-100.0,2009,1,January,19,19,Zero Rainfall,Deficit
+2009-01-19,29,Karnataka,0.0,0.0,0.03,-100.0,2009,1,January,19,19,Zero Rainfall,Deficit
+2009-01-19,32,Kerala,0.0,0.0,0.1,-100.0,2009,1,January,19,19,Zero Rainfall,Deficit
+2009-01-19,23,Madhya Pradesh,0.0,0.0,0.57,-100.0,2009,1,January,19,19,Zero Rainfall,Deficit
+2009-01-19,27,Maharashtra,0.0,0.0,0.14,-100.0,2009,1,January,19,19,Zero Rainfall,Deficit
+2009-01-19,14,Manipur,0.0,0.0,0.12,-100.0,2009,1,January,19,19,Zero Rainfall,Deficit
+2009-01-19,17,Meghalaya,0.0,0.0,0.16,-100.0,2009,1,January,19,19,Zero Rainfall,Deficit
+2009-01-19,15,Mizoram,0.0,0.0,0.1,-100.0,2009,1,January,19,19,Zero Rainfall,Deficit
+2009-01-19,13,Nagaland,0.0,0.0,0.34,-100.0,2009,1,January,19,19,Zero Rainfall,Deficit
+2009-01-19,21,Odisha,0.0,0.0,0.1,-100.0,2009,1,January,19,19,Zero Rainfall,Deficit
+2009-01-19,34,Puducherry,0.06,0.000986,0.3,-80.0,2009,1,January,19,19,Positive Rainfall,Deficit
+2009-01-19,3,Punjab,2.89,5.01562,0.78,270.51,2009,1,January,19,19,Positive Rainfall,Excess
+2009-01-19,8,Rajasthan,0.01,0.121663,0.23,-95.65,2009,1,January,19,19,Positive Rainfall,Deficit
+2009-01-19,11,Sikkim,0.0,0.0,1.3,-100.0,2009,1,January,19,19,Zero Rainfall,Deficit
+2009-01-19,33,Tamil Nadu,0.06,0.276344,0.22,-72.73,2009,1,January,19,19,Positive Rainfall,Deficit
+2009-01-19,36,Telangana,0.0,0.0,0.04,-100.0,2009,1,January,19,19,Zero Rainfall,Deficit
+2009-01-19,16,Tripura,0.0,0.0,0.06,-100.0,2009,1,January,19,19,Zero Rainfall,Deficit
+2009-01-19,9,Uttar Pradesh,0.04,0.328614,0.36,-88.89,2009,1,January,19,19,Positive Rainfall,Deficit
+2009-01-19,5,Uttarakhand,1.04,1.921704,1.22,-14.75,2009,1,January,19,19,Positive Rainfall,Near Normal
+2009-01-19,19,West Bengal,0.0,0.0,0.1,-100.0,2009,1,January,19,19,Zero Rainfall,Deficit
+2009-01-20,28,Andhra Pradesh,0.0,0.0,0.07,-100.0,2009,1,January,20,20,Zero Rainfall,Deficit
+2009-01-20,12,Arunachal Pradesh,0.0,0.0,0.69,-100.0,2009,1,January,20,20,Zero Rainfall,Deficit
+2009-01-20,18,Assam,0.0,0.0,0.62,-100.0,2009,1,January,20,20,Zero Rainfall,Deficit
+2009-01-20,10,Bihar,0.0,0.0,0.43,-100.0,2009,1,January,20,20,Zero Rainfall,Deficit
+2009-01-20,4,Chandigarh,0.0,0.0,2.2,-100.0,2009,1,January,20,20,Zero Rainfall,Deficit
+2009-01-20,22,Chhattisgarh,0.0,0.0,0.37,-100.0,2009,1,January,20,20,Zero Rainfall,Deficit
+2009-01-20,7,Delhi,0.0,0.0,0.6,-100.0,2009,1,January,20,20,Zero Rainfall,Deficit
+2009-01-20,24,Gujarat,0.0,0.0,0.06,-100.0,2009,1,January,20,20,Zero Rainfall,Deficit
+2009-01-20,6,Haryana,0.0,0.0,1.02,-100.0,2009,1,January,20,20,Zero Rainfall,Deficit
+2009-01-20,2,Himachal Pradesh,0.53,1.024662,4.46,-88.12,2009,1,January,20,20,Positive Rainfall,Deficit
+2009-01-20,1,Jammu And Kashmir,0.0,0.0,3.55,-100.0,2009,1,January,20,20,Zero Rainfall,Deficit
+2009-01-20,20,Jharkhand,0.0,0.0,0.69,-100.0,2009,1,January,20,20,Zero Rainfall,Deficit
+2009-01-20,29,Karnataka,0.0,0.0,0.01,-100.0,2009,1,January,20,20,Zero Rainfall,Deficit
+2009-01-20,32,Kerala,0.0,0.0,0.06,-100.0,2009,1,January,20,20,Zero Rainfall,Deficit
+2009-01-20,23,Madhya Pradesh,0.0,0.0,0.72,-100.0,2009,1,January,20,20,Zero Rainfall,Deficit
+2009-01-20,27,Maharashtra,0.0,0.0,0.15,-100.0,2009,1,January,20,20,Zero Rainfall,Deficit
+2009-01-20,14,Manipur,0.0,0.0,0.06,-100.0,2009,1,January,20,20,Zero Rainfall,Deficit
+2009-01-20,17,Meghalaya,0.0,0.0,0.21,-100.0,2009,1,January,20,20,Zero Rainfall,Deficit
+2009-01-20,13,Nagaland,0.0,0.0,0.27,-100.0,2009,1,January,20,20,Zero Rainfall,Deficit
+2009-01-20,21,Odisha,0.0,0.0,0.35,-100.0,2009,1,January,20,20,Zero Rainfall,Deficit
+2009-01-20,3,Punjab,0.0,0.001175,1.19,-100.0,2009,1,January,20,20,Zero Rainfall,Deficit
+2009-01-20,8,Rajasthan,0.0,0.0,0.27,-100.0,2009,1,January,20,20,Zero Rainfall,Deficit
+2009-01-20,11,Sikkim,0.0,0.0,1.7,-100.0,2009,1,January,20,20,Zero Rainfall,Deficit
+2009-01-20,33,Tamil Nadu,0.0,0.0,0.29,-100.0,2009,1,January,20,20,Zero Rainfall,Deficit
+2009-01-20,36,Telangana,0.0,0.0,0.17,-100.0,2009,1,January,20,20,Zero Rainfall,Deficit
+2009-01-20,9,Uttar Pradesh,0.0,0.0,0.47,-100.0,2009,1,January,20,20,Zero Rainfall,Deficit
+2009-01-20,5,Uttarakhand,0.0,0.0,2.61,-100.0,2009,1,January,20,20,Zero Rainfall,Deficit
+2009-01-20,19,West Bengal,0.0,0.0,0.3,-100.0,2009,1,January,20,20,Zero Rainfall,Deficit
+2009-01-21,28,Andhra Pradesh,0.0,0.0,0.03,-100.0,2009,1,January,21,21,Zero Rainfall,Deficit
+2009-01-21,12,Arunachal Pradesh,0.44,1.232552,1.18,-62.71,2009,1,January,21,21,Positive Rainfall,Deficit
+2009-01-21,18,Assam,0.06,0.153583,0.53,-88.68,2009,1,January,21,21,Positive Rainfall,Deficit
+2009-01-21,10,Bihar,0.0,0.0,0.51,-100.0,2009,1,January,21,21,Zero Rainfall,Deficit
+2009-01-21,4,Chandigarh,0.0,0.0,4.0,-100.0,2009,1,January,21,21,Zero Rainfall,Deficit
+2009-01-21,22,Chhattisgarh,0.0,0.0,0.77,-100.0,2009,1,January,21,21,Zero Rainfall,Deficit
+2009-01-21,7,Delhi,0.0,0.0,1.2,-100.0,2009,1,January,21,21,Zero Rainfall,Deficit
+2009-01-21,6,Haryana,0.0,0.0,0.3,-100.0,2009,1,January,21,21,Zero Rainfall,Deficit
+2009-01-21,2,Himachal Pradesh,0.0,0.0,3.76,-100.0,2009,1,January,21,21,Zero Rainfall,Deficit
+2009-01-21,1,Jammu And Kashmir,0.0,0.0,2.56,-100.0,2009,1,January,21,21,Zero Rainfall,Deficit
+2009-01-21,20,Jharkhand,0.0,0.0,0.84,-100.0,2009,1,January,21,21,Zero Rainfall,Deficit
+2009-01-21,29,Karnataka,0.0,0.0,0.01,-100.0,2009,1,January,21,21,Zero Rainfall,Deficit
+2009-01-21,32,Kerala,0.0,0.0,0.06,-100.0,2009,1,January,21,21,Zero Rainfall,Deficit
+2009-01-21,23,Madhya Pradesh,0.0,0.0,0.51,-100.0,2009,1,January,21,21,Zero Rainfall,Deficit
+2009-01-21,27,Maharashtra,0.0,0.0,0.19,-100.0,2009,1,January,21,21,Zero Rainfall,Deficit
+2009-01-21,14,Manipur,0.0,0.0,0.12,-100.0,2009,1,January,21,21,Zero Rainfall,Deficit
+2009-01-21,17,Meghalaya,0.0,0.0,0.17,-100.0,2009,1,January,21,21,Zero Rainfall,Deficit
+2009-01-21,15,Mizoram,0.0,0.0,0.1,-100.0,2009,1,January,21,21,Zero Rainfall,Deficit
+2009-01-21,13,Nagaland,0.0,0.0,0.22,-100.0,2009,1,January,21,21,Zero Rainfall,Deficit
+2009-01-21,21,Odisha,0.0,0.0,0.45,-100.0,2009,1,January,21,21,Zero Rainfall,Deficit
+2009-01-21,3,Punjab,0.0,0.0,0.51,-100.0,2009,1,January,21,21,Zero Rainfall,Deficit
+2009-01-21,8,Rajasthan,0.0,0.0,0.06,-100.0,2009,1,January,21,21,Zero Rainfall,Deficit
+2009-01-21,11,Sikkim,0.0,0.0,2.1,-100.0,2009,1,January,21,21,Zero Rainfall,Deficit
+2009-01-21,33,Tamil Nadu,0.0,0.0,0.43,-100.0,2009,1,January,21,21,Zero Rainfall,Deficit
+2009-01-21,36,Telangana,0.0,0.0,0.12,-100.0,2009,1,January,21,21,Zero Rainfall,Deficit
+2009-01-21,16,Tripura,0.0,0.0,0.26,-100.0,2009,1,January,21,21,Zero Rainfall,Deficit
+2009-01-21,9,Uttar Pradesh,0.0,0.0,0.86,-100.0,2009,1,January,21,21,Zero Rainfall,Deficit
+2009-01-21,5,Uttarakhand,0.0,0.0,2.69,-100.0,2009,1,January,21,21,Zero Rainfall,Deficit
+2009-01-21,19,West Bengal,0.0,0.0,0.54,-100.0,2009,1,January,21,21,Zero Rainfall,Deficit
+2009-01-22,28,Andhra Pradesh,0.0,0.0,0.03,-100.0,2009,1,January,22,22,Zero Rainfall,Deficit
+2009-01-22,12,Arunachal Pradesh,0.0,0.0,1.05,-100.0,2009,1,January,22,22,Zero Rainfall,Deficit
+2009-01-22,18,Assam,0.0,0.0,0.58,-100.0,2009,1,January,22,22,Zero Rainfall,Deficit
+2009-01-22,10,Bihar,0.0,0.0,0.74,-100.0,2009,1,January,22,22,Zero Rainfall,Deficit
+2009-01-22,4,Chandigarh,0.0,0.0,1.8,-100.0,2009,1,January,22,22,Zero Rainfall,Deficit
+2009-01-22,22,Chhattisgarh,0.0,0.0,0.67,-100.0,2009,1,January,22,22,Zero Rainfall,Deficit
+2009-01-22,7,Delhi,0.0,0.0,0.1,-100.0,2009,1,January,22,22,Zero Rainfall,Deficit
+2009-01-22,6,Haryana,0.0,0.0,0.18,-100.0,2009,1,January,22,22,Zero Rainfall,Deficit
+2009-01-22,2,Himachal Pradesh,0.0,0.0,3.03,-100.0,2009,1,January,22,22,Zero Rainfall,Deficit
+2009-01-22,1,Jammu And Kashmir,0.0,0.0,3.66,-100.0,2009,1,January,22,22,Zero Rainfall,Deficit
+2009-01-22,20,Jharkhand,0.0,0.0,0.68,-100.0,2009,1,January,22,22,Zero Rainfall,Deficit
+2009-01-22,29,Karnataka,0.0,0.0,0.02,-100.0,2009,1,January,22,22,Zero Rainfall,Deficit
+2009-01-22,32,Kerala,0.0,0.0,0.24,-100.0,2009,1,January,22,22,Zero Rainfall,Deficit
+2009-01-22,23,Madhya Pradesh,0.0,0.0,0.51,-100.0,2009,1,January,22,22,Zero Rainfall,Deficit
+2009-01-22,27,Maharashtra,0.0,0.0,0.09,-100.0,2009,1,January,22,22,Zero Rainfall,Deficit
+2009-01-22,14,Manipur,0.0,0.0,0.97,-100.0,2009,1,January,22,22,Zero Rainfall,Deficit
+2009-01-22,17,Meghalaya,0.0,0.0,0.54,-100.0,2009,1,January,22,22,Zero Rainfall,Deficit
+2009-01-22,15,Mizoram,0.0,0.0,0.4,-100.0,2009,1,January,22,22,Zero Rainfall,Deficit
+2009-01-22,13,Nagaland,0.0,0.0,1.35,-100.0,2009,1,January,22,22,Zero Rainfall,Deficit
+2009-01-22,21,Odisha,0.0,0.0,0.58,-100.0,2009,1,January,22,22,Zero Rainfall,Deficit
+2009-01-22,34,Puducherry,0.0,0.0,0.3,-100.0,2009,1,January,22,22,Zero Rainfall,Deficit
+2009-01-22,3,Punjab,0.0,0.0,0.43,-100.0,2009,1,January,22,22,Zero Rainfall,Deficit
+2009-01-22,8,Rajasthan,0.0,0.0,0.04,-100.0,2009,1,January,22,22,Zero Rainfall,Deficit
+2009-01-22,11,Sikkim,0.0,0.0,2.5,-100.0,2009,1,January,22,22,Zero Rainfall,Deficit
+2009-01-22,33,Tamil Nadu,0.0,0.0,0.12,-100.0,2009,1,January,22,22,Zero Rainfall,Deficit
+2009-01-22,36,Telangana,0.0,0.0,0.09,-100.0,2009,1,January,22,22,Zero Rainfall,Deficit
+2009-01-22,16,Tripura,0.0,0.0,0.67,-100.0,2009,1,January,22,22,Zero Rainfall,Deficit
+2009-01-22,9,Uttar Pradesh,0.0,0.0,0.51,-100.0,2009,1,January,22,22,Zero Rainfall,Deficit
+2009-01-22,5,Uttarakhand,0.0,0.0,2.14,-100.0,2009,1,January,22,22,Zero Rainfall,Deficit
+2009-01-22,19,West Bengal,0.0,0.0,0.42,-100.0,2009,1,January,22,22,Zero Rainfall,Deficit
+2009-01-23,28,Andhra Pradesh,0.0,0.0,0.08,-100.0,2009,1,January,23,23,Zero Rainfall,Deficit
+2009-01-23,12,Arunachal Pradesh,0.0,0.0,2.2,-100.0,2009,1,January,23,23,Zero Rainfall,Deficit
+2009-01-23,18,Assam,0.0,0.0,0.44,-100.0,2009,1,January,23,23,Zero Rainfall,Deficit
+2009-01-23,10,Bihar,0.0,0.0,0.37,-100.0,2009,1,January,23,23,Zero Rainfall,Deficit
+2009-01-23,4,Chandigarh,0.0,0.0,1.1,-100.0,2009,1,January,23,23,Zero Rainfall,Deficit
+2009-01-23,22,Chhattisgarh,0.0,0.0,0.4,-100.0,2009,1,January,23,23,Zero Rainfall,Deficit
+2009-01-23,7,Delhi,0.0,0.0,0.3,-100.0,2009,1,January,23,23,Zero Rainfall,Deficit
+2009-01-23,6,Haryana,0.0,0.0,0.47,-100.0,2009,1,January,23,23,Zero Rainfall,Deficit
+2009-01-23,2,Himachal Pradesh,1.55,2.994817,2.42,-35.95,2009,1,January,23,23,Positive Rainfall,Deficit
+2009-01-23,1,Jammu And Kashmir,0.0,0.0,2.3,-100.0,2009,1,January,23,23,Zero Rainfall,Deficit
+2009-01-23,20,Jharkhand,0.0,0.0,0.56,-100.0,2009,1,January,23,23,Zero Rainfall,Deficit
+2009-01-23,29,Karnataka,0.0,0.0,0.05,-100.0,2009,1,January,23,23,Zero Rainfall,Deficit
+2009-01-23,32,Kerala,0.0,0.0,0.33,-100.0,2009,1,January,23,23,Zero Rainfall,Deficit
+2009-01-23,23,Madhya Pradesh,0.0,0.0,0.32,-100.0,2009,1,January,23,23,Zero Rainfall,Deficit
+2009-01-23,27,Maharashtra,0.0,0.0,0.12,-100.0,2009,1,January,23,23,Zero Rainfall,Deficit
+2009-01-23,14,Manipur,0.0,0.0,0.46,-100.0,2009,1,January,23,23,Zero Rainfall,Deficit
+2009-01-23,17,Meghalaya,0.0,0.0,0.51,-100.0,2009,1,January,23,23,Zero Rainfall,Deficit
+2009-01-23,15,Mizoram,0.0,0.0,1.3,-100.0,2009,1,January,23,23,Zero Rainfall,Deficit
+2009-01-23,13,Nagaland,0.0,0.0,0.37,-100.0,2009,1,January,23,23,Zero Rainfall,Deficit
+2009-01-23,21,Odisha,0.0,0.0,0.48,-100.0,2009,1,January,23,23,Zero Rainfall,Deficit
+2009-01-23,34,Puducherry,0.0,0.0,0.7,-100.0,2009,1,January,23,23,Zero Rainfall,Deficit
+2009-01-23,3,Punjab,0.0,0.005684,0.47,-100.0,2009,1,January,23,23,Zero Rainfall,Deficit
+2009-01-23,8,Rajasthan,0.0,0.049662,0.08,-100.0,2009,1,January,23,23,Zero Rainfall,Deficit
+2009-01-23,11,Sikkim,0.0,0.0,1.1,-100.0,2009,1,January,23,23,Zero Rainfall,Deficit
+2009-01-23,33,Tamil Nadu,0.0,0.0,0.2,-100.0,2009,1,January,23,23,Zero Rainfall,Deficit
+2009-01-23,36,Telangana,0.0,0.0,0.13,-100.0,2009,1,January,23,23,Zero Rainfall,Deficit
+2009-01-23,16,Tripura,0.0,0.0,0.53,-100.0,2009,1,January,23,23,Zero Rainfall,Deficit
+2009-01-23,9,Uttar Pradesh,0.0,0.0,0.35,-100.0,2009,1,January,23,23,Zero Rainfall,Deficit
+2009-01-23,5,Uttarakhand,0.0,0.0,1.54,-100.0,2009,1,January,23,23,Zero Rainfall,Deficit
+2009-01-23,19,West Bengal,0.0,0.0,0.38,-100.0,2009,1,January,23,23,Zero Rainfall,Deficit
+2009-01-24,28,Andhra Pradesh,0.0,0.0,0.11,-100.0,2009,1,January,24,24,Zero Rainfall,Deficit
+2009-01-24,12,Arunachal Pradesh,0.0,0.0,1.93,-100.0,2009,1,January,24,24,Zero Rainfall,Deficit
+2009-01-24,18,Assam,0.0,0.0,0.4,-100.0,2009,1,January,24,24,Zero Rainfall,Deficit
+2009-01-24,10,Bihar,0.0,0.0,0.39,-100.0,2009,1,January,24,24,Zero Rainfall,Deficit
+2009-01-24,4,Chandigarh,0.0,0.0,1.6,-100.0,2009,1,January,24,24,Zero Rainfall,Deficit
+2009-01-24,22,Chhattisgarh,0.0,0.0,0.22,-100.0,2009,1,January,24,24,Zero Rainfall,Deficit
+2009-01-24,7,Delhi,0.0,0.0,0.4,-100.0,2009,1,January,24,24,Zero Rainfall,Deficit
+2009-01-24,24,Gujarat,0.0,0.0,0.08,-100.0,2009,1,January,24,24,Zero Rainfall,Deficit
+2009-01-24,6,Haryana,0.0,0.0,1.3,-100.0,2009,1,January,24,24,Zero Rainfall,Deficit
+2009-01-24,2,Himachal Pradesh,0.0,0.0,2.84,-100.0,2009,1,January,24,24,Zero Rainfall,Deficit
+2009-01-24,1,Jammu And Kashmir,0.0,0.0,3.7,-100.0,2009,1,January,24,24,Zero Rainfall,Deficit
+2009-01-24,20,Jharkhand,0.0,0.0,0.42,-100.0,2009,1,January,24,24,Zero Rainfall,Deficit
+2009-01-24,29,Karnataka,0.0,0.0,0.09,-100.0,2009,1,January,24,24,Zero Rainfall,Deficit
+2009-01-24,32,Kerala,0.0,0.0,0.88,-100.0,2009,1,January,24,24,Zero Rainfall,Deficit
+2009-01-24,23,Madhya Pradesh,0.0,0.0,0.37,-100.0,2009,1,January,24,24,Zero Rainfall,Deficit
+2009-01-24,27,Maharashtra,0.0,0.0,0.08,-100.0,2009,1,January,24,24,Zero Rainfall,Deficit
+2009-01-24,14,Manipur,0.0,0.0,0.06,-100.0,2009,1,January,24,24,Zero Rainfall,Deficit
+2009-01-24,17,Meghalaya,0.0,0.0,0.3,-100.0,2009,1,January,24,24,Zero Rainfall,Deficit
+2009-01-24,15,Mizoram,0.0,0.0,0.2,-100.0,2009,1,January,24,24,Zero Rainfall,Deficit
+2009-01-24,13,Nagaland,0.0,0.0,0.46,-100.0,2009,1,January,24,24,Zero Rainfall,Deficit
+2009-01-24,21,Odisha,0.0,0.0,0.31,-100.0,2009,1,January,24,24,Zero Rainfall,Deficit
+2009-01-24,34,Puducherry,0.0,0.0,0.9,-100.0,2009,1,January,24,24,Zero Rainfall,Deficit
+2009-01-24,3,Punjab,0.0,0.0,1.19,-100.0,2009,1,January,24,24,Zero Rainfall,Deficit
+2009-01-24,8,Rajasthan,0.0,0.0,0.29,-100.0,2009,1,January,24,24,Zero Rainfall,Deficit
+2009-01-24,11,Sikkim,0.0,0.0,0.9,-100.0,2009,1,January,24,24,Zero Rainfall,Deficit
+2009-01-24,33,Tamil Nadu,0.0,0.0,0.35,-100.0,2009,1,January,24,24,Zero Rainfall,Deficit
+2009-01-24,36,Telangana,0.0,0.0,0.12,-100.0,2009,1,January,24,24,Zero Rainfall,Deficit
+2009-01-24,16,Tripura,0.0,0.0,0.02,-100.0,2009,1,January,24,24,Zero Rainfall,Deficit
+2009-01-24,9,Uttar Pradesh,0.0,0.022637,0.59,-100.0,2009,1,January,24,24,Zero Rainfall,Deficit
+2009-01-24,5,Uttarakhand,0.0,0.0,1.95,-100.0,2009,1,January,24,24,Zero Rainfall,Deficit
+2009-01-24,19,West Bengal,0.0,0.0,0.23,-100.0,2009,1,January,24,24,Zero Rainfall,Deficit
+2009-01-25,28,Andhra Pradesh,0.0,0.0,0.04,-100.0,2009,1,January,25,25,Zero Rainfall,Deficit
+2009-01-25,12,Arunachal Pradesh,0.0,0.0,1.0,-100.0,2009,1,January,25,25,Zero Rainfall,Deficit
+2009-01-25,18,Assam,0.0,0.0,0.34,-100.0,2009,1,January,25,25,Zero Rainfall,Deficit
+2009-01-25,10,Bihar,0.0,0.0,0.47,-100.0,2009,1,January,25,25,Zero Rainfall,Deficit
+2009-01-25,4,Chandigarh,0.5,0.002037,1.4,-64.29,2009,1,January,25,25,Positive Rainfall,Deficit
+2009-01-25,22,Chhattisgarh,0.0,0.0,0.38,-100.0,2009,1,January,25,25,Zero Rainfall,Deficit
+2009-01-25,7,Delhi,0.0,0.0,0.3,-100.0,2009,1,January,25,25,Zero Rainfall,Deficit
+2009-01-25,24,Gujarat,0.0,0.0,0.01,-100.0,2009,1,January,25,25,Zero Rainfall,Deficit
+2009-01-25,6,Haryana,0.0,0.002029,0.95,-100.0,2009,1,January,25,25,Zero Rainfall,Deficit
+2009-01-25,2,Himachal Pradesh,0.21,0.411733,3.88,-94.59,2009,1,January,25,25,Positive Rainfall,Deficit
+2009-01-25,1,Jammu And Kashmir,0.0,0.0,4.36,-100.0,2009,1,January,25,25,Zero Rainfall,Deficit
+2009-01-25,20,Jharkhand,0.0,0.0,0.41,-100.0,2009,1,January,25,25,Zero Rainfall,Deficit
+2009-01-25,29,Karnataka,0.0,0.0,0.02,-100.0,2009,1,January,25,25,Zero Rainfall,Deficit
+2009-01-25,32,Kerala,0.0,0.0,0.8,-100.0,2009,1,January,25,25,Zero Rainfall,Deficit
+2009-01-25,23,Madhya Pradesh,0.0,0.0,0.55,-100.0,2009,1,January,25,25,Zero Rainfall,Deficit
+2009-01-25,27,Maharashtra,0.0,0.0,0.24,-100.0,2009,1,January,25,25,Zero Rainfall,Deficit
+2009-01-25,14,Manipur,0.0,0.0,0.08,-100.0,2009,1,January,25,25,Zero Rainfall,Deficit
+2009-01-25,17,Meghalaya,0.0,0.0,0.22,-100.0,2009,1,January,25,25,Zero Rainfall,Deficit
+2009-01-25,13,Nagaland,0.0,0.0,0.19,-100.0,2009,1,January,25,25,Zero Rainfall,Deficit
+2009-01-25,21,Odisha,0.0,0.0,0.29,-100.0,2009,1,January,25,25,Zero Rainfall,Deficit
+2009-01-25,34,Puducherry,0.0,0.0,0.4,-100.0,2009,1,January,25,25,Zero Rainfall,Deficit
+2009-01-25,3,Punjab,0.03,0.044866,1.21,-97.52,2009,1,January,25,25,Positive Rainfall,Deficit
+2009-01-25,8,Rajasthan,0.0,0.0,0.16,-100.0,2009,1,January,25,25,Zero Rainfall,Deficit
+2009-01-25,11,Sikkim,0.0,0.0,0.7,-100.0,2009,1,January,25,25,Zero Rainfall,Deficit
+2009-01-25,33,Tamil Nadu,0.0,0.0,0.32,-100.0,2009,1,January,25,25,Zero Rainfall,Deficit
+2009-01-25,36,Telangana,0.0,0.0,0.14,-100.0,2009,1,January,25,25,Zero Rainfall,Deficit
+2009-01-25,9,Uttar Pradesh,0.0,0.0,0.89,-100.0,2009,1,January,25,25,Zero Rainfall,Deficit
+2009-01-25,5,Uttarakhand,0.01,0.019965,1.98,-99.49,2009,1,January,25,25,Positive Rainfall,Deficit
+2009-01-25,19,West Bengal,0.0,0.0,0.3,-100.0,2009,1,January,25,25,Zero Rainfall,Deficit
+2009-01-26,28,Andhra Pradesh,0.0,0.0,0.03,-100.0,2009,1,January,26,26,Zero Rainfall,Deficit
+2009-01-26,12,Arunachal Pradesh,7.24,20.292141,1.15,529.57,2009,1,January,26,26,Positive Rainfall,Excess
+2009-01-26,18,Assam,4.39,11.7284,0.21,1990.48,2009,1,January,26,26,Positive Rainfall,Excess
+2009-01-26,10,Bihar,0.0,0.0,0.4,-100.0,2009,1,January,26,26,Zero Rainfall,Deficit
+2009-01-26,4,Chandigarh,0.0,0.0,2.0,-100.0,2009,1,January,26,26,Zero Rainfall,Deficit
+2009-01-26,22,Chhattisgarh,0.0,0.0,0.29,-100.0,2009,1,January,26,26,Zero Rainfall,Deficit
+2009-01-26,7,Delhi,0.0,0.0,2.5,-100.0,2009,1,January,26,26,Zero Rainfall,Deficit
+2009-01-26,24,Gujarat,0.0,0.0,0.01,-100.0,2009,1,January,26,26,Zero Rainfall,Deficit
+2009-01-26,6,Haryana,0.0,0.001247,0.91,-100.0,2009,1,January,26,26,Zero Rainfall,Deficit
+2009-01-26,2,Himachal Pradesh,1.82,3.512098,5.02,-63.75,2009,1,January,26,26,Positive Rainfall,Deficit
+2009-01-26,1,Jammu And Kashmir,0.0,0.0,5.09,-100.0,2009,1,January,26,26,Zero Rainfall,Deficit
+2009-01-26,20,Jharkhand,0.0,0.0,0.43,-100.0,2009,1,January,26,26,Zero Rainfall,Deficit
+2009-01-26,29,Karnataka,0.0,0.0,0.03,-100.0,2009,1,January,26,26,Zero Rainfall,Deficit
+2009-01-26,32,Kerala,0.0,0.0,0.47,-100.0,2009,1,January,26,26,Zero Rainfall,Deficit
+2009-01-26,23,Madhya Pradesh,0.0,0.0,0.89,-100.0,2009,1,January,26,26,Zero Rainfall,Deficit
+2009-01-26,27,Maharashtra,0.0,0.0,0.2,-100.0,2009,1,January,26,26,Zero Rainfall,Deficit
+2009-01-26,17,Meghalaya,0.0,0.0,0.04,-100.0,2009,1,January,26,26,Zero Rainfall,Deficit
+2009-01-26,15,Mizoram,0.0,0.0,0.2,-100.0,2009,1,January,26,26,Zero Rainfall,Deficit
+2009-01-26,13,Nagaland,5.08,2.866522,0.38,1236.84,2009,1,January,26,26,Positive Rainfall,Excess
+2009-01-26,21,Odisha,0.0,0.0,0.18,-100.0,2009,1,January,26,26,Zero Rainfall,Deficit
+2009-01-26,34,Puducherry,0.0,0.0,0.1,-100.0,2009,1,January,26,26,Zero Rainfall,Deficit
+2009-01-26,3,Punjab,0.02,0.043225,1.22,-98.36,2009,1,January,26,26,Positive Rainfall,Deficit
+2009-01-26,8,Rajasthan,0.0,0.0,0.12,-100.0,2009,1,January,26,26,Zero Rainfall,Deficit
+2009-01-26,11,Sikkim,0.0,0.0,1.3,-100.0,2009,1,January,26,26,Zero Rainfall,Deficit
+2009-01-26,33,Tamil Nadu,0.0,0.0,0.12,-100.0,2009,1,January,26,26,Zero Rainfall,Deficit
+2009-01-26,36,Telangana,0.0,0.0,0.06,-100.0,2009,1,January,26,26,Zero Rainfall,Deficit
+2009-01-26,16,Tripura,0.0,0.0,0.11,-100.0,2009,1,January,26,26,Zero Rainfall,Deficit
+2009-01-26,9,Uttar Pradesh,0.0,0.0,1.52,-100.0,2009,1,January,26,26,Zero Rainfall,Deficit
+2009-01-26,5,Uttarakhand,0.01,0.027009,3.04,-99.67,2009,1,January,26,26,Positive Rainfall,Deficit
+2009-01-26,19,West Bengal,0.0,0.0,0.17,-100.0,2009,1,January,26,26,Zero Rainfall,Deficit
+2009-01-27,28,Andhra Pradesh,0.0,0.0,0.09,-100.0,2009,1,January,27,27,Zero Rainfall,Deficit
+2009-01-27,12,Arunachal Pradesh,5.46,15.314451,1.64,232.93,2009,1,January,27,27,Positive Rainfall,Excess
+2009-01-27,18,Assam,0.82,2.179679,0.19,331.58,2009,1,January,27,27,Positive Rainfall,Excess
+2009-01-27,10,Bihar,0.0,0.0,0.6,-100.0,2009,1,January,27,27,Zero Rainfall,Deficit
+2009-01-27,4,Chandigarh,0.0,0.0,2.9,-100.0,2009,1,January,27,27,Zero Rainfall,Deficit
+2009-01-27,22,Chhattisgarh,0.0,0.0,0.62,-100.0,2009,1,January,27,27,Zero Rainfall,Deficit
+2009-01-27,7,Delhi,0.0,0.0,0.7,-100.0,2009,1,January,27,27,Zero Rainfall,Deficit
+2009-01-27,6,Haryana,0.0,0.0,0.59,-100.0,2009,1,January,27,27,Zero Rainfall,Deficit
+2009-01-27,2,Himachal Pradesh,0.57,1.099286,4.99,-88.58,2009,1,January,27,27,Positive Rainfall,Deficit
+2009-01-27,1,Jammu And Kashmir,0.0,0.0,4.41,-100.0,2009,1,January,27,27,Zero Rainfall,Deficit
+2009-01-27,20,Jharkhand,0.0,0.0,0.82,-100.0,2009,1,January,27,27,Zero Rainfall,Deficit
+2009-01-27,29,Karnataka,0.0,0.0,0.01,-100.0,2009,1,January,27,27,Zero Rainfall,Deficit
+2009-01-27,32,Kerala,1.51,2.097149,0.19,694.74,2009,1,January,27,27,Positive Rainfall,Excess
+2009-01-27,23,Madhya Pradesh,0.0,0.0,0.98,-100.0,2009,1,January,27,27,Zero Rainfall,Deficit
+2009-01-27,27,Maharashtra,0.0,0.0,0.17,-100.0,2009,1,January,27,27,Zero Rainfall,Deficit
+2009-01-27,14,Manipur,0.0,0.0,0.18,-100.0,2009,1,January,27,27,Zero Rainfall,Deficit
+2009-01-27,17,Meghalaya,0.0,0.0,0.63,-100.0,2009,1,January,27,27,Zero Rainfall,Deficit
+2009-01-27,13,Nagaland,0.03,0.018558,0.35,-91.43,2009,1,January,27,27,Positive Rainfall,Deficit
+2009-01-27,21,Odisha,0.0,0.0,0.32,-100.0,2009,1,January,27,27,Zero Rainfall,Deficit
+2009-01-27,3,Punjab,0.41,0.71562,1.45,-71.72,2009,1,January,27,27,Positive Rainfall,Deficit
+2009-01-27,8,Rajasthan,0.0,0.0,0.08,-100.0,2009,1,January,27,27,Zero Rainfall,Deficit
+2009-01-27,11,Sikkim,0.0,0.0,2.7,-100.0,2009,1,January,27,27,Zero Rainfall,Deficit
+2009-01-27,33,Tamil Nadu,3.02,13.98648,0.17,1676.47,2009,1,January,27,27,Positive Rainfall,Excess
+2009-01-27,36,Telangana,0.0,0.0,0.07,-100.0,2009,1,January,27,27,Zero Rainfall,Deficit
+2009-01-27,16,Tripura,0.0,0.0,0.56,-100.0,2009,1,January,27,27,Zero Rainfall,Deficit
+2009-01-27,9,Uttar Pradesh,0.0,0.0,0.73,-100.0,2009,1,January,27,27,Zero Rainfall,Deficit
+2009-01-27,5,Uttarakhand,0.0,0.0,3.02,-100.0,2009,1,January,27,27,Zero Rainfall,Deficit
+2009-01-27,19,West Bengal,0.0,0.0,0.74,-100.0,2009,1,January,27,27,Zero Rainfall,Deficit
+2009-01-28,28,Andhra Pradesh,0.0,0.0,0.19,-100.0,2009,1,January,28,28,Zero Rainfall,Deficit
+2009-01-28,12,Arunachal Pradesh,11.23,31.466241,3.91,187.21,2009,1,January,28,28,Positive Rainfall,Excess
+2009-01-28,18,Assam,3.28,8.75494,0.9,264.44,2009,1,January,28,28,Positive Rainfall,Excess
+2009-01-28,10,Bihar,0.0,0.0,0.85,-100.0,2009,1,January,28,28,Zero Rainfall,Deficit
+2009-01-28,4,Chandigarh,0.0,0.0,3.9,-100.0,2009,1,January,28,28,Zero Rainfall,Deficit
+2009-01-28,22,Chhattisgarh,0.0,0.0,0.93,-100.0,2009,1,January,28,28,Zero Rainfall,Deficit
+2009-01-28,7,Delhi,0.0,0.0,0.5,-100.0,2009,1,January,28,28,Zero Rainfall,Deficit
+2009-01-28,24,Gujarat,0.0,0.0,0.04,-100.0,2009,1,January,28,28,Zero Rainfall,Deficit
+2009-01-28,6,Haryana,0.0,0.0,0.58,-100.0,2009,1,January,28,28,Zero Rainfall,Deficit
+2009-01-28,2,Himachal Pradesh,0.82,1.579745,4.8,-82.92,2009,1,January,28,28,Positive Rainfall,Deficit
+2009-01-28,1,Jammu And Kashmir,0.0,0.0,5.5,-100.0,2009,1,January,28,28,Zero Rainfall,Deficit
+2009-01-28,20,Jharkhand,0.0,0.001293,0.94,-100.0,2009,1,January,28,28,Zero Rainfall,Deficit
+2009-01-28,29,Karnataka,0.0,0.031367,0.02,-100.0,2009,1,January,28,28,Zero Rainfall,Deficit
+2009-01-28,32,Kerala,2.9,4.043046,0.4,625.0,2009,1,January,28,28,Positive Rainfall,Excess
+2009-01-28,23,Madhya Pradesh,0.0,0.0,1.13,-100.0,2009,1,January,28,28,Zero Rainfall,Deficit
+2009-01-28,27,Maharashtra,0.0,0.0,0.18,-100.0,2009,1,January,28,28,Zero Rainfall,Deficit
+2009-01-28,14,Manipur,0.0,0.0,1.15,-100.0,2009,1,January,28,28,Zero Rainfall,Deficit
+2009-01-28,17,Meghalaya,0.0,0.0,1.16,-100.0,2009,1,January,28,28,Zero Rainfall,Deficit
+2009-01-28,15,Mizoram,0.0,0.0,1.3,-100.0,2009,1,January,28,28,Zero Rainfall,Deficit
+2009-01-28,13,Nagaland,3.49,1.968769,0.77,353.25,2009,1,January,28,28,Positive Rainfall,Excess
+2009-01-28,21,Odisha,0.0,0.019305,0.26,-100.0,2009,1,January,28,28,Zero Rainfall,Deficit
+2009-01-28,34,Puducherry,0.74,0.01311,0.8,-7.5,2009,1,January,28,28,Positive Rainfall,Near Normal
+2009-01-28,3,Punjab,0.0,0.005605,1.17,-100.0,2009,1,January,28,28,Zero Rainfall,Deficit
+2009-01-28,8,Rajasthan,0.0,0.0,0.13,-100.0,2009,1,January,28,28,Zero Rainfall,Deficit
+2009-01-28,11,Sikkim,0.0,0.0,2.3,-100.0,2009,1,January,28,28,Zero Rainfall,Deficit
+2009-01-28,33,Tamil Nadu,1.05,4.863198,0.37,183.78,2009,1,January,28,28,Positive Rainfall,Excess
+2009-01-28,36,Telangana,0.0,0.0,0.02,-100.0,2009,1,January,28,28,Zero Rainfall,Deficit
+2009-01-28,16,Tripura,0.0,0.0,0.79,-100.0,2009,1,January,28,28,Zero Rainfall,Deficit
+2009-01-28,9,Uttar Pradesh,0.0,0.0,0.47,-100.0,2009,1,January,28,28,Zero Rainfall,Deficit
+2009-01-28,5,Uttarakhand,0.0,0.0,2.27,-100.0,2009,1,January,28,28,Zero Rainfall,Deficit
+2009-01-28,19,West Bengal,0.02,0.048051,0.51,-96.08,2009,1,January,28,28,Positive Rainfall,Deficit
+2009-01-29,28,Andhra Pradesh,0.0,0.0,0.08,-100.0,2009,1,January,29,29,Zero Rainfall,Deficit
+2009-01-29,12,Arunachal Pradesh,2.76,7.73121,3.34,-17.37,2009,1,January,29,29,Positive Rainfall,Near Normal
+2009-01-29,18,Assam,0.11,0.289135,0.9,-87.78,2009,1,January,29,29,Positive Rainfall,Deficit
+2009-01-29,10,Bihar,0.0,0.0,1.62,-100.0,2009,1,January,29,29,Zero Rainfall,Deficit
+2009-01-29,4,Chandigarh,0.0,0.0,2.0,-100.0,2009,1,January,29,29,Zero Rainfall,Deficit
+2009-01-29,22,Chhattisgarh,0.0,0.0,0.7,-100.0,2009,1,January,29,29,Zero Rainfall,Deficit
+2009-01-29,7,Delhi,0.0,0.0,2.1,-100.0,2009,1,January,29,29,Zero Rainfall,Deficit
+2009-01-29,24,Gujarat,0.0,0.0,0.01,-100.0,2009,1,January,29,29,Zero Rainfall,Deficit
+2009-01-29,6,Haryana,0.0,0.0,1.02,-100.0,2009,1,January,29,29,Zero Rainfall,Deficit
+2009-01-29,2,Himachal Pradesh,0.0,0.0,4.31,-100.0,2009,1,January,29,29,Zero Rainfall,Deficit
+2009-01-29,1,Jammu And Kashmir,0.0,0.0,3.24,-100.0,2009,1,January,29,29,Zero Rainfall,Deficit
+2009-01-29,20,Jharkhand,0.0,0.0,0.94,-100.0,2009,1,January,29,29,Zero Rainfall,Deficit
+2009-01-29,29,Karnataka,0.01,0.054111,0.04,-75.0,2009,1,January,29,29,Positive Rainfall,Deficit
+2009-01-29,32,Kerala,0.09,0.129701,0.2,-55.0,2009,1,January,29,29,Positive Rainfall,Deficit
+2009-01-29,23,Madhya Pradesh,0.0,0.0,0.85,-100.0,2009,1,January,29,29,Zero Rainfall,Deficit
+2009-01-29,27,Maharashtra,0.0,0.0,0.19,-100.0,2009,1,January,29,29,Zero Rainfall,Deficit
+2009-01-29,14,Manipur,0.0,0.0,1.07,-100.0,2009,1,January,29,29,Zero Rainfall,Deficit
+2009-01-29,17,Meghalaya,0.0,0.0,1.28,-100.0,2009,1,January,29,29,Zero Rainfall,Deficit
+2009-01-29,15,Mizoram,0.0,0.0,1.0,-100.0,2009,1,January,29,29,Zero Rainfall,Deficit
+2009-01-29,13,Nagaland,0.0,0.0,0.98,-100.0,2009,1,January,29,29,Zero Rainfall,Deficit
+2009-01-29,21,Odisha,0.0,0.0,0.44,-100.0,2009,1,January,29,29,Zero Rainfall,Deficit
+2009-01-29,34,Puducherry,0.0,0.0,1.6,-100.0,2009,1,January,29,29,Zero Rainfall,Deficit
+2009-01-29,3,Punjab,0.0,0.0,1.65,-100.0,2009,1,January,29,29,Zero Rainfall,Deficit
+2009-01-29,8,Rajasthan,0.0,0.0,0.26,-100.0,2009,1,January,29,29,Zero Rainfall,Deficit
+2009-01-29,11,Sikkim,0.43,0.105416,4.0,-89.25,2009,1,January,29,29,Positive Rainfall,Deficit
+2009-01-29,33,Tamil Nadu,0.1,0.453525,0.48,-79.17,2009,1,January,29,29,Positive Rainfall,Deficit
+2009-01-29,36,Telangana,0.0,0.0,0.08,-100.0,2009,1,January,29,29,Zero Rainfall,Deficit
+2009-01-29,16,Tripura,0.0,0.0,0.7,-100.0,2009,1,January,29,29,Zero Rainfall,Deficit
+2009-01-29,9,Uttar Pradesh,0.0,0.0,1.45,-100.0,2009,1,January,29,29,Zero Rainfall,Deficit
+2009-01-29,5,Uttarakhand,0.0,0.0,2.23,-100.0,2009,1,January,29,29,Zero Rainfall,Deficit
+2009-01-29,19,West Bengal,0.0,0.003561,0.46,-100.0,2009,1,January,29,29,Zero Rainfall,Deficit
+2009-01-30,28,Andhra Pradesh,0.0,0.0,0.15,-100.0,2009,1,January,30,30,Zero Rainfall,Deficit
+2009-01-30,12,Arunachal Pradesh,0.0,0.0,3.47,-100.0,2009,1,January,30,30,Zero Rainfall,Deficit
+2009-01-30,18,Assam,0.0,0.0,1.48,-100.0,2009,1,January,30,30,Zero Rainfall,Deficit
+2009-01-30,10,Bihar,0.0,0.0,0.99,-100.0,2009,1,January,30,30,Zero Rainfall,Deficit
+2009-01-30,4,Chandigarh,0.0,0.0,3.7,-100.0,2009,1,January,30,30,Zero Rainfall,Deficit
+2009-01-30,22,Chhattisgarh,0.0,0.0,0.66,-100.0,2009,1,January,30,30,Zero Rainfall,Deficit
+2009-01-30,7,Delhi,0.0,0.0,0.5,-100.0,2009,1,January,30,30,Zero Rainfall,Deficit
+2009-01-30,24,Gujarat,0.0,0.0,0.07,-100.0,2009,1,January,30,30,Zero Rainfall,Deficit
+2009-01-30,6,Haryana,0.0,0.0,1.15,-100.0,2009,1,January,30,30,Zero Rainfall,Deficit
+2009-01-30,2,Himachal Pradesh,0.0,0.0,5.46,-100.0,2009,1,January,30,30,Zero Rainfall,Deficit
+2009-01-30,1,Jammu And Kashmir,0.0,0.0,3.58,-100.0,2009,1,January,30,30,Zero Rainfall,Deficit
+2009-01-30,20,Jharkhand,0.0,0.0,1.6,-100.0,2009,1,January,30,30,Zero Rainfall,Deficit
+2009-01-30,29,Karnataka,0.0,0.0,0.14,-100.0,2009,1,January,30,30,Zero Rainfall,Deficit
+2009-01-30,32,Kerala,0.0,0.0,0.49,-100.0,2009,1,January,30,30,Zero Rainfall,Deficit
+2009-01-30,23,Madhya Pradesh,0.0,0.0,0.44,-100.0,2009,1,January,30,30,Zero Rainfall,Deficit
+2009-01-30,27,Maharashtra,0.0,0.0,0.21,-100.0,2009,1,January,30,30,Zero Rainfall,Deficit
+2009-01-30,14,Manipur,0.0,0.0,0.68,-100.0,2009,1,January,30,30,Zero Rainfall,Deficit
+2009-01-30,17,Meghalaya,0.0,0.0,0.53,-100.0,2009,1,January,30,30,Zero Rainfall,Deficit
+2009-01-30,15,Mizoram,0.0,0.0,1.2,-100.0,2009,1,January,30,30,Zero Rainfall,Deficit
+2009-01-30,13,Nagaland,0.0,0.0,0.63,-100.0,2009,1,January,30,30,Zero Rainfall,Deficit
+2009-01-30,21,Odisha,0.0,0.0,0.85,-100.0,2009,1,January,30,30,Zero Rainfall,Deficit
+2009-01-30,3,Punjab,0.0,0.0,1.57,-100.0,2009,1,January,30,30,Zero Rainfall,Deficit
+2009-01-30,8,Rajasthan,0.0,0.0,0.08,-100.0,2009,1,January,30,30,Zero Rainfall,Deficit
+2009-01-30,11,Sikkim,0.0,0.0,2.9,-100.0,2009,1,January,30,30,Zero Rainfall,Deficit
+2009-01-30,33,Tamil Nadu,0.0,0.0,0.55,-100.0,2009,1,January,30,30,Zero Rainfall,Deficit
+2009-01-30,36,Telangana,0.0,0.0,0.11,-100.0,2009,1,January,30,30,Zero Rainfall,Deficit
+2009-01-30,16,Tripura,0.0,0.0,0.87,-100.0,2009,1,January,30,30,Zero Rainfall,Deficit
+2009-01-30,9,Uttar Pradesh,0.0,0.0,0.52,-100.0,2009,1,January,30,30,Zero Rainfall,Deficit
+2009-01-30,5,Uttarakhand,0.0,0.0,2.27,-100.0,2009,1,January,30,30,Zero Rainfall,Deficit
+2009-01-30,19,West Bengal,0.0,0.0,1.05,-100.0,2009,1,January,30,30,Zero Rainfall,Deficit
+2009-01-31,28,Andhra Pradesh,0.0,0.0,0.31,-100.0,2009,1,January,31,31,Zero Rainfall,Deficit
+2009-01-31,12,Arunachal Pradesh,0.0,0.0,3.31,-100.0,2009,1,January,31,31,Zero Rainfall,Deficit
+2009-01-31,18,Assam,0.0,0.0,1.79,-100.0,2009,1,January,31,31,Zero Rainfall,Deficit
+2009-01-31,10,Bihar,0.0,0.0,0.67,-100.0,2009,1,January,31,31,Zero Rainfall,Deficit
+2009-01-31,4,Chandigarh,0.0,0.0,2.4,-100.0,2009,1,January,31,31,Zero Rainfall,Deficit
+2009-01-31,22,Chhattisgarh,0.0,0.0,0.42,-100.0,2009,1,January,31,31,Zero Rainfall,Deficit
+2009-01-31,7,Delhi,0.0,0.0,0.7,-100.0,2009,1,January,31,31,Zero Rainfall,Deficit
+2009-01-31,24,Gujarat,0.0,0.0,0.05,-100.0,2009,1,January,31,31,Zero Rainfall,Deficit
+2009-01-31,6,Haryana,0.0,0.0,0.8,-100.0,2009,1,January,31,31,Zero Rainfall,Deficit
+2009-01-31,2,Himachal Pradesh,0.0,0.0,4.39,-100.0,2009,1,January,31,31,Zero Rainfall,Deficit
+2009-01-31,1,Jammu And Kashmir,0.0,0.0,3.3,-100.0,2009,1,January,31,31,Zero Rainfall,Deficit
+2009-01-31,20,Jharkhand,0.0,0.0,0.66,-100.0,2009,1,January,31,31,Zero Rainfall,Deficit
+2009-01-31,29,Karnataka,0.02,0.101485,0.1,-80.0,2009,1,January,31,31,Positive Rainfall,Deficit
+2009-01-31,32,Kerala,0.0,0.0,0.46,-100.0,2009,1,January,31,31,Zero Rainfall,Deficit
+2009-01-31,23,Madhya Pradesh,0.0,0.0,0.41,-100.0,2009,1,January,31,31,Zero Rainfall,Deficit
+2009-01-31,27,Maharashtra,0.02,0.237656,0.21,-90.48,2009,1,January,31,31,Positive Rainfall,Deficit
+2009-01-31,14,Manipur,0.0,0.0,0.38,-100.0,2009,1,January,31,31,Zero Rainfall,Deficit
+2009-01-31,17,Meghalaya,0.0,0.0,0.29,-100.0,2009,1,January,31,31,Zero Rainfall,Deficit
+2009-01-31,15,Mizoram,0.0,0.0,1.4,-100.0,2009,1,January,31,31,Zero Rainfall,Deficit
+2009-01-31,13,Nagaland,0.0,0.0,0.66,-100.0,2009,1,January,31,31,Zero Rainfall,Deficit
+2009-01-31,21,Odisha,0.0,0.0,0.91,-100.0,2009,1,January,31,31,Zero Rainfall,Deficit
+2009-01-31,34,Puducherry,0.0,0.0,0.3,-100.0,2009,1,January,31,31,Zero Rainfall,Deficit
+2009-01-31,3,Punjab,0.0,0.0,1.24,-100.0,2009,1,January,31,31,Zero Rainfall,Deficit
+2009-01-31,8,Rajasthan,0.0,0.0,0.2,-100.0,2009,1,January,31,31,Zero Rainfall,Deficit
+2009-01-31,11,Sikkim,0.0,0.0,2.3,-100.0,2009,1,January,31,31,Zero Rainfall,Deficit
+2009-01-31,33,Tamil Nadu,0.0,0.0,0.35,-100.0,2009,1,January,31,31,Zero Rainfall,Deficit
+2009-01-31,36,Telangana,0.0,0.0,0.21,-100.0,2009,1,January,31,31,Zero Rainfall,Deficit
+2009-01-31,16,Tripura,0.0,0.0,0.4,-100.0,2009,1,January,31,31,Zero Rainfall,Deficit
+2009-01-31,9,Uttar Pradesh,0.0,0.0,0.6,-100.0,2009,1,January,31,31,Zero Rainfall,Deficit
+2009-01-31,5,Uttarakhand,0.0,0.0,2.84,-100.0,2009,1,January,31,31,Zero Rainfall,Deficit
+2009-01-31,19,West Bengal,0.0,0.0,0.97,-100.0,2009,1,January,31,31,Zero Rainfall,Deficit
+2009-02-01,28,Andhra Pradesh,0.0,0.0,0.3,-100.0,2009,2,February,1,32,Zero Rainfall,Deficit
+2009-02-01,12,Arunachal Pradesh,12.07,33.823292,3.02,299.67,2009,2,February,1,32,Positive Rainfall,Excess
+2009-02-01,18,Assam,2.81,7.509792,0.84,234.52,2009,2,February,1,32,Positive Rainfall,Excess
+2009-02-01,10,Bihar,0.0,0.0,0.54,-100.0,2009,2,February,1,32,Zero Rainfall,Deficit
+2009-02-01,4,Chandigarh,0.0,0.0,3.2,-100.0,2009,2,February,1,32,Zero Rainfall,Deficit
+2009-02-01,22,Chhattisgarh,0.0,0.0,0.74,-100.0,2009,2,February,1,32,Zero Rainfall,Deficit
+2009-02-01,7,Delhi,0.0,0.0,0.6,-100.0,2009,2,February,1,32,Zero Rainfall,Deficit
+2009-02-01,24,Gujarat,0.0,0.0,0.01,-100.0,2009,2,February,1,32,Zero Rainfall,Deficit
+2009-02-01,6,Haryana,0.0,0.0,0.69,-100.0,2009,2,February,1,32,Zero Rainfall,Deficit
+2009-02-01,2,Himachal Pradesh,0.0,0.0,4.07,-100.0,2009,2,February,1,32,Zero Rainfall,Deficit
+2009-02-01,1,Jammu And Kashmir,0.0,0.0,3.39,-100.0,2009,2,February,1,32,Zero Rainfall,Deficit
+2009-02-01,20,Jharkhand,0.0,0.0,0.96,-100.0,2009,2,February,1,32,Zero Rainfall,Deficit
+2009-02-01,29,Karnataka,0.0,0.0,0.15,-100.0,2009,2,February,1,32,Zero Rainfall,Deficit
+2009-02-01,32,Kerala,0.0,0.0,0.25,-100.0,2009,2,February,1,32,Zero Rainfall,Deficit
+2009-02-01,23,Madhya Pradesh,0.0,0.0,0.24,-100.0,2009,2,February,1,32,Zero Rainfall,Deficit
+2009-02-01,27,Maharashtra,0.0,0.0,0.12,-100.0,2009,2,February,1,32,Zero Rainfall,Deficit
+2009-02-01,14,Manipur,0.0,0.000108,0.73,-100.0,2009,2,February,1,32,Zero Rainfall,Deficit
+2009-02-01,17,Meghalaya,0.0,0.0,0.93,-100.0,2009,2,February,1,32,Zero Rainfall,Deficit
+2009-02-01,15,Mizoram,0.0,0.0,0.1,-100.0,2009,2,February,1,32,Zero Rainfall,Deficit
+2009-02-01,13,Nagaland,0.56,0.318055,0.4,40.0,2009,2,February,1,32,Positive Rainfall,Excess
+2009-02-01,21,Odisha,0.0,0.0,0.73,-100.0,2009,2,February,1,32,Zero Rainfall,Deficit
+2009-02-01,3,Punjab,0.0,0.0,1.05,-100.0,2009,2,February,1,32,Zero Rainfall,Deficit
+2009-02-01,8,Rajasthan,0.0,0.0,0.17,-100.0,2009,2,February,1,32,Zero Rainfall,Deficit
+2009-02-01,11,Sikkim,0.3,0.072789,2.1,-85.71,2009,2,February,1,32,Positive Rainfall,Deficit
+2009-02-01,33,Tamil Nadu,0.0,0.0,0.27,-100.0,2009,2,February,1,32,Zero Rainfall,Deficit
+2009-02-01,36,Telangana,0.0,0.0,0.15,-100.0,2009,2,February,1,32,Zero Rainfall,Deficit
+2009-02-01,16,Tripura,0.0,0.0,0.24,-100.0,2009,2,February,1,32,Zero Rainfall,Deficit
+2009-02-01,9,Uttar Pradesh,0.0,0.0,0.45,-100.0,2009,2,February,1,32,Zero Rainfall,Deficit
+2009-02-01,5,Uttarakhand,0.0,0.0,2.29,-100.0,2009,2,February,1,32,Zero Rainfall,Deficit
+2009-02-01,19,West Bengal,0.03,0.082545,0.72,-95.83,2009,2,February,1,32,Positive Rainfall,Deficit
+2009-02-02,28,Andhra Pradesh,0.0,0.0,0.16,-100.0,2009,2,February,2,33,Zero Rainfall,Deficit
+2009-02-02,12,Arunachal Pradesh,2.76,7.737354,3.21,-14.02,2009,2,February,2,33,Positive Rainfall,Near Normal
+2009-02-02,18,Assam,0.71,1.904803,0.95,-25.26,2009,2,February,2,33,Positive Rainfall,Deficit
+2009-02-02,10,Bihar,0.0,0.0,0.49,-100.0,2009,2,February,2,33,Zero Rainfall,Deficit
+2009-02-02,4,Chandigarh,0.0,0.0,2.3,-100.0,2009,2,February,2,33,Zero Rainfall,Deficit
+2009-02-02,22,Chhattisgarh,0.0,0.0,0.34,-100.0,2009,2,February,2,33,Zero Rainfall,Deficit
+2009-02-02,7,Delhi,0.0,0.0,0.2,-100.0,2009,2,February,2,33,Zero Rainfall,Deficit
+2009-02-02,24,Gujarat,0.0,0.0,0.04,-100.0,2009,2,February,2,33,Zero Rainfall,Deficit
+2009-02-02,6,Haryana,0.0,0.0,0.59,-100.0,2009,2,February,2,33,Zero Rainfall,Deficit
+2009-02-02,2,Himachal Pradesh,0.46,0.8954,3.78,-87.83,2009,2,February,2,33,Positive Rainfall,Deficit
+2009-02-02,1,Jammu And Kashmir,0.0,0.0,2.79,-100.0,2009,2,February,2,33,Zero Rainfall,Deficit
+2009-02-02,20,Jharkhand,0.0,0.0,1.22,-100.0,2009,2,February,2,33,Zero Rainfall,Deficit
+2009-02-02,29,Karnataka,0.0,0.0,0.02,-100.0,2009,2,February,2,33,Zero Rainfall,Deficit
+2009-02-02,32,Kerala,0.0,0.0,0.33,-100.0,2009,2,February,2,33,Zero Rainfall,Deficit
+2009-02-02,23,Madhya Pradesh,0.0,0.0,0.17,-100.0,2009,2,February,2,33,Zero Rainfall,Deficit
+2009-02-02,27,Maharashtra,0.0,0.0,0.04,-100.0,2009,2,February,2,33,Zero Rainfall,Deficit
+2009-02-02,14,Manipur,0.0,0.0,0.56,-100.0,2009,2,February,2,33,Zero Rainfall,Deficit
+2009-02-02,17,Meghalaya,0.0,0.0,0.24,-100.0,2009,2,February,2,33,Zero Rainfall,Deficit
+2009-02-02,13,Nagaland,0.02,0.01157,0.44,-95.45,2009,2,February,2,33,Positive Rainfall,Deficit
+2009-02-02,21,Odisha,0.0,0.0,0.41,-100.0,2009,2,February,2,33,Zero Rainfall,Deficit
+2009-02-02,3,Punjab,0.0,0.0,1.1,-100.0,2009,2,February,2,33,Zero Rainfall,Deficit
+2009-02-02,8,Rajasthan,0.0,0.0,0.05,-100.0,2009,2,February,2,33,Zero Rainfall,Deficit
+2009-02-02,11,Sikkim,0.0,0.0,2.4,-100.0,2009,2,February,2,33,Zero Rainfall,Deficit
+2009-02-02,33,Tamil Nadu,0.0,0.0,0.46,-100.0,2009,2,February,2,33,Zero Rainfall,Deficit
+2009-02-02,36,Telangana,0.0,0.0,0.05,-100.0,2009,2,February,2,33,Zero Rainfall,Deficit
+2009-02-02,16,Tripura,0.0,0.0,0.4,-100.0,2009,2,February,2,33,Zero Rainfall,Deficit
+2009-02-02,9,Uttar Pradesh,0.0,0.0,0.42,-100.0,2009,2,February,2,33,Zero Rainfall,Deficit
+2009-02-02,5,Uttarakhand,0.0,0.0,1.84,-100.0,2009,2,February,2,33,Zero Rainfall,Deficit
+2009-02-02,19,West Bengal,0.0,0.0,1.01,-100.0,2009,2,February,2,33,Zero Rainfall,Deficit
+2009-02-03,28,Andhra Pradesh,0.0,0.0,0.13,-100.0,2009,2,February,3,34,Zero Rainfall,Deficit
+2009-02-03,12,Arunachal Pradesh,0.68,1.899499,2.14,-68.22,2009,2,February,3,34,Positive Rainfall,Deficit
+2009-02-03,18,Assam,0.03,0.079108,0.57,-94.74,2009,2,February,3,34,Positive Rainfall,Deficit
+2009-02-03,10,Bihar,0.0,0.0,0.24,-100.0,2009,2,February,3,34,Zero Rainfall,Deficit
+2009-02-03,4,Chandigarh,0.0,0.0,1.1,-100.0,2009,2,February,3,34,Zero Rainfall,Deficit
+2009-02-03,22,Chhattisgarh,0.0,0.0,0.3,-100.0,2009,2,February,3,34,Zero Rainfall,Deficit
+2009-02-03,7,Delhi,0.0,0.0,0.1,-100.0,2009,2,February,3,34,Zero Rainfall,Deficit
+2009-02-03,24,Gujarat,0.0,0.0,0.01,-100.0,2009,2,February,3,34,Zero Rainfall,Deficit
+2009-02-03,6,Haryana,0.0,0.0,0.26,-100.0,2009,2,February,3,34,Zero Rainfall,Deficit
+2009-02-03,2,Himachal Pradesh,0.65,1.258348,3.62,-82.04,2009,2,February,3,34,Positive Rainfall,Deficit
+2009-02-03,1,Jammu And Kashmir,0.0,0.0,3.88,-100.0,2009,2,February,3,34,Zero Rainfall,Deficit
+2009-02-03,20,Jharkhand,0.0,0.0,0.71,-100.0,2009,2,February,3,34,Zero Rainfall,Deficit
+2009-02-03,29,Karnataka,0.0,0.0,0.06,-100.0,2009,2,February,3,34,Zero Rainfall,Deficit
+2009-02-03,32,Kerala,0.0,0.0,0.51,-100.0,2009,2,February,3,34,Zero Rainfall,Deficit
+2009-02-03,23,Madhya Pradesh,0.0,0.0,0.28,-100.0,2009,2,February,3,34,Zero Rainfall,Deficit
+2009-02-03,27,Maharashtra,0.0,0.0,0.09,-100.0,2009,2,February,3,34,Zero Rainfall,Deficit
+2009-02-03,14,Manipur,0.0,0.0,0.81,-100.0,2009,2,February,3,34,Zero Rainfall,Deficit
+2009-02-03,17,Meghalaya,0.0,0.0,0.53,-100.0,2009,2,February,3,34,Zero Rainfall,Deficit
+2009-02-03,15,Mizoram,0.0,0.0,0.1,-100.0,2009,2,February,3,34,Zero Rainfall,Deficit
+2009-02-03,13,Nagaland,0.0,0.0,0.51,-100.0,2009,2,February,3,34,Zero Rainfall,Deficit
+2009-02-03,21,Odisha,0.0,0.0,0.56,-100.0,2009,2,February,3,34,Zero Rainfall,Deficit
+2009-02-03,3,Punjab,0.0,0.0,0.41,-100.0,2009,2,February,3,34,Zero Rainfall,Deficit
+2009-02-03,8,Rajasthan,0.0,0.0,0.08,-100.0,2009,2,February,3,34,Zero Rainfall,Deficit
+2009-02-03,11,Sikkim,0.0,0.0,1.6,-100.0,2009,2,February,3,34,Zero Rainfall,Deficit
+2009-02-03,33,Tamil Nadu,0.0,0.0,0.45,-100.0,2009,2,February,3,34,Zero Rainfall,Deficit
+2009-02-03,36,Telangana,0.0,0.0,0.1,-100.0,2009,2,February,3,34,Zero Rainfall,Deficit
+2009-02-03,16,Tripura,0.0,0.0,0.43,-100.0,2009,2,February,3,34,Zero Rainfall,Deficit
+2009-02-03,9,Uttar Pradesh,0.0,0.0,0.33,-100.0,2009,2,February,3,34,Zero Rainfall,Deficit
+2009-02-03,5,Uttarakhand,0.0,0.0,1.52,-100.0,2009,2,February,3,34,Zero Rainfall,Deficit
+2009-02-03,19,West Bengal,0.0,0.0,0.53,-100.0,2009,2,February,3,34,Zero Rainfall,Deficit
+2009-02-04,28,Andhra Pradesh,0.0,0.0,0.07,-100.0,2009,2,February,4,35,Zero Rainfall,Deficit
+2009-02-04,12,Arunachal Pradesh,0.0,0.0,2.37,-100.0,2009,2,February,4,35,Zero Rainfall,Deficit
+2009-02-04,18,Assam,0.0,0.0,0.68,-100.0,2009,2,February,4,35,Zero Rainfall,Deficit
+2009-02-04,10,Bihar,0.0,0.0,0.38,-100.0,2009,2,February,4,35,Zero Rainfall,Deficit
+2009-02-04,4,Chandigarh,0.0,0.0,1.5,-100.0,2009,2,February,4,35,Zero Rainfall,Deficit
+2009-02-04,22,Chhattisgarh,0.0,0.0,0.43,-100.0,2009,2,February,4,35,Zero Rainfall,Deficit
+2009-02-04,7,Delhi,0.0,0.0,0.3,-100.0,2009,2,February,4,35,Zero Rainfall,Deficit
+2009-02-04,24,Gujarat,0.0,0.0,0.1,-100.0,2009,2,February,4,35,Zero Rainfall,Deficit
+2009-02-04,6,Haryana,0.0,0.0,1.1,-100.0,2009,2,February,4,35,Zero Rainfall,Deficit
+2009-02-04,2,Himachal Pradesh,1.13,2.185353,4.07,-72.24,2009,2,February,4,35,Positive Rainfall,Deficit
+2009-02-04,1,Jammu And Kashmir,0.0,0.0,4.92,-100.0,2009,2,February,4,35,Zero Rainfall,Deficit
+2009-02-04,20,Jharkhand,0.0,0.0,0.76,-100.0,2009,2,February,4,35,Zero Rainfall,Deficit
+2009-02-04,29,Karnataka,0.0,0.0,0.02,-100.0,2009,2,February,4,35,Zero Rainfall,Deficit
+2009-02-04,32,Kerala,0.0,0.0,0.27,-100.0,2009,2,February,4,35,Zero Rainfall,Deficit
+2009-02-04,23,Madhya Pradesh,0.0,0.0,0.37,-100.0,2009,2,February,4,35,Zero Rainfall,Deficit
+2009-02-04,27,Maharashtra,0.0,0.0,0.15,-100.0,2009,2,February,4,35,Zero Rainfall,Deficit
+2009-02-04,14,Manipur,0.0,0.0,1.34,-100.0,2009,2,February,4,35,Zero Rainfall,Deficit
+2009-02-04,17,Meghalaya,0.0,0.0,0.95,-100.0,2009,2,February,4,35,Zero Rainfall,Deficit
+2009-02-04,15,Mizoram,0.0,0.0,0.1,-100.0,2009,2,February,4,35,Zero Rainfall,Deficit
+2009-02-04,13,Nagaland,0.0,0.0,0.95,-100.0,2009,2,February,4,35,Zero Rainfall,Deficit
+2009-02-04,21,Odisha,0.0,0.0,0.57,-100.0,2009,2,February,4,35,Zero Rainfall,Deficit
+2009-02-04,3,Punjab,0.0,0.0,1.4,-100.0,2009,2,February,4,35,Zero Rainfall,Deficit
+2009-02-04,8,Rajasthan,0.0,0.0,0.21,-100.0,2009,2,February,4,35,Zero Rainfall,Deficit
+2009-02-04,11,Sikkim,0.32,0.078656,1.2,-73.33,2009,2,February,4,35,Positive Rainfall,Deficit
+2009-02-04,33,Tamil Nadu,0.0,0.0,0.17,-100.0,2009,2,February,4,35,Zero Rainfall,Deficit
+2009-02-04,36,Telangana,0.0,0.0,0.08,-100.0,2009,2,February,4,35,Zero Rainfall,Deficit
+2009-02-04,16,Tripura,0.0,0.0,0.24,-100.0,2009,2,February,4,35,Zero Rainfall,Deficit
+2009-02-04,9,Uttar Pradesh,0.0,0.0,0.55,-100.0,2009,2,February,4,35,Zero Rainfall,Deficit
+2009-02-04,5,Uttarakhand,0.0,0.0,2.79,-100.0,2009,2,February,4,35,Zero Rainfall,Deficit
+2009-02-04,19,West Bengal,0.03,0.089845,0.91,-96.7,2009,2,February,4,35,Positive Rainfall,Deficit
+2009-02-05,28,Andhra Pradesh,0.0,0.0,0.03,-100.0,2009,2,February,5,36,Zero Rainfall,Deficit
+2009-02-05,12,Arunachal Pradesh,0.0,0.0,3.45,-100.0,2009,2,February,5,36,Zero Rainfall,Deficit
+2009-02-05,18,Assam,0.0,0.000981,1.27,-100.0,2009,2,February,5,36,Zero Rainfall,Deficit
+2009-02-05,10,Bihar,0.0,0.0,0.59,-100.0,2009,2,February,5,36,Zero Rainfall,Deficit
+2009-02-05,4,Chandigarh,0.0,0.0,1.8,-100.0,2009,2,February,5,36,Zero Rainfall,Deficit
+2009-02-05,22,Chhattisgarh,0.0,0.0,0.39,-100.0,2009,2,February,5,36,Zero Rainfall,Deficit
+2009-02-05,7,Delhi,0.0,0.0,0.9,-100.0,2009,2,February,5,36,Zero Rainfall,Deficit
+2009-02-05,24,Gujarat,0.0,0.0,0.05,-100.0,2009,2,February,5,36,Zero Rainfall,Deficit
+2009-02-05,6,Haryana,0.0,0.0,1.14,-100.0,2009,2,February,5,36,Zero Rainfall,Deficit
+2009-02-05,2,Himachal Pradesh,0.03,0.048593,3.04,-99.01,2009,2,February,5,36,Positive Rainfall,Deficit
+2009-02-05,1,Jammu And Kashmir,0.0,0.0,3.18,-100.0,2009,2,February,5,36,Zero Rainfall,Deficit
+2009-02-05,20,Jharkhand,0.0,0.0,0.86,-100.0,2009,2,February,5,36,Zero Rainfall,Deficit
+2009-02-05,29,Karnataka,0.0,0.0,0.03,-100.0,2009,2,February,5,36,Zero Rainfall,Deficit
+2009-02-05,32,Kerala,0.0,0.0,0.62,-100.0,2009,2,February,5,36,Zero Rainfall,Deficit
+2009-02-05,23,Madhya Pradesh,0.0,0.0,0.45,-100.0,2009,2,February,5,36,Zero Rainfall,Deficit
+2009-02-05,27,Maharashtra,0.0,0.0,0.07,-100.0,2009,2,February,5,36,Zero Rainfall,Deficit
+2009-02-05,14,Manipur,0.0,0.0,1.41,-100.0,2009,2,February,5,36,Zero Rainfall,Deficit
+2009-02-05,17,Meghalaya,0.04,0.031308,1.55,-97.42,2009,2,February,5,36,Positive Rainfall,Deficit
+2009-02-05,15,Mizoram,0.0,0.0,0.1,-100.0,2009,2,February,5,36,Zero Rainfall,Deficit
+2009-02-05,13,Nagaland,0.0,0.0,0.49,-100.0,2009,2,February,5,36,Zero Rainfall,Deficit
+2009-02-05,21,Odisha,0.0,0.0,0.51,-100.0,2009,2,February,5,36,Zero Rainfall,Deficit
+2009-02-05,34,Puducherry,0.0,0.0,0.1,-100.0,2009,2,February,5,36,Zero Rainfall,Deficit
+2009-02-05,3,Punjab,0.08,0.146059,1.03,-92.23,2009,2,February,5,36,Positive Rainfall,Deficit
+2009-02-05,8,Rajasthan,0.0,0.0,0.14,-100.0,2009,2,February,5,36,Zero Rainfall,Deficit
+2009-02-05,11,Sikkim,0.0,0.0,3.5,-100.0,2009,2,February,5,36,Zero Rainfall,Deficit
+2009-02-05,33,Tamil Nadu,0.0,0.0,0.24,-100.0,2009,2,February,5,36,Zero Rainfall,Deficit
+2009-02-05,36,Telangana,0.0,0.0,0.06,-100.0,2009,2,February,5,36,Zero Rainfall,Deficit
+2009-02-05,16,Tripura,0.0,0.0,1.98,-100.0,2009,2,February,5,36,Zero Rainfall,Deficit
+2009-02-05,9,Uttar Pradesh,0.0,0.0,1.02,-100.0,2009,2,February,5,36,Zero Rainfall,Deficit
+2009-02-05,5,Uttarakhand,0.0,0.0,3.33,-100.0,2009,2,February,5,36,Zero Rainfall,Deficit
+2009-02-05,19,West Bengal,0.0,0.0,1.12,-100.0,2009,2,February,5,36,Zero Rainfall,Deficit
+2009-02-06,28,Andhra Pradesh,0.0,0.0,0.1,-100.0,2009,2,February,6,37,Zero Rainfall,Deficit
+2009-02-06,12,Arunachal Pradesh,0.0,0.0,4.01,-100.0,2009,2,February,6,37,Zero Rainfall,Deficit
+2009-02-06,18,Assam,0.0,0.000981,1.56,-100.0,2009,2,February,6,37,Zero Rainfall,Deficit
+2009-02-06,10,Bihar,0.0,0.0,0.72,-100.0,2009,2,February,6,37,Zero Rainfall,Deficit
+2009-02-06,4,Chandigarh,0.0,0.0,0.7,-100.0,2009,2,February,6,37,Zero Rainfall,Deficit
+2009-02-06,22,Chhattisgarh,0.0,0.0,0.56,-100.0,2009,2,February,6,37,Zero Rainfall,Deficit
+2009-02-06,7,Delhi,0.0,0.0,0.5,-100.0,2009,2,February,6,37,Zero Rainfall,Deficit
+2009-02-06,6,Haryana,0.01,0.0105,0.25,-96.0,2009,2,February,6,37,Positive Rainfall,Deficit
+2009-02-06,2,Himachal Pradesh,8.3,15.997654,2.26,267.26,2009,2,February,6,37,Positive Rainfall,Excess
+2009-02-06,1,Jammu And Kashmir,0.0,0.0,2.18,-100.0,2009,2,February,6,37,Zero Rainfall,Deficit
+2009-02-06,20,Jharkhand,0.0,0.0,0.72,-100.0,2009,2,February,6,37,Zero Rainfall,Deficit
+2009-02-06,29,Karnataka,0.0,0.0,0.01,-100.0,2009,2,February,6,37,Zero Rainfall,Deficit
+2009-02-06,32,Kerala,0.0,0.0,0.28,-100.0,2009,2,February,6,37,Zero Rainfall,Deficit
+2009-02-06,23,Madhya Pradesh,0.0,0.0,0.44,-100.0,2009,2,February,6,37,Zero Rainfall,Deficit
+2009-02-06,27,Maharashtra,0.0,0.0,0.21,-100.0,2009,2,February,6,37,Zero Rainfall,Deficit
+2009-02-06,14,Manipur,0.0,0.0,4.38,-100.0,2009,2,February,6,37,Zero Rainfall,Deficit
+2009-02-06,17,Meghalaya,0.04,0.031308,0.91,-95.6,2009,2,February,6,37,Positive Rainfall,Deficit
+2009-02-06,15,Mizoram,0.0,0.0,0.7,-100.0,2009,2,February,6,37,Zero Rainfall,Deficit
+2009-02-06,13,Nagaland,0.0,0.0,1.34,-100.0,2009,2,February,6,37,Zero Rainfall,Deficit
+2009-02-06,21,Odisha,0.0,0.0,0.79,-100.0,2009,2,February,6,37,Zero Rainfall,Deficit
+2009-02-06,34,Puducherry,0.0,0.0,8.5,-100.0,2009,2,February,6,37,Zero Rainfall,Deficit
+2009-02-06,3,Punjab,2.46,4.266203,0.53,364.15,2009,2,February,6,37,Positive Rainfall,Excess
+2009-02-06,8,Rajasthan,0.03,0.376086,0.01,200.0,2009,2,February,6,37,Positive Rainfall,Excess
+2009-02-06,11,Sikkim,0.0,0.0,2.4,-100.0,2009,2,February,6,37,Zero Rainfall,Deficit
+2009-02-06,33,Tamil Nadu,0.0,0.0,0.52,-100.0,2009,2,February,6,37,Zero Rainfall,Deficit
+2009-02-06,36,Telangana,0.0,0.0,0.11,-100.0,2009,2,February,6,37,Zero Rainfall,Deficit
+2009-02-06,16,Tripura,0.0,0.0,1.95,-100.0,2009,2,February,6,37,Zero Rainfall,Deficit
+2009-02-06,9,Uttar Pradesh,0.0,0.0,0.65,-100.0,2009,2,February,6,37,Zero Rainfall,Deficit
+2009-02-06,5,Uttarakhand,0.0,0.0,1.83,-100.0,2009,2,February,6,37,Zero Rainfall,Deficit
+2009-02-06,19,West Bengal,0.0,0.0,0.96,-100.0,2009,2,February,6,37,Zero Rainfall,Deficit
+2009-02-07,28,Andhra Pradesh,0.0,0.0,0.1,-100.0,2009,2,February,7,38,Zero Rainfall,Deficit
+2009-02-07,12,Arunachal Pradesh,0.0,0.0,2.85,-100.0,2009,2,February,7,38,Zero Rainfall,Deficit
+2009-02-07,18,Assam,0.0,0.0,1.17,-100.0,2009,2,February,7,38,Zero Rainfall,Deficit
+2009-02-07,10,Bihar,0.0,0.0,0.26,-100.0,2009,2,February,7,38,Zero Rainfall,Deficit
+2009-02-07,4,Chandigarh,0.0,0.0,1.6,-100.0,2009,2,February,7,38,Zero Rainfall,Deficit
+2009-02-07,22,Chhattisgarh,0.0,0.011307,0.6,-100.0,2009,2,February,7,38,Zero Rainfall,Deficit
+2009-02-07,7,Delhi,0.0,0.0,0.3,-100.0,2009,2,February,7,38,Zero Rainfall,Deficit
+2009-02-07,30,Goa,0.0,0.0,0.1,-100.0,2009,2,February,7,38,Zero Rainfall,Deficit
+2009-02-07,6,Haryana,0.0,7.7e-05,0.21,-100.0,2009,2,February,7,38,Zero Rainfall,Deficit
+2009-02-07,2,Himachal Pradesh,3.23,6.219915,2.09,54.55,2009,2,February,7,38,Positive Rainfall,Excess
+2009-02-07,1,Jammu And Kashmir,0.0,0.0,3.24,-100.0,2009,2,February,7,38,Zero Rainfall,Deficit
+2009-02-07,20,Jharkhand,0.0,0.0,0.83,-100.0,2009,2,February,7,38,Zero Rainfall,Deficit
+2009-02-07,29,Karnataka,0.0,0.0,0.01,-100.0,2009,2,February,7,38,Zero Rainfall,Deficit
+2009-02-07,32,Kerala,0.0,0.0,0.15,-100.0,2009,2,February,7,38,Zero Rainfall,Deficit
+2009-02-07,23,Madhya Pradesh,0.3,3.090522,0.36,-16.67,2009,2,February,7,38,Positive Rainfall,Near Normal
+2009-02-07,27,Maharashtra,0.0,0.0,0.2,-100.0,2009,2,February,7,38,Zero Rainfall,Deficit
+2009-02-07,14,Manipur,0.0,0.0,1.47,-100.0,2009,2,February,7,38,Zero Rainfall,Deficit
+2009-02-07,17,Meghalaya,0.0,0.0,0.66,-100.0,2009,2,February,7,38,Zero Rainfall,Deficit
+2009-02-07,15,Mizoram,0.0,0.0,1.5,-100.0,2009,2,February,7,38,Zero Rainfall,Deficit
+2009-02-07,13,Nagaland,0.0,0.0,0.51,-100.0,2009,2,February,7,38,Zero Rainfall,Deficit
+2009-02-07,21,Odisha,0.0,0.0,0.83,-100.0,2009,2,February,7,38,Zero Rainfall,Deficit
+2009-02-07,34,Puducherry,3.41,0.060324,2.7,26.3,2009,2,February,7,38,Positive Rainfall,Excess
+2009-02-07,3,Punjab,1.02,1.775285,0.37,175.68,2009,2,February,7,38,Positive Rainfall,Excess
+2009-02-07,8,Rajasthan,0.0,0.0,0.07,-100.0,2009,2,February,7,38,Zero Rainfall,Deficit
+2009-02-07,11,Sikkim,0.0,0.0,3.7,-100.0,2009,2,February,7,38,Zero Rainfall,Deficit
+2009-02-07,33,Tamil Nadu,0.24,1.125036,0.38,-36.84,2009,2,February,7,38,Positive Rainfall,Deficit
+2009-02-07,36,Telangana,0.0,0.0,0.19,-100.0,2009,2,February,7,38,Zero Rainfall,Deficit
+2009-02-07,16,Tripura,0.0,0.0,1.0,-100.0,2009,2,February,7,38,Zero Rainfall,Deficit
+2009-02-07,9,Uttar Pradesh,0.0,0.006752,0.34,-100.0,2009,2,February,7,38,Zero Rainfall,Deficit
+2009-02-07,5,Uttarakhand,0.0,0.004851,1.35,-100.0,2009,2,February,7,38,Zero Rainfall,Deficit
+2009-02-07,19,West Bengal,0.0,0.0,0.67,-100.0,2009,2,February,7,38,Zero Rainfall,Deficit
+2009-02-08,28,Andhra Pradesh,0.0,0.0,0.17,-100.0,2009,2,February,8,39,Zero Rainfall,Deficit
+2009-02-08,12,Arunachal Pradesh,0.0,0.0,4.18,-100.0,2009,2,February,8,39,Zero Rainfall,Deficit
+2009-02-08,18,Assam,0.0,0.0,0.77,-100.0,2009,2,February,8,39,Zero Rainfall,Deficit
+2009-02-08,10,Bihar,0.0,0.0,0.39,-100.0,2009,2,February,8,39,Zero Rainfall,Deficit
+2009-02-08,4,Chandigarh,0.0,0.0,0.2,-100.0,2009,2,February,8,39,Zero Rainfall,Deficit
+2009-02-08,22,Chhattisgarh,0.0,0.0,0.44,-100.0,2009,2,February,8,39,Zero Rainfall,Deficit
+2009-02-08,6,Haryana,0.0,0.0,0.32,-100.0,2009,2,February,8,39,Zero Rainfall,Deficit
+2009-02-08,2,Himachal Pradesh,0.0,0.0,2.43,-100.0,2009,2,February,8,39,Zero Rainfall,Deficit
+2009-02-08,1,Jammu And Kashmir,0.0,0.0,4.26,-100.0,2009,2,February,8,39,Zero Rainfall,Deficit
+2009-02-08,20,Jharkhand,0.0,0.0,1.34,-100.0,2009,2,February,8,39,Zero Rainfall,Deficit
+2009-02-08,29,Karnataka,0.0,0.0,0.06,-100.0,2009,2,February,8,39,Zero Rainfall,Deficit
+2009-02-08,32,Kerala,0.0,0.0,0.38,-100.0,2009,2,February,8,39,Zero Rainfall,Deficit
+2009-02-08,23,Madhya Pradesh,0.0,0.004755,0.34,-100.0,2009,2,February,8,39,Zero Rainfall,Deficit
+2009-02-08,27,Maharashtra,0.0,0.0,0.13,-100.0,2009,2,February,8,39,Zero Rainfall,Deficit
+2009-02-08,14,Manipur,0.0,0.0,1.16,-100.0,2009,2,February,8,39,Zero Rainfall,Deficit
+2009-02-08,17,Meghalaya,0.0,0.0,1.48,-100.0,2009,2,February,8,39,Zero Rainfall,Deficit
+2009-02-08,15,Mizoram,0.0,0.0,0.5,-100.0,2009,2,February,8,39,Zero Rainfall,Deficit
+2009-02-08,13,Nagaland,0.0,0.0,1.16,-100.0,2009,2,February,8,39,Zero Rainfall,Deficit
+2009-02-08,21,Odisha,0.0,0.0,0.87,-100.0,2009,2,February,8,39,Zero Rainfall,Deficit
+2009-02-08,3,Punjab,0.0,0.0,0.37,-100.0,2009,2,February,8,39,Zero Rainfall,Deficit
+2009-02-08,8,Rajasthan,0.0,0.0,0.02,-100.0,2009,2,February,8,39,Zero Rainfall,Deficit
+2009-02-08,11,Sikkim,0.0,0.0,3.3,-100.0,2009,2,February,8,39,Zero Rainfall,Deficit
+2009-02-08,33,Tamil Nadu,0.0,0.0,0.25,-100.0,2009,2,February,8,39,Zero Rainfall,Deficit
+2009-02-08,36,Telangana,0.0,0.0,0.19,-100.0,2009,2,February,8,39,Zero Rainfall,Deficit
+2009-02-08,16,Tripura,0.0,0.0,0.76,-100.0,2009,2,February,8,39,Zero Rainfall,Deficit
+2009-02-08,9,Uttar Pradesh,0.0,0.0,0.49,-100.0,2009,2,February,8,39,Zero Rainfall,Deficit
+2009-02-08,5,Uttarakhand,0.0,0.0,1.62,-100.0,2009,2,February,8,39,Zero Rainfall,Deficit
+2009-02-08,19,West Bengal,0.0,0.0,1.02,-100.0,2009,2,February,8,39,Zero Rainfall,Deficit
+2009-02-09,28,Andhra Pradesh,0.0,0.0,0.13,-100.0,2009,2,February,9,40,Zero Rainfall,Deficit
+2009-02-09,12,Arunachal Pradesh,0.0,0.0,2.43,-100.0,2009,2,February,9,40,Zero Rainfall,Deficit
+2009-02-09,18,Assam,0.0,0.0,0.87,-100.0,2009,2,February,9,40,Zero Rainfall,Deficit
+2009-02-09,10,Bihar,0.0,0.0,0.07,-100.0,2009,2,February,9,40,Zero Rainfall,Deficit
+2009-02-09,4,Chandigarh,0.0,0.0,0.1,-100.0,2009,2,February,9,40,Zero Rainfall,Deficit
+2009-02-09,22,Chhattisgarh,0.0,0.0,0.32,-100.0,2009,2,February,9,40,Zero Rainfall,Deficit
+2009-02-09,7,Delhi,0.0,0.0,0.5,-100.0,2009,2,February,9,40,Zero Rainfall,Deficit
+2009-02-09,6,Haryana,0.0,0.0,0.19,-100.0,2009,2,February,9,40,Zero Rainfall,Deficit
+2009-02-09,2,Himachal Pradesh,0.83,1.599645,1.92,-56.77,2009,2,February,9,40,Positive Rainfall,Deficit
+2009-02-09,1,Jammu And Kashmir,0.0,0.0,3.15,-100.0,2009,2,February,9,40,Zero Rainfall,Deficit
+2009-02-09,20,Jharkhand,0.0,0.0,0.64,-100.0,2009,2,February,9,40,Zero Rainfall,Deficit
+2009-02-09,29,Karnataka,0.0,0.026396,0.05,-100.0,2009,2,February,9,40,Zero Rainfall,Deficit
+2009-02-09,32,Kerala,0.0,0.0,0.2,-100.0,2009,2,February,9,40,Zero Rainfall,Deficit
+2009-02-09,23,Madhya Pradesh,0.21,2.157848,0.29,-27.59,2009,2,February,9,40,Positive Rainfall,Deficit
+2009-02-09,27,Maharashtra,0.0,0.0,0.1,-100.0,2009,2,February,9,40,Zero Rainfall,Deficit
+2009-02-09,14,Manipur,0.0,0.0,0.45,-100.0,2009,2,February,9,40,Zero Rainfall,Deficit
+2009-02-09,17,Meghalaya,0.0,0.0,0.46,-100.0,2009,2,February,9,40,Zero Rainfall,Deficit
+2009-02-09,15,Mizoram,0.0,0.0,0.5,-100.0,2009,2,February,9,40,Zero Rainfall,Deficit
+2009-02-09,13,Nagaland,0.0,0.0,1.02,-100.0,2009,2,February,9,40,Zero Rainfall,Deficit
+2009-02-09,21,Odisha,0.0,0.0,0.69,-100.0,2009,2,February,9,40,Zero Rainfall,Deficit
+2009-02-09,34,Puducherry,0.0,0.0,0.3,-100.0,2009,2,February,9,40,Zero Rainfall,Deficit
+2009-02-09,3,Punjab,0.0,0.0,0.35,-100.0,2009,2,February,9,40,Zero Rainfall,Deficit
+2009-02-09,8,Rajasthan,0.0,0.0,0.08,-100.0,2009,2,February,9,40,Zero Rainfall,Deficit
+2009-02-09,11,Sikkim,0.0,0.0,2.2,-100.0,2009,2,February,9,40,Zero Rainfall,Deficit
+2009-02-09,33,Tamil Nadu,0.0,0.0,0.22,-100.0,2009,2,February,9,40,Zero Rainfall,Deficit
+2009-02-09,36,Telangana,0.0,0.0,0.16,-100.0,2009,2,February,9,40,Zero Rainfall,Deficit
+2009-02-09,16,Tripura,0.0,0.0,0.22,-100.0,2009,2,February,9,40,Zero Rainfall,Deficit
+2009-02-09,9,Uttar Pradesh,0.13,1.078174,0.23,-43.48,2009,2,February,9,40,Positive Rainfall,Deficit
+2009-02-09,5,Uttarakhand,0.0,0.0,1.81,-100.0,2009,2,February,9,40,Zero Rainfall,Deficit
+2009-02-09,19,West Bengal,0.0,0.0,0.45,-100.0,2009,2,February,9,40,Zero Rainfall,Deficit
+2009-02-10,28,Andhra Pradesh,0.02,0.103216,0.07,-71.43,2009,2,February,10,41,Positive Rainfall,Deficit
+2009-02-10,12,Arunachal Pradesh,0.0,0.0,2.05,-100.0,2009,2,February,10,41,Zero Rainfall,Deficit
+2009-02-10,18,Assam,0.0,0.0,0.61,-100.0,2009,2,February,10,41,Zero Rainfall,Deficit
+2009-02-10,10,Bihar,0.0,0.0,0.33,-100.0,2009,2,February,10,41,Zero Rainfall,Deficit
+2009-02-10,4,Chandigarh,0.0,0.0,0.2,-100.0,2009,2,February,10,41,Zero Rainfall,Deficit
+2009-02-10,22,Chhattisgarh,0.2,0.93932,0.56,-64.29,2009,2,February,10,41,Positive Rainfall,Deficit
+2009-02-10,7,Delhi,0.0,0.0,0.5,-100.0,2009,2,February,10,41,Zero Rainfall,Deficit
+2009-02-10,6,Haryana,0.34,0.519829,0.26,30.77,2009,2,February,10,41,Positive Rainfall,Excess
+2009-02-10,2,Himachal Pradesh,1.52,2.935109,2.92,-47.95,2009,2,February,10,41,Positive Rainfall,Deficit
+2009-02-10,1,Jammu And Kashmir,0.0,0.0,1.83,-100.0,2009,2,February,10,41,Zero Rainfall,Deficit
+2009-02-10,20,Jharkhand,0.61,1.650859,0.69,-11.59,2009,2,February,10,41,Positive Rainfall,Near Normal
+2009-02-10,29,Karnataka,0.02,0.157284,0.12,-83.33,2009,2,February,10,41,Positive Rainfall,Deficit
+2009-02-10,32,Kerala,0.0,0.0,0.32,-100.0,2009,2,February,10,41,Zero Rainfall,Deficit
+2009-02-10,23,Madhya Pradesh,0.26,2.673661,0.62,-58.06,2009,2,February,10,41,Positive Rainfall,Deficit
+2009-02-10,27,Maharashtra,0.0,0.0,0.06,-100.0,2009,2,February,10,41,Zero Rainfall,Deficit
+2009-02-10,14,Manipur,0.0,0.0,0.16,-100.0,2009,2,February,10,41,Zero Rainfall,Deficit
+2009-02-10,17,Meghalaya,0.0,0.0,0.62,-100.0,2009,2,February,10,41,Zero Rainfall,Deficit
+2009-02-10,15,Mizoram,0.0,0.0,0.4,-100.0,2009,2,February,10,41,Zero Rainfall,Deficit
+2009-02-10,13,Nagaland,0.0,0.0,0.43,-100.0,2009,2,February,10,41,Zero Rainfall,Deficit
+2009-02-10,21,Odisha,0.07,0.368601,0.7,-90.0,2009,2,February,10,41,Positive Rainfall,Deficit
+2009-02-10,3,Punjab,0.04,0.064551,0.45,-91.11,2009,2,February,10,41,Positive Rainfall,Deficit
+2009-02-10,8,Rajasthan,0.09,1.027424,0.25,-64.0,2009,2,February,10,41,Positive Rainfall,Deficit
+2009-02-10,11,Sikkim,0.0,0.0,3.0,-100.0,2009,2,February,10,41,Zero Rainfall,Deficit
+2009-02-10,33,Tamil Nadu,0.02,0.109691,0.07,-71.43,2009,2,February,10,41,Positive Rainfall,Deficit
+2009-02-10,36,Telangana,0.0,0.0,0.14,-100.0,2009,2,February,10,41,Zero Rainfall,Deficit
+2009-02-10,16,Tripura,0.0,0.0,0.47,-100.0,2009,2,February,10,41,Zero Rainfall,Deficit
+2009-02-10,9,Uttar Pradesh,0.31,2.504553,0.6,-48.33,2009,2,February,10,41,Positive Rainfall,Deficit
+2009-02-10,5,Uttarakhand,0.08,0.156463,1.5,-94.67,2009,2,February,10,41,Positive Rainfall,Deficit
+2009-02-10,19,West Bengal,0.0,0.0,0.44,-100.0,2009,2,February,10,41,Zero Rainfall,Deficit
+2009-02-11,28,Andhra Pradesh,0.0,0.0,0.1,-100.0,2009,2,February,11,42,Zero Rainfall,Deficit
+2009-02-11,12,Arunachal Pradesh,0.0,0.0,1.56,-100.0,2009,2,February,11,42,Zero Rainfall,Deficit
+2009-02-11,18,Assam,0.0,0.0,1.1,-100.0,2009,2,February,11,42,Zero Rainfall,Deficit
+2009-02-11,10,Bihar,0.04,0.133624,0.46,-91.3,2009,2,February,11,42,Positive Rainfall,Deficit
+2009-02-11,4,Chandigarh,18.4,0.074959,1.2,1433.33,2009,2,February,11,42,Positive Rainfall,Excess
+2009-02-11,22,Chhattisgarh,0.0,0.0,0.27,-100.0,2009,2,February,11,42,Zero Rainfall,Deficit
+2009-02-11,7,Delhi,2.77,0.142318,0.2,1285.0,2009,2,February,11,42,Positive Rainfall,Excess
+2009-02-11,6,Haryana,5.71,8.632735,0.29,1868.97,2009,2,February,11,42,Positive Rainfall,Excess
+2009-02-11,2,Himachal Pradesh,11.57,22.306228,3.21,260.44,2009,2,February,11,42,Positive Rainfall,Excess
+2009-02-11,1,Jammu And Kashmir,0.0,0.0,2.71,-100.0,2009,2,February,11,42,Zero Rainfall,Deficit
+2009-02-11,20,Jharkhand,0.0,0.0,0.53,-100.0,2009,2,February,11,42,Zero Rainfall,Deficit
+2009-02-11,29,Karnataka,0.0,0.0,0.05,-100.0,2009,2,February,11,42,Zero Rainfall,Deficit
+2009-02-11,32,Kerala,0.0,0.0,0.38,-100.0,2009,2,February,11,42,Zero Rainfall,Deficit
+2009-02-11,23,Madhya Pradesh,0.18,1.935498,0.23,-21.74,2009,2,February,11,42,Positive Rainfall,Deficit
+2009-02-11,27,Maharashtra,0.0,0.0,0.09,-100.0,2009,2,February,11,42,Zero Rainfall,Deficit
+2009-02-11,14,Manipur,0.0,0.0,0.35,-100.0,2009,2,February,11,42,Zero Rainfall,Deficit
+2009-02-11,17,Meghalaya,0.0,0.0,1.55,-100.0,2009,2,February,11,42,Zero Rainfall,Deficit
+2009-02-11,15,Mizoram,0.0,0.0,1.4,-100.0,2009,2,February,11,42,Zero Rainfall,Deficit
+2009-02-11,13,Nagaland,0.0,0.0,0.41,-100.0,2009,2,February,11,42,Zero Rainfall,Deficit
+2009-02-11,21,Odisha,0.0,0.0,0.24,-100.0,2009,2,February,11,42,Zero Rainfall,Deficit
+2009-02-11,34,Puducherry,0.0,0.0,0.5,-100.0,2009,2,February,11,42,Zero Rainfall,Deficit
+2009-02-11,3,Punjab,15.33,26.63009,0.54,2738.89,2009,2,February,11,42,Positive Rainfall,Excess
+2009-02-11,8,Rajasthan,0.65,7.570735,0.03,2066.67,2009,2,February,11,42,Positive Rainfall,Excess
+2009-02-11,11,Sikkim,0.0,0.0,2.0,-100.0,2009,2,February,11,42,Zero Rainfall,Deficit
+2009-02-11,33,Tamil Nadu,0.0,0.0,0.07,-100.0,2009,2,February,11,42,Zero Rainfall,Deficit
+2009-02-11,36,Telangana,0.0,0.0,0.16,-100.0,2009,2,February,11,42,Zero Rainfall,Deficit
+2009-02-11,16,Tripura,0.0,0.0,0.32,-100.0,2009,2,February,11,42,Zero Rainfall,Deficit
+2009-02-11,9,Uttar Pradesh,2.02,16.568302,0.3,573.33,2009,2,February,11,42,Positive Rainfall,Excess
+2009-02-11,5,Uttarakhand,8.45,15.583648,1.29,555.04,2009,2,February,11,42,Positive Rainfall,Excess
+2009-02-11,19,West Bengal,0.0,0.0,0.51,-100.0,2009,2,February,11,42,Zero Rainfall,Deficit
+2009-02-12,28,Andhra Pradesh,0.0,0.0,0.13,-100.0,2009,2,February,12,43,Zero Rainfall,Deficit
+2009-02-12,12,Arunachal Pradesh,0.12,0.333567,1.27,-90.55,2009,2,February,12,43,Positive Rainfall,Deficit
+2009-02-12,18,Assam,0.14,0.363502,0.83,-83.13,2009,2,February,12,43,Positive Rainfall,Deficit
+2009-02-12,10,Bihar,0.18,0.58669,0.19,-5.26,2009,2,February,12,43,Positive Rainfall,Near Normal
+2009-02-12,4,Chandigarh,1.0,0.004074,0.3,233.33,2009,2,February,12,43,Positive Rainfall,Excess
+2009-02-12,22,Chhattisgarh,0.0,0.0,0.54,-100.0,2009,2,February,12,43,Zero Rainfall,Deficit
+2009-02-12,7,Delhi,0.0,0.0,0.2,-100.0,2009,2,February,12,43,Zero Rainfall,Deficit
+2009-02-12,6,Haryana,0.01,0.019573,0.2,-95.0,2009,2,February,12,43,Positive Rainfall,Deficit
+2009-02-12,2,Himachal Pradesh,0.49,0.944554,4.01,-87.78,2009,2,February,12,43,Positive Rainfall,Deficit
+2009-02-12,1,Jammu And Kashmir,0.0,0.0,2.74,-100.0,2009,2,February,12,43,Zero Rainfall,Deficit
+2009-02-12,20,Jharkhand,1.22,3.306521,0.39,212.82,2009,2,February,12,43,Positive Rainfall,Excess
+2009-02-12,29,Karnataka,0.0,0.0,0.02,-100.0,2009,2,February,12,43,Zero Rainfall,Deficit
+2009-02-12,32,Kerala,0.08,0.107347,0.28,-71.43,2009,2,February,12,43,Positive Rainfall,Deficit
+2009-02-12,23,Madhya Pradesh,0.0,0.0,0.24,-100.0,2009,2,February,12,43,Zero Rainfall,Deficit
+2009-02-12,27,Maharashtra,0.0,0.0,0.14,-100.0,2009,2,February,12,43,Zero Rainfall,Deficit
+2009-02-12,14,Manipur,0.0,0.0,1.26,-100.0,2009,2,February,12,43,Zero Rainfall,Deficit
+2009-02-12,17,Meghalaya,0.0,0.0,0.49,-100.0,2009,2,February,12,43,Zero Rainfall,Deficit
+2009-02-12,15,Mizoram,0.0,0.0,0.1,-100.0,2009,2,February,12,43,Zero Rainfall,Deficit
+2009-02-12,13,Nagaland,0.19,0.108643,1.35,-85.93,2009,2,February,12,43,Positive Rainfall,Deficit
+2009-02-12,21,Odisha,0.0,0.0,0.69,-100.0,2009,2,February,12,43,Zero Rainfall,Deficit
+2009-02-12,34,Puducherry,0.0,0.0,1.3,-100.0,2009,2,February,12,43,Zero Rainfall,Deficit
+2009-02-12,3,Punjab,0.03,0.053487,0.65,-95.38,2009,2,February,12,43,Positive Rainfall,Deficit
+2009-02-12,8,Rajasthan,0.0,0.0,0.07,-100.0,2009,2,February,12,43,Zero Rainfall,Deficit
+2009-02-12,11,Sikkim,0.01,0.002454,1.3,-99.23,2009,2,February,12,43,Positive Rainfall,Deficit
+2009-02-12,33,Tamil Nadu,0.0,0.0,0.31,-100.0,2009,2,February,12,43,Zero Rainfall,Deficit
+2009-02-12,36,Telangana,0.0,0.0,0.16,-100.0,2009,2,February,12,43,Zero Rainfall,Deficit
+2009-02-12,16,Tripura,0.0,0.0,0.52,-100.0,2009,2,February,12,43,Zero Rainfall,Deficit
+2009-02-12,9,Uttar Pradesh,0.09,0.722148,0.19,-52.63,2009,2,February,12,43,Positive Rainfall,Deficit
+2009-02-12,5,Uttarakhand,12.28,22.659203,1.44,752.78,2009,2,February,12,43,Positive Rainfall,Excess
+2009-02-12,19,West Bengal,1.22,3.530278,0.11,1009.09,2009,2,February,12,43,Positive Rainfall,Excess
+2009-02-13,28,Andhra Pradesh,0.0,0.0,0.16,-100.0,2009,2,February,13,44,Zero Rainfall,Deficit
+2009-02-13,12,Arunachal Pradesh,2.11,5.923727,1.66,27.11,2009,2,February,13,44,Positive Rainfall,Excess
+2009-02-13,18,Assam,0.63,1.678845,0.94,-32.98,2009,2,February,13,44,Positive Rainfall,Deficit
+2009-02-13,10,Bihar,0.0,0.0,0.24,-100.0,2009,2,February,13,44,Zero Rainfall,Deficit
+2009-02-13,4,Chandigarh,0.0,0.0,4.9,-100.0,2009,2,February,13,44,Zero Rainfall,Deficit
+2009-02-13,22,Chhattisgarh,0.0,0.0,0.35,-100.0,2009,2,February,13,44,Zero Rainfall,Deficit
+2009-02-13,7,Delhi,0.0,0.0,1.4,-100.0,2009,2,February,13,44,Zero Rainfall,Deficit
+2009-02-13,6,Haryana,0.52,0.788674,0.77,-32.47,2009,2,February,13,44,Positive Rainfall,Deficit
+2009-02-13,2,Himachal Pradesh,0.18,0.353834,4.63,-96.11,2009,2,February,13,44,Positive Rainfall,Deficit
+2009-02-13,1,Jammu And Kashmir,0.0,0.0,5.18,-100.0,2009,2,February,13,44,Zero Rainfall,Deficit
+2009-02-13,20,Jharkhand,0.0,0.0,0.53,-100.0,2009,2,February,13,44,Zero Rainfall,Deficit
+2009-02-13,29,Karnataka,0.0,0.0,0.06,-100.0,2009,2,February,13,44,Zero Rainfall,Deficit
+2009-02-13,32,Kerala,0.89,1.234088,0.64,39.06,2009,2,February,13,44,Positive Rainfall,Excess
+2009-02-13,23,Madhya Pradesh,0.0,0.0,0.4,-100.0,2009,2,February,13,44,Zero Rainfall,Deficit
+2009-02-13,27,Maharashtra,0.0,0.0,0.16,-100.0,2009,2,February,13,44,Zero Rainfall,Deficit
+2009-02-13,14,Manipur,0.0,0.0,0.42,-100.0,2009,2,February,13,44,Zero Rainfall,Deficit
+2009-02-13,17,Meghalaya,0.0,0.0,0.34,-100.0,2009,2,February,13,44,Zero Rainfall,Deficit
+2009-02-13,15,Mizoram,0.0,0.0,0.2,-100.0,2009,2,February,13,44,Zero Rainfall,Deficit
+2009-02-13,13,Nagaland,0.2,0.115541,0.66,-69.7,2009,2,February,13,44,Positive Rainfall,Deficit
+2009-02-13,21,Odisha,0.0,0.0,0.71,-100.0,2009,2,February,13,44,Zero Rainfall,Deficit
+2009-02-13,34,Puducherry,0.0,0.0,2.8,-100.0,2009,2,February,13,44,Zero Rainfall,Deficit
+2009-02-13,3,Punjab,0.33,0.565891,1.8,-81.67,2009,2,February,13,44,Positive Rainfall,Deficit
+2009-02-13,8,Rajasthan,0.22,2.510715,0.22,0.0,2009,2,February,13,44,Positive Rainfall,Near Normal
+2009-02-13,11,Sikkim,0.0,0.0,2.1,-100.0,2009,2,February,13,44,Zero Rainfall,Deficit
+2009-02-13,33,Tamil Nadu,0.04,0.206742,0.86,-95.35,2009,2,February,13,44,Positive Rainfall,Deficit
+2009-02-13,36,Telangana,0.0,0.0,0.21,-100.0,2009,2,February,13,44,Zero Rainfall,Deficit
+2009-02-13,16,Tripura,0.0,0.0,0.82,-100.0,2009,2,February,13,44,Zero Rainfall,Deficit
+2009-02-13,9,Uttar Pradesh,0.0,0.0,0.53,-100.0,2009,2,February,13,44,Zero Rainfall,Deficit
+2009-02-13,5,Uttarakhand,0.0,0.0,2.83,-100.0,2009,2,February,13,44,Zero Rainfall,Deficit
+2009-02-13,19,West Bengal,0.02,0.055196,0.38,-94.74,2009,2,February,13,44,Positive Rainfall,Deficit
+2009-02-14,28,Andhra Pradesh,0.0,0.0,0.62,-100.0,2009,2,February,14,45,Zero Rainfall,Deficit
+2009-02-14,12,Arunachal Pradesh,0.0,0.0,1.37,-100.0,2009,2,February,14,45,Zero Rainfall,Deficit
+2009-02-14,18,Assam,3.05,8.146407,0.7,335.71,2009,2,February,14,45,Positive Rainfall,Excess
+2009-02-14,10,Bihar,0.0,0.0,0.61,-100.0,2009,2,February,14,45,Zero Rainfall,Deficit
+2009-02-14,4,Chandigarh,0.3,0.001222,2.2,-86.36,2009,2,February,14,45,Positive Rainfall,Deficit
+2009-02-14,22,Chhattisgarh,0.0,0.0,0.56,-100.0,2009,2,February,14,45,Zero Rainfall,Deficit
+2009-02-14,7,Delhi,0.0,0.0,0.4,-100.0,2009,2,February,14,45,Zero Rainfall,Deficit
+2009-02-14,24,Gujarat,0.0,0.0,0.03,-100.0,2009,2,February,14,45,Zero Rainfall,Deficit
+2009-02-14,6,Haryana,0.18,0.269589,0.3,-40.0,2009,2,February,14,45,Positive Rainfall,Deficit
+2009-02-14,2,Himachal Pradesh,2.96,5.709535,3.28,-9.76,2009,2,February,14,45,Positive Rainfall,Near Normal
+2009-02-14,1,Jammu And Kashmir,0.0,0.0,3.35,-100.0,2009,2,February,14,45,Zero Rainfall,Deficit
+2009-02-14,20,Jharkhand,0.0,0.0,0.7,-100.0,2009,2,February,14,45,Zero Rainfall,Deficit
+2009-02-14,29,Karnataka,0.0,0.0,0.07,-100.0,2009,2,February,14,45,Zero Rainfall,Deficit
+2009-02-14,32,Kerala,0.0,0.0,0.32,-100.0,2009,2,February,14,45,Zero Rainfall,Deficit
+2009-02-14,23,Madhya Pradesh,0.0,0.0,0.55,-100.0,2009,2,February,14,45,Zero Rainfall,Deficit
+2009-02-14,27,Maharashtra,0.0,0.0,0.13,-100.0,2009,2,February,14,45,Zero Rainfall,Deficit
+2009-02-14,14,Manipur,0.46,0.34777,0.56,-17.86,2009,2,February,14,45,Positive Rainfall,Near Normal
+2009-02-14,17,Meghalaya,0.02,0.013165,0.42,-95.24,2009,2,February,14,45,Positive Rainfall,Deficit
+2009-02-14,15,Mizoram,0.0,0.0,0.7,-100.0,2009,2,February,14,45,Zero Rainfall,Deficit
+2009-02-14,13,Nagaland,1.37,0.770549,1.14,20.18,2009,2,February,14,45,Positive Rainfall,Excess
+2009-02-14,21,Odisha,0.0,0.0,0.91,-100.0,2009,2,February,14,45,Zero Rainfall,Deficit
+2009-02-14,34,Puducherry,0.0,0.0,1.1,-100.0,2009,2,February,14,45,Zero Rainfall,Deficit
+2009-02-14,3,Punjab,4.03,7.002565,0.49,722.45,2009,2,February,14,45,Positive Rainfall,Excess
+2009-02-14,8,Rajasthan,0.86,10.037401,0.09,855.56,2009,2,February,14,45,Positive Rainfall,Excess
+2009-02-14,11,Sikkim,0.0,0.0,3.3,-100.0,2009,2,February,14,45,Zero Rainfall,Deficit
+2009-02-14,33,Tamil Nadu,0.0,0.0,0.62,-100.0,2009,2,February,14,45,Zero Rainfall,Deficit
+2009-02-14,36,Telangana,0.0,0.0,0.26,-100.0,2009,2,February,14,45,Zero Rainfall,Deficit
+2009-02-14,16,Tripura,0.0,0.0,0.89,-100.0,2009,2,February,14,45,Zero Rainfall,Deficit
+2009-02-14,9,Uttar Pradesh,0.0,5e-06,0.55,-100.0,2009,2,February,14,45,Zero Rainfall,Deficit
+2009-02-14,5,Uttarakhand,0.0,0.0,2.55,-100.0,2009,2,February,14,45,Zero Rainfall,Deficit
+2009-02-14,19,West Bengal,0.0,0.0,0.62,-100.0,2009,2,February,14,45,Zero Rainfall,Deficit
+2009-02-15,28,Andhra Pradesh,0.0,0.0,0.3,-100.0,2009,2,February,15,46,Zero Rainfall,Deficit
+2009-02-15,12,Arunachal Pradesh,0.0,0.0,1.44,-100.0,2009,2,February,15,46,Zero Rainfall,Deficit
+2009-02-15,18,Assam,0.0,0.0,1.1,-100.0,2009,2,February,15,46,Zero Rainfall,Deficit
+2009-02-15,10,Bihar,0.0,0.0,0.44,-100.0,2009,2,February,15,46,Zero Rainfall,Deficit
+2009-02-15,4,Chandigarh,0.0,0.0,0.3,-100.0,2009,2,February,15,46,Zero Rainfall,Deficit
+2009-02-15,22,Chhattisgarh,0.0,0.0,0.64,-100.0,2009,2,February,15,46,Zero Rainfall,Deficit
+2009-02-15,7,Delhi,0.0,0.0,0.6,-100.0,2009,2,February,15,46,Zero Rainfall,Deficit
+2009-02-15,24,Gujarat,0.0,0.0,0.08,-100.0,2009,2,February,15,46,Zero Rainfall,Deficit
+2009-02-15,6,Haryana,0.0,0.0,0.17,-100.0,2009,2,February,15,46,Zero Rainfall,Deficit
+2009-02-15,2,Himachal Pradesh,0.56,1.084296,2.68,-79.1,2009,2,February,15,46,Positive Rainfall,Deficit
+2009-02-15,1,Jammu And Kashmir,0.0,0.0,3.58,-100.0,2009,2,February,15,46,Zero Rainfall,Deficit
+2009-02-15,20,Jharkhand,0.0,0.0,0.77,-100.0,2009,2,February,15,46,Zero Rainfall,Deficit
+2009-02-15,29,Karnataka,0.0,0.0,0.06,-100.0,2009,2,February,15,46,Zero Rainfall,Deficit
+2009-02-15,32,Kerala,0.0,0.0,0.55,-100.0,2009,2,February,15,46,Zero Rainfall,Deficit
+2009-02-15,23,Madhya Pradesh,0.0,0.0,0.46,-100.0,2009,2,February,15,46,Zero Rainfall,Deficit
+2009-02-15,27,Maharashtra,0.0,0.0,0.22,-100.0,2009,2,February,15,46,Zero Rainfall,Deficit
+2009-02-15,14,Manipur,0.0,0.0,0.6,-100.0,2009,2,February,15,46,Zero Rainfall,Deficit
+2009-02-15,17,Meghalaya,0.0,0.0,1.65,-100.0,2009,2,February,15,46,Zero Rainfall,Deficit
+2009-02-15,15,Mizoram,0.0,0.0,3.0,-100.0,2009,2,February,15,46,Zero Rainfall,Deficit
+2009-02-15,13,Nagaland,0.0,0.0,0.68,-100.0,2009,2,February,15,46,Zero Rainfall,Deficit
+2009-02-15,21,Odisha,0.0,0.0,1.42,-100.0,2009,2,February,15,46,Zero Rainfall,Deficit
+2009-02-15,34,Puducherry,0.0,0.0,0.6,-100.0,2009,2,February,15,46,Zero Rainfall,Deficit
+2009-02-15,3,Punjab,0.0,0.002779,0.46,-100.0,2009,2,February,15,46,Zero Rainfall,Deficit
+2009-02-15,8,Rajasthan,0.0,0.0,0.25,-100.0,2009,2,February,15,46,Zero Rainfall,Deficit
+2009-02-15,11,Sikkim,0.0,0.0,3.4,-100.0,2009,2,February,15,46,Zero Rainfall,Deficit
+2009-02-15,33,Tamil Nadu,0.0,0.0,0.41,-100.0,2009,2,February,15,46,Zero Rainfall,Deficit
+2009-02-15,36,Telangana,0.0,0.0,0.14,-100.0,2009,2,February,15,46,Zero Rainfall,Deficit
+2009-02-15,16,Tripura,0.0,0.0,0.56,-100.0,2009,2,February,15,46,Zero Rainfall,Deficit
+2009-02-15,9,Uttar Pradesh,0.0,0.0,0.34,-100.0,2009,2,February,15,46,Zero Rainfall,Deficit
+2009-02-15,5,Uttarakhand,0.0,0.0,1.59,-100.0,2009,2,February,15,46,Zero Rainfall,Deficit
+2009-02-15,19,West Bengal,0.0,0.0,0.59,-100.0,2009,2,February,15,46,Zero Rainfall,Deficit
+2009-02-16,28,Andhra Pradesh,0.0,0.0,0.4,-100.0,2009,2,February,16,47,Zero Rainfall,Deficit
+2009-02-16,12,Arunachal Pradesh,0.0,0.0,3.07,-100.0,2009,2,February,16,47,Zero Rainfall,Deficit
+2009-02-16,18,Assam,0.0,0.0,1.17,-100.0,2009,2,February,16,47,Zero Rainfall,Deficit
+2009-02-16,10,Bihar,0.0,0.0,0.24,-100.0,2009,2,February,16,47,Zero Rainfall,Deficit
+2009-02-16,4,Chandigarh,0.0,0.0,1.0,-100.0,2009,2,February,16,47,Zero Rainfall,Deficit
+2009-02-16,22,Chhattisgarh,0.0,0.0,0.4,-100.0,2009,2,February,16,47,Zero Rainfall,Deficit
+2009-02-16,7,Delhi,0.0,0.0,0.5,-100.0,2009,2,February,16,47,Zero Rainfall,Deficit
+2009-02-16,6,Haryana,0.0,0.0,0.53,-100.0,2009,2,February,16,47,Zero Rainfall,Deficit
+2009-02-16,2,Himachal Pradesh,0.0,0.0,3.21,-100.0,2009,2,February,16,47,Zero Rainfall,Deficit
+2009-02-16,1,Jammu And Kashmir,0.0,0.0,2.69,-100.0,2009,2,February,16,47,Zero Rainfall,Deficit
+2009-02-16,20,Jharkhand,0.0,0.0,0.51,-100.0,2009,2,February,16,47,Zero Rainfall,Deficit
+2009-02-16,29,Karnataka,0.0,0.0,0.06,-100.0,2009,2,February,16,47,Zero Rainfall,Deficit
+2009-02-16,32,Kerala,0.09,0.121351,0.43,-79.07,2009,2,February,16,47,Positive Rainfall,Deficit
+2009-02-16,23,Madhya Pradesh,0.0,0.0,0.49,-100.0,2009,2,February,16,47,Zero Rainfall,Deficit
+2009-02-16,27,Maharashtra,0.0,0.0,0.14,-100.0,2009,2,February,16,47,Zero Rainfall,Deficit
+2009-02-16,14,Manipur,0.0,0.0,0.47,-100.0,2009,2,February,16,47,Zero Rainfall,Deficit
+2009-02-16,17,Meghalaya,0.0,0.0,1.21,-100.0,2009,2,February,16,47,Zero Rainfall,Deficit
+2009-02-16,15,Mizoram,0.0,0.0,2.0,-100.0,2009,2,February,16,47,Zero Rainfall,Deficit
+2009-02-16,13,Nagaland,0.0,0.0,0.8,-100.0,2009,2,February,16,47,Zero Rainfall,Deficit
+2009-02-16,21,Odisha,0.0,0.0,0.93,-100.0,2009,2,February,16,47,Zero Rainfall,Deficit
+2009-02-16,34,Puducherry,0.0,0.0,8.0,-100.0,2009,2,February,16,47,Zero Rainfall,Deficit
+2009-02-16,3,Punjab,0.0,0.0,0.48,-100.0,2009,2,February,16,47,Zero Rainfall,Deficit
+2009-02-16,8,Rajasthan,0.0,0.0,0.4,-100.0,2009,2,February,16,47,Zero Rainfall,Deficit
+2009-02-16,11,Sikkim,0.0,0.0,3.0,-100.0,2009,2,February,16,47,Zero Rainfall,Deficit
+2009-02-16,33,Tamil Nadu,0.0,0.0,0.36,-100.0,2009,2,February,16,47,Zero Rainfall,Deficit
+2009-02-16,36,Telangana,0.0,0.0,0.29,-100.0,2009,2,February,16,47,Zero Rainfall,Deficit
+2009-02-16,16,Tripura,0.0,0.0,0.94,-100.0,2009,2,February,16,47,Zero Rainfall,Deficit
+2009-02-16,9,Uttar Pradesh,0.0,0.0,0.36,-100.0,2009,2,February,16,47,Zero Rainfall,Deficit
+2009-02-16,5,Uttarakhand,0.0,0.0,2.11,-100.0,2009,2,February,16,47,Zero Rainfall,Deficit
+2009-02-16,19,West Bengal,0.0,0.0,0.47,-100.0,2009,2,February,16,47,Zero Rainfall,Deficit
+2009-02-17,28,Andhra Pradesh,0.0,0.0,0.34,-100.0,2009,2,February,17,48,Zero Rainfall,Deficit
+2009-02-17,12,Arunachal Pradesh,0.0,0.0,3.47,-100.0,2009,2,February,17,48,Zero Rainfall,Deficit
+2009-02-17,18,Assam,0.0,0.0,1.33,-100.0,2009,2,February,17,48,Zero Rainfall,Deficit
+2009-02-17,10,Bihar,0.0,0.0,0.52,-100.0,2009,2,February,17,48,Zero Rainfall,Deficit
+2009-02-17,4,Chandigarh,0.0,0.0,1.8,-100.0,2009,2,February,17,48,Zero Rainfall,Deficit
+2009-02-17,22,Chhattisgarh,0.0,0.0,0.36,-100.0,2009,2,February,17,48,Zero Rainfall,Deficit
+2009-02-17,7,Delhi,0.0,0.0,0.9,-100.0,2009,2,February,17,48,Zero Rainfall,Deficit
+2009-02-17,6,Haryana,0.0,0.0,0.78,-100.0,2009,2,February,17,48,Zero Rainfall,Deficit
+2009-02-17,2,Himachal Pradesh,0.0,0.0,2.96,-100.0,2009,2,February,17,48,Zero Rainfall,Deficit
+2009-02-17,1,Jammu And Kashmir,0.0,0.0,3.73,-100.0,2009,2,February,17,48,Zero Rainfall,Deficit
+2009-02-17,20,Jharkhand,0.0,0.0,0.27,-100.0,2009,2,February,17,48,Zero Rainfall,Deficit
+2009-02-17,29,Karnataka,0.0,0.0,0.07,-100.0,2009,2,February,17,48,Zero Rainfall,Deficit
+2009-02-17,32,Kerala,0.0,0.0,0.56,-100.0,2009,2,February,17,48,Zero Rainfall,Deficit
+2009-02-17,23,Madhya Pradesh,0.0,0.0,0.46,-100.0,2009,2,February,17,48,Zero Rainfall,Deficit
+2009-02-17,27,Maharashtra,0.0,0.0,0.14,-100.0,2009,2,February,17,48,Zero Rainfall,Deficit
+2009-02-17,14,Manipur,0.0,0.0,0.73,-100.0,2009,2,February,17,48,Zero Rainfall,Deficit
+2009-02-17,17,Meghalaya,0.0,0.0,0.2,-100.0,2009,2,February,17,48,Zero Rainfall,Deficit
+2009-02-17,15,Mizoram,0.0,0.0,2.7,-100.0,2009,2,February,17,48,Zero Rainfall,Deficit
+2009-02-17,13,Nagaland,0.0,0.0,0.53,-100.0,2009,2,February,17,48,Zero Rainfall,Deficit
+2009-02-17,21,Odisha,0.0,0.0,0.88,-100.0,2009,2,February,17,48,Zero Rainfall,Deficit
+2009-02-17,34,Puducherry,0.0,0.0,2.8,-100.0,2009,2,February,17,48,Zero Rainfall,Deficit
+2009-02-17,3,Punjab,0.0,0.0,0.74,-100.0,2009,2,February,17,48,Zero Rainfall,Deficit
+2009-02-17,8,Rajasthan,0.0,0.0,0.25,-100.0,2009,2,February,17,48,Zero Rainfall,Deficit
+2009-02-17,11,Sikkim,0.0,0.0,3.2,-100.0,2009,2,February,17,48,Zero Rainfall,Deficit
+2009-02-17,33,Tamil Nadu,0.0,0.0,0.51,-100.0,2009,2,February,17,48,Zero Rainfall,Deficit
+2009-02-17,36,Telangana,0.0,0.0,0.13,-100.0,2009,2,February,17,48,Zero Rainfall,Deficit
+2009-02-17,16,Tripura,0.0,0.0,1.68,-100.0,2009,2,February,17,48,Zero Rainfall,Deficit
+2009-02-17,9,Uttar Pradesh,0.0,0.0,0.28,-100.0,2009,2,February,17,48,Zero Rainfall,Deficit
+2009-02-17,5,Uttarakhand,0.0,0.0,1.84,-100.0,2009,2,February,17,48,Zero Rainfall,Deficit
+2009-02-17,19,West Bengal,0.0,0.0,0.43,-100.0,2009,2,February,17,48,Zero Rainfall,Deficit
+2009-02-18,28,Andhra Pradesh,0.0,0.0,0.31,-100.0,2009,2,February,18,49,Zero Rainfall,Deficit
+2009-02-18,12,Arunachal Pradesh,0.0,0.0,3.96,-100.0,2009,2,February,18,49,Zero Rainfall,Deficit
+2009-02-18,18,Assam,0.0,0.0,0.65,-100.0,2009,2,February,18,49,Zero Rainfall,Deficit
+2009-02-18,10,Bihar,0.0,0.0,0.35,-100.0,2009,2,February,18,49,Zero Rainfall,Deficit
+2009-02-18,4,Chandigarh,0.0,0.0,1.8,-100.0,2009,2,February,18,49,Zero Rainfall,Deficit
+2009-02-18,22,Chhattisgarh,0.0,0.0,0.53,-100.0,2009,2,February,18,49,Zero Rainfall,Deficit
+2009-02-18,7,Delhi,0.0,0.0,1.5,-100.0,2009,2,February,18,49,Zero Rainfall,Deficit
+2009-02-18,24,Gujarat,0.0,0.0,0.03,-100.0,2009,2,February,18,49,Zero Rainfall,Deficit
+2009-02-18,6,Haryana,0.0,0.0,0.81,-100.0,2009,2,February,18,49,Zero Rainfall,Deficit
+2009-02-18,2,Himachal Pradesh,0.0,0.0,3.98,-100.0,2009,2,February,18,49,Zero Rainfall,Deficit
+2009-02-18,1,Jammu And Kashmir,0.0,0.0,4.71,-100.0,2009,2,February,18,49,Zero Rainfall,Deficit
+2009-02-18,20,Jharkhand,0.0,0.0,0.31,-100.0,2009,2,February,18,49,Zero Rainfall,Deficit
+2009-02-18,29,Karnataka,0.0,0.0,0.07,-100.0,2009,2,February,18,49,Zero Rainfall,Deficit
+2009-02-18,32,Kerala,0.0,0.0,0.35,-100.0,2009,2,February,18,49,Zero Rainfall,Deficit
+2009-02-18,23,Madhya Pradesh,0.0,0.0,0.58,-100.0,2009,2,February,18,49,Zero Rainfall,Deficit
+2009-02-18,27,Maharashtra,0.0,0.0,0.2,-100.0,2009,2,February,18,49,Zero Rainfall,Deficit
+2009-02-18,14,Manipur,0.0,0.0,0.29,-100.0,2009,2,February,18,49,Zero Rainfall,Deficit
+2009-02-18,17,Meghalaya,0.0,0.0,0.1,-100.0,2009,2,February,18,49,Zero Rainfall,Deficit
+2009-02-18,15,Mizoram,0.0,0.0,1.5,-100.0,2009,2,February,18,49,Zero Rainfall,Deficit
+2009-02-18,13,Nagaland,0.0,0.0,0.37,-100.0,2009,2,February,18,49,Zero Rainfall,Deficit
+2009-02-18,21,Odisha,0.0,0.0,0.68,-100.0,2009,2,February,18,49,Zero Rainfall,Deficit
+2009-02-18,34,Puducherry,0.0,0.0,1.4,-100.0,2009,2,February,18,49,Zero Rainfall,Deficit
+2009-02-18,3,Punjab,0.0,0.0,1.24,-100.0,2009,2,February,18,49,Zero Rainfall,Deficit
+2009-02-18,8,Rajasthan,0.0,0.0,0.25,-100.0,2009,2,February,18,49,Zero Rainfall,Deficit
+2009-02-18,11,Sikkim,0.0,0.0,2.7,-100.0,2009,2,February,18,49,Zero Rainfall,Deficit
+2009-02-18,33,Tamil Nadu,0.0,0.0,0.8,-100.0,2009,2,February,18,49,Zero Rainfall,Deficit
+2009-02-18,36,Telangana,0.0,0.0,0.31,-100.0,2009,2,February,18,49,Zero Rainfall,Deficit
+2009-02-18,16,Tripura,0.0,0.0,0.98,-100.0,2009,2,February,18,49,Zero Rainfall,Deficit
+2009-02-18,9,Uttar Pradesh,0.0,0.0,0.45,-100.0,2009,2,February,18,49,Zero Rainfall,Deficit
+2009-02-18,5,Uttarakhand,0.0,0.0,1.7,-100.0,2009,2,February,18,49,Zero Rainfall,Deficit
+2009-02-18,19,West Bengal,0.0,0.0,0.3,-100.0,2009,2,February,18,49,Zero Rainfall,Deficit
+2009-02-19,28,Andhra Pradesh,0.0,0.0,0.36,-100.0,2009,2,February,19,50,Zero Rainfall,Deficit
+2009-02-19,12,Arunachal Pradesh,0.13,0.352612,3.73,-96.51,2009,2,February,19,50,Positive Rainfall,Deficit
+2009-02-19,18,Assam,0.02,0.040403,0.66,-96.97,2009,2,February,19,50,Positive Rainfall,Deficit
+2009-02-19,10,Bihar,0.0,0.0,0.94,-100.0,2009,2,February,19,50,Zero Rainfall,Deficit
+2009-02-19,4,Chandigarh,0.0,0.0,2.5,-100.0,2009,2,February,19,50,Zero Rainfall,Deficit
+2009-02-19,22,Chhattisgarh,0.0,0.0,1.14,-100.0,2009,2,February,19,50,Zero Rainfall,Deficit
+2009-02-19,7,Delhi,0.0,0.0,1.4,-100.0,2009,2,February,19,50,Zero Rainfall,Deficit
+2009-02-19,24,Gujarat,0.0,0.0,0.2,-100.0,2009,2,February,19,50,Zero Rainfall,Deficit
+2009-02-19,6,Haryana,0.0,0.0,1.69,-100.0,2009,2,February,19,50,Zero Rainfall,Deficit
+2009-02-19,2,Himachal Pradesh,0.0,0.0,4.62,-100.0,2009,2,February,19,50,Zero Rainfall,Deficit
+2009-02-19,1,Jammu And Kashmir,0.0,0.0,4.06,-100.0,2009,2,February,19,50,Zero Rainfall,Deficit
+2009-02-19,20,Jharkhand,0.0,0.0,0.98,-100.0,2009,2,February,19,50,Zero Rainfall,Deficit
+2009-02-19,29,Karnataka,0.0,0.0,0.1,-100.0,2009,2,February,19,50,Zero Rainfall,Deficit
+2009-02-19,32,Kerala,0.0,0.0,0.63,-100.0,2009,2,February,19,50,Zero Rainfall,Deficit
+2009-02-19,23,Madhya Pradesh,0.0,0.0,0.92,-100.0,2009,2,February,19,50,Zero Rainfall,Deficit
+2009-02-19,27,Maharashtra,0.0,0.0,0.33,-100.0,2009,2,February,19,50,Zero Rainfall,Deficit
+2009-02-19,14,Manipur,0.0,0.0,0.41,-100.0,2009,2,February,19,50,Zero Rainfall,Deficit
+2009-02-19,17,Meghalaya,0.0,0.0,0.34,-100.0,2009,2,February,19,50,Zero Rainfall,Deficit
+2009-02-19,15,Mizoram,0.0,0.0,0.3,-100.0,2009,2,February,19,50,Zero Rainfall,Deficit
+2009-02-19,13,Nagaland,0.0,0.0,0.9,-100.0,2009,2,February,19,50,Zero Rainfall,Deficit
+2009-02-19,21,Odisha,0.0,0.0,0.78,-100.0,2009,2,February,19,50,Zero Rainfall,Deficit
+2009-02-19,34,Puducherry,0.0,0.0,0.3,-100.0,2009,2,February,19,50,Zero Rainfall,Deficit
+2009-02-19,3,Punjab,0.0,0.0,1.62,-100.0,2009,2,February,19,50,Zero Rainfall,Deficit
+2009-02-19,8,Rajasthan,0.0,0.0,0.59,-100.0,2009,2,February,19,50,Zero Rainfall,Deficit
+2009-02-19,11,Sikkim,0.0,0.0,3.1,-100.0,2009,2,February,19,50,Zero Rainfall,Deficit
+2009-02-19,33,Tamil Nadu,0.0,0.0,1.01,-100.0,2009,2,February,19,50,Zero Rainfall,Deficit
+2009-02-19,36,Telangana,0.0,0.0,0.33,-100.0,2009,2,February,19,50,Zero Rainfall,Deficit
+2009-02-19,16,Tripura,0.0,0.0,0.8,-100.0,2009,2,February,19,50,Zero Rainfall,Deficit
+2009-02-19,9,Uttar Pradesh,0.0,0.0,1.78,-100.0,2009,2,February,19,50,Zero Rainfall,Deficit
+2009-02-19,5,Uttarakhand,0.0,0.0,2.8,-100.0,2009,2,February,19,50,Zero Rainfall,Deficit
+2009-02-19,19,West Bengal,0.0,0.0,1.16,-100.0,2009,2,February,19,50,Zero Rainfall,Deficit
+2009-02-20,28,Andhra Pradesh,0.0,0.0,0.44,-100.0,2009,2,February,20,51,Zero Rainfall,Deficit
+2009-02-20,12,Arunachal Pradesh,0.0,0.0,4.26,-100.0,2009,2,February,20,51,Zero Rainfall,Deficit
+2009-02-20,18,Assam,0.0,0.0,0.76,-100.0,2009,2,February,20,51,Zero Rainfall,Deficit
+2009-02-20,10,Bihar,0.0,0.0,1.09,-100.0,2009,2,February,20,51,Zero Rainfall,Deficit
+2009-02-20,4,Chandigarh,0.3,0.001222,3.6,-91.67,2009,2,February,20,51,Positive Rainfall,Deficit
+2009-02-20,22,Chhattisgarh,0.0,0.0,0.42,-100.0,2009,2,February,20,51,Zero Rainfall,Deficit
+2009-02-20,7,Delhi,0.0,0.0,1.8,-100.0,2009,2,February,20,51,Zero Rainfall,Deficit
+2009-02-20,24,Gujarat,0.0,0.0,0.06,-100.0,2009,2,February,20,51,Zero Rainfall,Deficit
+2009-02-20,6,Haryana,0.0,0.000959,1.48,-100.0,2009,2,February,20,51,Zero Rainfall,Deficit
+2009-02-20,2,Himachal Pradesh,2.62,5.045321,4.99,-47.49,2009,2,February,20,51,Positive Rainfall,Deficit
+2009-02-20,1,Jammu And Kashmir,0.0,0.0,7.53,-100.0,2009,2,February,20,51,Zero Rainfall,Deficit
+2009-02-20,20,Jharkhand,0.0,0.0,0.74,-100.0,2009,2,February,20,51,Zero Rainfall,Deficit
+2009-02-20,29,Karnataka,0.0,0.0,0.32,-100.0,2009,2,February,20,51,Zero Rainfall,Deficit
+2009-02-20,32,Kerala,0.0,0.0,1.62,-100.0,2009,2,February,20,51,Zero Rainfall,Deficit
+2009-02-20,23,Madhya Pradesh,0.0,0.0,0.57,-100.0,2009,2,February,20,51,Zero Rainfall,Deficit
+2009-02-20,27,Maharashtra,0.0,0.0,0.24,-100.0,2009,2,February,20,51,Zero Rainfall,Deficit
+2009-02-20,14,Manipur,0.0,0.0,0.75,-100.0,2009,2,February,20,51,Zero Rainfall,Deficit
+2009-02-20,17,Meghalaya,0.0,0.0,0.72,-100.0,2009,2,February,20,51,Zero Rainfall,Deficit
+2009-02-20,15,Mizoram,0.0,0.0,0.2,-100.0,2009,2,February,20,51,Zero Rainfall,Deficit
+2009-02-20,13,Nagaland,0.0,0.0,1.51,-100.0,2009,2,February,20,51,Zero Rainfall,Deficit
+2009-02-20,21,Odisha,0.0,0.0,0.59,-100.0,2009,2,February,20,51,Zero Rainfall,Deficit
+2009-02-20,34,Puducherry,0.0,0.0,0.2,-100.0,2009,2,February,20,51,Zero Rainfall,Deficit
+2009-02-20,3,Punjab,0.21,0.372304,2.4,-91.25,2009,2,February,20,51,Positive Rainfall,Deficit
+2009-02-20,8,Rajasthan,0.0,0.0,0.26,-100.0,2009,2,February,20,51,Zero Rainfall,Deficit
+2009-02-20,11,Sikkim,0.0,0.0,3.5,-100.0,2009,2,February,20,51,Zero Rainfall,Deficit
+2009-02-20,33,Tamil Nadu,0.0,0.0,1.96,-100.0,2009,2,February,20,51,Zero Rainfall,Deficit
+2009-02-20,36,Telangana,0.0,0.0,0.7,-100.0,2009,2,February,20,51,Zero Rainfall,Deficit
+2009-02-20,16,Tripura,0.0,0.0,1.05,-100.0,2009,2,February,20,51,Zero Rainfall,Deficit
+2009-02-20,9,Uttar Pradesh,0.0,0.0,1.52,-100.0,2009,2,February,20,51,Zero Rainfall,Deficit
+2009-02-20,5,Uttarakhand,0.0,0.0,3.25,-100.0,2009,2,February,20,51,Zero Rainfall,Deficit
+2009-02-20,19,West Bengal,0.0,0.0,0.84,-100.0,2009,2,February,20,51,Zero Rainfall,Deficit
+2009-02-21,28,Andhra Pradesh,0.0,0.0,0.39,-100.0,2009,2,February,21,52,Zero Rainfall,Deficit
+2009-02-21,12,Arunachal Pradesh,0.07,0.199866,3.53,-98.02,2009,2,February,21,52,Positive Rainfall,Deficit
+2009-02-21,18,Assam,0.0,0.000197,1.05,-100.0,2009,2,February,21,52,Zero Rainfall,Deficit
+2009-02-21,10,Bihar,0.0,0.0,0.66,-100.0,2009,2,February,21,52,Zero Rainfall,Deficit
+2009-02-21,4,Chandigarh,0.0,0.0,1.3,-100.0,2009,2,February,21,52,Zero Rainfall,Deficit
+2009-02-21,22,Chhattisgarh,0.0,0.0,0.62,-100.0,2009,2,February,21,52,Zero Rainfall,Deficit
+2009-02-21,7,Delhi,0.0,0.0,1.7,-100.0,2009,2,February,21,52,Zero Rainfall,Deficit
+2009-02-21,6,Haryana,0.0,0.0,0.93,-100.0,2009,2,February,21,52,Zero Rainfall,Deficit
+2009-02-21,2,Himachal Pradesh,0.0,0.004494,3.82,-100.0,2009,2,February,21,52,Zero Rainfall,Deficit
+2009-02-21,1,Jammu And Kashmir,0.0,0.0,4.63,-100.0,2009,2,February,21,52,Zero Rainfall,Deficit
+2009-02-21,20,Jharkhand,0.0,0.0,0.73,-100.0,2009,2,February,21,52,Zero Rainfall,Deficit
+2009-02-21,29,Karnataka,0.0,0.0,0.25,-100.0,2009,2,February,21,52,Zero Rainfall,Deficit
+2009-02-21,32,Kerala,0.0,0.0,1.39,-100.0,2009,2,February,21,52,Zero Rainfall,Deficit
+2009-02-21,23,Madhya Pradesh,0.0,0.0,0.43,-100.0,2009,2,February,21,52,Zero Rainfall,Deficit
+2009-02-21,27,Maharashtra,0.0,0.0,0.23,-100.0,2009,2,February,21,52,Zero Rainfall,Deficit
+2009-02-21,14,Manipur,0.0,0.0,0.49,-100.0,2009,2,February,21,52,Zero Rainfall,Deficit
+2009-02-21,17,Meghalaya,0.0,0.0,0.75,-100.0,2009,2,February,21,52,Zero Rainfall,Deficit
+2009-02-21,15,Mizoram,0.0,0.0,0.8,-100.0,2009,2,February,21,52,Zero Rainfall,Deficit
+2009-02-21,13,Nagaland,0.0,0.0,1.2,-100.0,2009,2,February,21,52,Zero Rainfall,Deficit
+2009-02-21,21,Odisha,0.0,0.0,0.45,-100.0,2009,2,February,21,52,Zero Rainfall,Deficit
+2009-02-21,34,Puducherry,0.0,0.0,3.6,-100.0,2009,2,February,21,52,Zero Rainfall,Deficit
+2009-02-21,3,Punjab,0.0,7e-06,1.04,-100.0,2009,2,February,21,52,Zero Rainfall,Deficit
+2009-02-21,8,Rajasthan,0.0,0.0,0.08,-100.0,2009,2,February,21,52,Zero Rainfall,Deficit
+2009-02-21,11,Sikkim,0.0,0.0,3.7,-100.0,2009,2,February,21,52,Zero Rainfall,Deficit
+2009-02-21,33,Tamil Nadu,0.0,0.0,1.12,-100.0,2009,2,February,21,52,Zero Rainfall,Deficit
+2009-02-21,36,Telangana,0.0,0.0,0.43,-100.0,2009,2,February,21,52,Zero Rainfall,Deficit
+2009-02-21,16,Tripura,0.0,0.0,0.83,-100.0,2009,2,February,21,52,Zero Rainfall,Deficit
+2009-02-21,9,Uttar Pradesh,0.0,0.0,1.11,-100.0,2009,2,February,21,52,Zero Rainfall,Deficit
+2009-02-21,5,Uttarakhand,0.0,0.0,3.21,-100.0,2009,2,February,21,52,Zero Rainfall,Deficit
+2009-02-21,19,West Bengal,0.0,0.0,0.39,-100.0,2009,2,February,21,52,Zero Rainfall,Deficit
+2009-02-22,28,Andhra Pradesh,0.0,0.0,0.3,-100.0,2009,2,February,22,53,Zero Rainfall,Deficit
+2009-02-22,12,Arunachal Pradesh,5.83,16.34966,4.83,20.7,2009,2,February,22,53,Positive Rainfall,Excess
+2009-02-22,18,Assam,0.76,2.034262,1.41,-46.1,2009,2,February,22,53,Positive Rainfall,Deficit
+2009-02-22,10,Bihar,0.0,0.0,0.61,-100.0,2009,2,February,22,53,Zero Rainfall,Deficit
+2009-02-22,4,Chandigarh,0.0,0.0,0.3,-100.0,2009,2,February,22,53,Zero Rainfall,Deficit
+2009-02-22,22,Chhattisgarh,0.0,0.0,0.87,-100.0,2009,2,February,22,53,Zero Rainfall,Deficit
+2009-02-22,7,Delhi,0.0,0.0,0.1,-100.0,2009,2,February,22,53,Zero Rainfall,Deficit
+2009-02-22,24,Gujarat,0.0,0.0,0.01,-100.0,2009,2,February,22,53,Zero Rainfall,Deficit
+2009-02-22,6,Haryana,0.0,0.0,0.47,-100.0,2009,2,February,22,53,Zero Rainfall,Deficit
+2009-02-22,2,Himachal Pradesh,0.0,0.0,2.01,-100.0,2009,2,February,22,53,Zero Rainfall,Deficit
+2009-02-22,1,Jammu And Kashmir,0.0,0.0,3.03,-100.0,2009,2,February,22,53,Zero Rainfall,Deficit
+2009-02-22,20,Jharkhand,0.0,0.0,1.03,-100.0,2009,2,February,22,53,Zero Rainfall,Deficit
+2009-02-22,29,Karnataka,0.0,0.0,0.27,-100.0,2009,2,February,22,53,Zero Rainfall,Deficit
+2009-02-22,32,Kerala,0.0,0.0,1.46,-100.0,2009,2,February,22,53,Zero Rainfall,Deficit
+2009-02-22,23,Madhya Pradesh,0.0,0.0,0.39,-100.0,2009,2,February,22,53,Zero Rainfall,Deficit
+2009-02-22,27,Maharashtra,0.0,0.0,0.31,-100.0,2009,2,February,22,53,Zero Rainfall,Deficit
+2009-02-22,14,Manipur,0.0,0.0,1.45,-100.0,2009,2,February,22,53,Zero Rainfall,Deficit
+2009-02-22,17,Meghalaya,0.0,0.0,0.29,-100.0,2009,2,February,22,53,Zero Rainfall,Deficit
+2009-02-22,15,Mizoram,0.0,0.0,0.2,-100.0,2009,2,February,22,53,Zero Rainfall,Deficit
+2009-02-22,13,Nagaland,0.01,0.002977,0.21,-95.24,2009,2,February,22,53,Positive Rainfall,Deficit
+2009-02-22,21,Odisha,0.0,0.0,0.38,-100.0,2009,2,February,22,53,Zero Rainfall,Deficit
+2009-02-22,3,Punjab,0.0,0.0,0.56,-100.0,2009,2,February,22,53,Zero Rainfall,Deficit
+2009-02-22,8,Rajasthan,0.0,0.0,0.08,-100.0,2009,2,February,22,53,Zero Rainfall,Deficit
+2009-02-22,11,Sikkim,0.0,0.0,3.1,-100.0,2009,2,February,22,53,Zero Rainfall,Deficit
+2009-02-22,33,Tamil Nadu,0.0,0.0,1.06,-100.0,2009,2,February,22,53,Zero Rainfall,Deficit
+2009-02-22,36,Telangana,0.0,0.0,0.3,-100.0,2009,2,February,22,53,Zero Rainfall,Deficit
+2009-02-22,16,Tripura,0.0,0.0,0.66,-100.0,2009,2,February,22,53,Zero Rainfall,Deficit
+2009-02-22,9,Uttar Pradesh,0.0,0.0,0.55,-100.0,2009,2,February,22,53,Zero Rainfall,Deficit
+2009-02-22,5,Uttarakhand,0.0,0.0,1.56,-100.0,2009,2,February,22,53,Zero Rainfall,Deficit
+2009-02-22,19,West Bengal,0.0,0.0,0.31,-100.0,2009,2,February,22,53,Zero Rainfall,Deficit
+2009-02-23,28,Andhra Pradesh,0.0,0.0,0.33,-100.0,2009,2,February,23,54,Zero Rainfall,Deficit
+2009-02-23,12,Arunachal Pradesh,0.42,1.176966,4.17,-89.93,2009,2,February,23,54,Positive Rainfall,Deficit
+2009-02-23,18,Assam,0.01,0.037208,1.33,-99.25,2009,2,February,23,54,Positive Rainfall,Deficit
+2009-02-23,10,Bihar,0.0,0.0,0.35,-100.0,2009,2,February,23,54,Zero Rainfall,Deficit
+2009-02-23,4,Chandigarh,0.0,0.0,0.2,-100.0,2009,2,February,23,54,Zero Rainfall,Deficit
+2009-02-23,22,Chhattisgarh,0.0,0.0,0.7,-100.0,2009,2,February,23,54,Zero Rainfall,Deficit
+2009-02-23,24,Gujarat,0.0,0.0,0.01,-100.0,2009,2,February,23,54,Zero Rainfall,Deficit
+2009-02-23,6,Haryana,0.0,0.0,0.05,-100.0,2009,2,February,23,54,Zero Rainfall,Deficit
+2009-02-23,2,Himachal Pradesh,2.08,4.005762,1.5,38.67,2009,2,February,23,54,Positive Rainfall,Excess
+2009-02-23,1,Jammu And Kashmir,0.0,0.0,1.81,-100.0,2009,2,February,23,54,Zero Rainfall,Deficit
+2009-02-23,20,Jharkhand,0.0,0.0,0.71,-100.0,2009,2,February,23,54,Zero Rainfall,Deficit
+2009-02-23,29,Karnataka,0.0,0.0,0.21,-100.0,2009,2,February,23,54,Zero Rainfall,Deficit
+2009-02-23,32,Kerala,0.0,0.0,1.11,-100.0,2009,2,February,23,54,Zero Rainfall,Deficit
+2009-02-23,23,Madhya Pradesh,0.0,0.0,0.34,-100.0,2009,2,February,23,54,Zero Rainfall,Deficit
+2009-02-23,27,Maharashtra,0.0,0.0,0.17,-100.0,2009,2,February,23,54,Zero Rainfall,Deficit
+2009-02-23,14,Manipur,0.0,0.0,1.01,-100.0,2009,2,February,23,54,Zero Rainfall,Deficit
+2009-02-23,17,Meghalaya,0.0,0.0,0.98,-100.0,2009,2,February,23,54,Zero Rainfall,Deficit
+2009-02-23,15,Mizoram,0.0,0.0,0.5,-100.0,2009,2,February,23,54,Zero Rainfall,Deficit
+2009-02-23,13,Nagaland,0.0,0.0,0.99,-100.0,2009,2,February,23,54,Zero Rainfall,Deficit
+2009-02-23,21,Odisha,0.0,0.0,1.01,-100.0,2009,2,February,23,54,Zero Rainfall,Deficit
+2009-02-23,3,Punjab,0.03,0.050683,0.38,-92.11,2009,2,February,23,54,Positive Rainfall,Deficit
+2009-02-23,8,Rajasthan,0.0,0.0,0.12,-100.0,2009,2,February,23,54,Zero Rainfall,Deficit
+2009-02-23,11,Sikkim,3.55,0.864193,3.5,1.43,2009,2,February,23,54,Positive Rainfall,Near Normal
+2009-02-23,33,Tamil Nadu,0.0,0.0,0.54,-100.0,2009,2,February,23,54,Zero Rainfall,Deficit
+2009-02-23,36,Telangana,0.0,0.0,0.29,-100.0,2009,2,February,23,54,Zero Rainfall,Deficit
+2009-02-23,16,Tripura,0.0,0.0,0.92,-100.0,2009,2,February,23,54,Zero Rainfall,Deficit
+2009-02-23,9,Uttar Pradesh,0.0,0.004043,0.11,-100.0,2009,2,February,23,54,Zero Rainfall,Deficit
+2009-02-23,5,Uttarakhand,0.01,0.009701,0.91,-98.9,2009,2,February,23,54,Positive Rainfall,Deficit
+2009-02-23,19,West Bengal,0.0,0.0,0.39,-100.0,2009,2,February,23,54,Zero Rainfall,Deficit
+2009-02-24,28,Andhra Pradesh,0.0,0.0,0.35,-100.0,2009,2,February,24,55,Zero Rainfall,Deficit
+2009-02-24,12,Arunachal Pradesh,3.98,11.141072,3.8,4.74,2009,2,February,24,55,Positive Rainfall,Near Normal
+2009-02-24,18,Assam,0.31,0.828334,1.39,-77.7,2009,2,February,24,55,Positive Rainfall,Deficit
+2009-02-24,10,Bihar,0.0,0.0,0.47,-100.0,2009,2,February,24,55,Zero Rainfall,Deficit
+2009-02-24,4,Chandigarh,0.0,0.0,0.5,-100.0,2009,2,February,24,55,Zero Rainfall,Deficit
+2009-02-24,22,Chhattisgarh,0.0,0.0,0.43,-100.0,2009,2,February,24,55,Zero Rainfall,Deficit
+2009-02-24,7,Delhi,0.0,0.0,0.5,-100.0,2009,2,February,24,55,Zero Rainfall,Deficit
+2009-02-24,24,Gujarat,0.0,0.0,0.03,-100.0,2009,2,February,24,55,Zero Rainfall,Deficit
+2009-02-24,6,Haryana,0.0,0.0,0.47,-100.0,2009,2,February,24,55,Zero Rainfall,Deficit
+2009-02-24,2,Himachal Pradesh,5.97,11.519796,2.41,147.72,2009,2,February,24,55,Positive Rainfall,Excess
+2009-02-24,1,Jammu And Kashmir,0.0,0.0,3.91,-100.0,2009,2,February,24,55,Zero Rainfall,Deficit
+2009-02-24,20,Jharkhand,0.0,0.0,0.65,-100.0,2009,2,February,24,55,Zero Rainfall,Deficit
+2009-02-24,29,Karnataka,0.0,0.0,0.19,-100.0,2009,2,February,24,55,Zero Rainfall,Deficit
+2009-02-24,32,Kerala,0.0,0.0,1.31,-100.0,2009,2,February,24,55,Zero Rainfall,Deficit
+2009-02-24,23,Madhya Pradesh,0.0,0.0,0.3,-100.0,2009,2,February,24,55,Zero Rainfall,Deficit
+2009-02-24,27,Maharashtra,0.0,0.0,0.2,-100.0,2009,2,February,24,55,Zero Rainfall,Deficit
+2009-02-24,14,Manipur,0.0,0.0,0.59,-100.0,2009,2,February,24,55,Zero Rainfall,Deficit
+2009-02-24,17,Meghalaya,0.0,0.0,0.06,-100.0,2009,2,February,24,55,Zero Rainfall,Deficit
+2009-02-24,15,Mizoram,0.0,0.0,0.8,-100.0,2009,2,February,24,55,Zero Rainfall,Deficit
+2009-02-24,13,Nagaland,0.31,0.175755,0.96,-67.71,2009,2,February,24,55,Positive Rainfall,Deficit
+2009-02-24,21,Odisha,0.0,0.0,0.82,-100.0,2009,2,February,24,55,Zero Rainfall,Deficit
+2009-02-24,3,Punjab,0.01,0.016029,0.9,-98.89,2009,2,February,24,55,Positive Rainfall,Deficit
+2009-02-24,8,Rajasthan,0.0,0.0,0.16,-100.0,2009,2,February,24,55,Zero Rainfall,Deficit
+2009-02-24,11,Sikkim,3.49,0.848481,2.0,74.5,2009,2,February,24,55,Positive Rainfall,Excess
+2009-02-24,33,Tamil Nadu,0.0,0.0,0.6,-100.0,2009,2,February,24,55,Zero Rainfall,Deficit
+2009-02-24,36,Telangana,0.0,0.0,0.14,-100.0,2009,2,February,24,55,Zero Rainfall,Deficit
+2009-02-24,16,Tripura,0.0,0.0,1.55,-100.0,2009,2,February,24,55,Zero Rainfall,Deficit
+2009-02-24,9,Uttar Pradesh,0.0,0.0,0.37,-100.0,2009,2,February,24,55,Zero Rainfall,Deficit
+2009-02-24,5,Uttarakhand,0.0,0.0,1.32,-100.0,2009,2,February,24,55,Zero Rainfall,Deficit
+2009-02-24,19,West Bengal,0.27,0.778501,0.7,-61.43,2009,2,February,24,55,Positive Rainfall,Deficit
+2009-02-25,28,Andhra Pradesh,0.0,0.0,0.2,-100.0,2009,2,February,25,56,Zero Rainfall,Deficit
+2009-02-25,12,Arunachal Pradesh,9.63,26.98594,3.25,196.31,2009,2,February,25,56,Positive Rainfall,Excess
+2009-02-25,18,Assam,4.45,11.87623,1.42,213.38,2009,2,February,25,56,Positive Rainfall,Excess
+2009-02-25,10,Bihar,0.0,0.0,0.41,-100.0,2009,2,February,25,56,Zero Rainfall,Deficit
+2009-02-25,4,Chandigarh,0.0,0.0,0.6,-100.0,2009,2,February,25,56,Zero Rainfall,Deficit
+2009-02-25,22,Chhattisgarh,0.0,0.0,0.58,-100.0,2009,2,February,25,56,Zero Rainfall,Deficit
+2009-02-25,7,Delhi,0.0,0.0,0.4,-100.0,2009,2,February,25,56,Zero Rainfall,Deficit
+2009-02-25,24,Gujarat,0.0,0.0,0.02,-100.0,2009,2,February,25,56,Zero Rainfall,Deficit
+2009-02-25,6,Haryana,0.0,0.0,0.44,-100.0,2009,2,February,25,56,Zero Rainfall,Deficit
+2009-02-25,2,Himachal Pradesh,3.37,6.494552,3.14,7.32,2009,2,February,25,56,Positive Rainfall,Near Normal
+2009-02-25,1,Jammu And Kashmir,0.0,0.0,7.31,-100.0,2009,2,February,25,56,Zero Rainfall,Deficit
+2009-02-25,20,Jharkhand,0.0,0.0,0.57,-100.0,2009,2,February,25,56,Zero Rainfall,Deficit
+2009-02-25,29,Karnataka,0.0,0.0,0.11,-100.0,2009,2,February,25,56,Zero Rainfall,Deficit
+2009-02-25,32,Kerala,0.0,0.0,0.89,-100.0,2009,2,February,25,56,Zero Rainfall,Deficit
+2009-02-25,23,Madhya Pradesh,0.0,0.0,0.48,-100.0,2009,2,February,25,56,Zero Rainfall,Deficit
+2009-02-25,27,Maharashtra,0.0,0.0,0.23,-100.0,2009,2,February,25,56,Zero Rainfall,Deficit
+2009-02-25,14,Manipur,0.0,0.000325,2.59,-100.0,2009,2,February,25,56,Zero Rainfall,Deficit
+2009-02-25,17,Meghalaya,17.72,13.519471,0.49,3516.33,2009,2,February,25,56,Positive Rainfall,Excess
+2009-02-25,15,Mizoram,0.0,0.0,3.4,-100.0,2009,2,February,25,56,Zero Rainfall,Deficit
+2009-02-25,13,Nagaland,5.86,3.304676,1.44,306.94,2009,2,February,25,56,Positive Rainfall,Excess
+2009-02-25,21,Odisha,0.0,0.0,0.88,-100.0,2009,2,February,25,56,Zero Rainfall,Deficit
+2009-02-25,34,Puducherry,0.0,0.0,0.5,-100.0,2009,2,February,25,56,Zero Rainfall,Deficit
+2009-02-25,3,Punjab,0.05,0.084143,0.94,-94.68,2009,2,February,25,56,Positive Rainfall,Deficit
+2009-02-25,8,Rajasthan,0.0,0.0,0.17,-100.0,2009,2,February,25,56,Zero Rainfall,Deficit
+2009-02-25,11,Sikkim,25.08,6.099128,5.1,391.76,2009,2,February,25,56,Positive Rainfall,Excess
+2009-02-25,33,Tamil Nadu,0.0,0.0,0.47,-100.0,2009,2,February,25,56,Zero Rainfall,Deficit
+2009-02-25,36,Telangana,0.0,0.0,0.21,-100.0,2009,2,February,25,56,Zero Rainfall,Deficit
+2009-02-25,16,Tripura,0.0,0.0,2.12,-100.0,2009,2,February,25,56,Zero Rainfall,Deficit
+2009-02-25,9,Uttar Pradesh,0.0,0.0,0.45,-100.0,2009,2,February,25,56,Zero Rainfall,Deficit
+2009-02-25,5,Uttarakhand,0.0,0.0,1.32,-100.0,2009,2,February,25,56,Zero Rainfall,Deficit
+2009-02-25,19,West Bengal,0.41,1.17894,0.72,-43.06,2009,2,February,25,56,Positive Rainfall,Deficit
+2009-02-26,28,Andhra Pradesh,0.0,0.0,0.19,-100.0,2009,2,February,26,57,Zero Rainfall,Deficit
+2009-02-26,12,Arunachal Pradesh,17.09,47.884029,3.63,370.8,2009,2,February,26,57,Positive Rainfall,Excess
+2009-02-26,18,Assam,5.48,14.627955,1.1,398.18,2009,2,February,26,57,Positive Rainfall,Excess
+2009-02-26,10,Bihar,0.0,0.000628,0.12,-100.0,2009,2,February,26,57,Zero Rainfall,Deficit
+2009-02-26,4,Chandigarh,0.0,0.0,0.9,-100.0,2009,2,February,26,57,Zero Rainfall,Deficit
+2009-02-26,22,Chhattisgarh,0.0,0.0,0.33,-100.0,2009,2,February,26,57,Zero Rainfall,Deficit
+2009-02-26,7,Delhi,0.0,0.0,0.2,-100.0,2009,2,February,26,57,Zero Rainfall,Deficit
+2009-02-26,24,Gujarat,0.0,0.0,0.07,-100.0,2009,2,February,26,57,Zero Rainfall,Deficit
+2009-02-26,6,Haryana,0.0,0.0,0.31,-100.0,2009,2,February,26,57,Zero Rainfall,Deficit
+2009-02-26,2,Himachal Pradesh,2.33,4.495029,2.88,-19.1,2009,2,February,26,57,Positive Rainfall,Deficit
+2009-02-26,1,Jammu And Kashmir,0.0,0.0,4.25,-100.0,2009,2,February,26,57,Zero Rainfall,Deficit
+2009-02-26,20,Jharkhand,0.0,0.0,0.46,-100.0,2009,2,February,26,57,Zero Rainfall,Deficit
+2009-02-26,29,Karnataka,0.0,0.0,0.09,-100.0,2009,2,February,26,57,Zero Rainfall,Deficit
+2009-02-26,32,Kerala,0.0,0.0,0.6,-100.0,2009,2,February,26,57,Zero Rainfall,Deficit
+2009-02-26,23,Madhya Pradesh,0.0,0.0,0.33,-100.0,2009,2,February,26,57,Zero Rainfall,Deficit
+2009-02-26,27,Maharashtra,0.0,0.0,0.17,-100.0,2009,2,February,26,57,Zero Rainfall,Deficit
+2009-02-26,14,Manipur,0.72,0.545543,1.82,-60.44,2009,2,February,26,57,Positive Rainfall,Deficit
+2009-02-26,17,Meghalaya,0.93,0.706188,0.1,830.0,2009,2,February,26,57,Positive Rainfall,Excess
+2009-02-26,15,Mizoram,0.35,0.251525,0.9,-61.11,2009,2,February,26,57,Positive Rainfall,Deficit
+2009-02-26,13,Nagaland,5.05,2.847362,1.35,274.07,2009,2,February,26,57,Positive Rainfall,Excess
+2009-02-26,21,Odisha,0.0,0.0,0.52,-100.0,2009,2,February,26,57,Zero Rainfall,Deficit
+2009-02-26,34,Puducherry,0.0,0.0,0.2,-100.0,2009,2,February,26,57,Zero Rainfall,Deficit
+2009-02-26,3,Punjab,0.0,0.0,0.58,-100.0,2009,2,February,26,57,Zero Rainfall,Deficit
+2009-02-26,8,Rajasthan,0.0,0.0,0.12,-100.0,2009,2,February,26,57,Zero Rainfall,Deficit
+2009-02-26,11,Sikkim,14.12,3.434816,4.1,244.39,2009,2,February,26,57,Positive Rainfall,Excess
+2009-02-26,33,Tamil Nadu,0.0,0.0,0.33,-100.0,2009,2,February,26,57,Zero Rainfall,Deficit
+2009-02-26,36,Telangana,0.0,0.0,0.11,-100.0,2009,2,February,26,57,Zero Rainfall,Deficit
+2009-02-26,16,Tripura,0.0,0.0,1.17,-100.0,2009,2,February,26,57,Zero Rainfall,Deficit
+2009-02-26,9,Uttar Pradesh,0.0,0.0,0.18,-100.0,2009,2,February,26,57,Zero Rainfall,Deficit
+2009-02-26,5,Uttarakhand,0.0,0.0,1.25,-100.0,2009,2,February,26,57,Zero Rainfall,Deficit
+2009-02-26,19,West Bengal,0.11,0.328455,0.51,-78.43,2009,2,February,26,57,Positive Rainfall,Deficit
+2009-02-27,18,Assam,1.18,3.142353,0.81,45.68,2009,2,February,27,58,Positive Rainfall,Excess
+2009-02-27,5,Uttarakhand,0.0,0.0,1.51,-100.0,2009,2,February,27,58,Zero Rainfall,Deficit

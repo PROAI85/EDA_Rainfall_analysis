@@ -1,0 +1,84 @@
+{
+  "name": "Rainfall Variation Analytics Theme",
+  "dataColors": [
+    "#2563EB",
+    "#60A5FA",
+    "#0F2C59",
+    "#93C5FD",
+    "#0284C7",
+    "#CBD5E1",
+    "#1D4ED8",
+    "#38BDF8"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#0F2C59",
+  "tableAccent": "#2563EB",
+  "good": "#0284C7",
+  "neutral": "#64748B",
+  "bad": "#DC2626",
+  "maximum": "#1E40AF",
+  "center": "#93C5FD",
+  "minimum": "#EFF6FF",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#E2E8F0" } },
+            "radius": 10
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#0F172A" } },
+            "position": "Outer",
+            "preset": "Bottom"
+          }
+        ],
+        "title": [
+          {
+            "fontColor": { "solid": { "color": "#0F2C59" } },
+            "fontFamily": "Segoe UI Semibold",
+            "fontSize": 12
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "color": { "solid": { "color": "#0F2C59" } },
+            "fontFamily": "Segoe UI Bold",
+            "fontSize": 22
+          }
+        ],
+        "categoryLabels": [
+          {
+            "color": { "solid": { "color": "#475569" } },
+            "fontFamily": "Segoe UI",
+            "fontSize": 10
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#F4F6F9" } },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}

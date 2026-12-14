@@ -1,0 +1,55 @@
+{
+  "data_quality": {
+    "raw_rows": 1720,
+    "cleaned_rows": 1720,
+    "missing_values": 0,
+    "exact_duplicates": 0,
+    "analytical_duplicates": 0,
+    "date_start": "2009-01-01",
+    "date_end": "2009-02-27",
+    "observation_days": 58,
+    "total_states": 32
+  },
+  "kpis": {
+    "total_actual_rainfall": 496.09,
+    "avg_actual_rainfall": 0.2884,
+    "avg_normal_rainfall": 0.9051,
+    "avg_deviation_pct": -63.328,
+    "positive_observations": 304,
+    "zero_observations": 1416,
+    "deficit_observations": 1600,
+    "near_normal_observations": 23,
+    "excess_observations": 97
+  },
+  "regression": {
+    "model": "Simple Linear Regression (OLS: Daily Avg Actual ~ Day Index)",
+    "slope": 0.006198,
+    "intercept": 0.107636,
+    "mae": 0.29218,
+    "rmse": 0.432409,
+    "r2": 0.054438,
+    "forecast_horizon_days": 14
+  },
+  "insights": {
+    "highest_avg_state": {
+      "state_name": "Himachal Pradesh",
+      "avg_actual": 1.6404,
+      "total_actual": 93.5
+    },
+    "lowest_avg_states_tied_zero": [
+      "Tripura",
+      "Jammu And Kashmir",
+      "Gujarat",
+      "Goa"
+    ],
+    "highest_individual_observation": {
+      "date": "2009-02-25",
+      "state_name": "Sikkim",
+      "actual": 25.08,
+      "normal": 5.1,
+      "deviation": 391.76
+    },
+    "corr_actual_rfs": 0.7083,
+    "corr_actual_normal": 0.1843
+  }
+}
